@@ -1,0 +1,170 @@
+{
+ "from": {
+  "value": "2024-12-01"
+ },
+ "ph_early_gone_week": {
+  "n": 154,
+  "unit": "%",
+  "value": 46.1
+ },
+ "ph_early_h1": {
+  "n": 84,
+  "unit": "%",
+  "value": 38.1
+ },
+ "ph_early_h2": {
+  "n": 70,
+  "unit": "%",
+  "value": 18.6
+ },
+ "ph_early_middle_days": {
+  "n": 154,
+  "value": 9
+ },
+ "ph_early_stay30": {
+  "n": 154,
+  "unit": "%",
+  "value": 29.2
+ },
+ "ph_late_gone_week": {
+  "n": 116,
+  "unit": "%",
+  "value": 23.3
+ },
+ "ph_late_h1": {
+  "n": 60,
+  "unit": "%",
+  "value": 66.7
+ },
+ "ph_late_h2": {
+  "n": 56,
+  "unit": "%",
+  "value": 51.8
+ },
+ "ph_late_middle_days": {
+  "n": 116,
+  "value": 48
+ },
+ "ph_late_stay30": {
+  "n": 116,
+  "unit": "%",
+  "value": 59.5
+ },
+ "ph_old_share": {
+  "unit": "%",
+  "value": 59.0
+ },
+ "rows": {
+  "value": 450579
+ },
+ "songs": {
+  "value": 4377
+ },
+ "to": {
+  "value": "2026-12-21"
+ },
+ "us_early_gone_week": {
+  "n": 1228,
+  "unit": "%",
+  "value": 64.7
+ },
+ "us_early_h1": {
+  "n": 677,
+  "unit": "%",
+  "value": 13.1
+ },
+ "us_early_h2": {
+  "n": 551,
+  "unit": "%",
+  "value": 11.3
+ },
+ "us_early_middle_days": {
+  "n": 1228,
+  "value": 4
+ },
+ "us_early_stay30": {
+  "n": 1228,
+  "unit": "%",
+  "value": 12.3
+ },
+ "us_late_gone_week": {
+  "n": 143,
+  "unit": "%",
+  "value": 43.4
+ },
+ "us_late_h1": {
+  "n": 79,
+  "unit": "%",
+  "value": 39.2
+ },
+ "us_late_h2": {
+  "n": 64,
+  "unit": "%",
+  "value": 34.4
+ },
+ "us_late_middle_days": {
+  "n": 143,
+  "value": 12
+ },
+ "us_late_stay30": {
+  "n": 143,
+  "unit": "%",
+  "value": 37.1
+ },
+ "us_old_share": {
+  "unit": "%",
+  "value": 52.1
+ },
+ "world_early_gone_week": {
+  "n": 793,
+  "unit": "%",
+  "value": 65.1
+ },
+ "world_early_h1": {
+  "n": 450,
+  "unit": "%",
+  "value": 17.1
+ },
+ "world_early_h2": {
+  "n": 343,
+  "unit": "%",
+  "value": 13.7
+ },
+ "world_early_middle_days": {
+  "n": 793,
+  "value": 3
+ },
+ "world_early_stay30": {
+  "n": 793,
+  "unit": "%",
+  "value": 15.6
+ },
+ "world_late_gone_week": {
+  "n": 269,
+  "unit": "%",
+  "value": 33.5
+ },
+ "world_late_h1": {
+  "n": 169,
+  "unit": "%",
+  "value": 41.4
+ },
+ "world_late_h2": {
+  "n": 100,
+  "unit": "%",
+  "value": 48.0
+ },
+ "world_late_middle_days": {
+  "n": 269,
+  "value": 20
+ },
+ "world_late_stay30": {
+  "n": 269,
+  "unit": "%",
+  "value": 43.9
+ },
+ "world_old_share": {
+  "unit": "%",
+  "value": 53.8
+ }
+}
