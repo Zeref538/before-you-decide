@@ -1,0 +1,30 @@
+question: What makes a song last on Spotify?
+topic: Music
+app: Tableau
+answer: A slow climb. Songs that reach the chart after their first days stay longer than songs that start there on release day.
+cases: Counted from {{rows}} daily chart places and {{songs}} songs, from {{from}} to {{to}}.
+tables: by_gap | late_vs_early | survival | songs_at_once | song_age | christmas
+== do
+<li><b>Keep pushing a song after release week.</b> Worldwide, {{world_late_stay30:0}} of the songs that reached the chart later were still there 30 days on. For songs that started there in their first 2 days it was {{world_early_stay30:0}}.</li>
+<li><b>Put your best song out alone.</b> Worldwide, {{songs_at_once[chart=Whole world;same_day_songs=1 song].stayed_30_days_pct:0}} of songs that charted alone lasted 30 days. With 6 or more songs on the same day it was {{songs_at_once[chart=Whole world;same_day_songs=6 or more songs].stayed_30_days_pct:0}}.</li>
+<li><b>Judge a song on day 30.</b> {{world_early_gone_week:0}} of the songs that started on the world chart in their first 2 days were gone within a week.</li>
+== avoid
+<li><b>Do not call it a hit on day one.</b> A big first day mostly shows how many fans were waiting.</li>
+<li><b>Do not release a normal song in Christmas week.</b> On 24 December 2025, Christmas songs took {{christmas[chart=Whole world;date=2025-12-24].christmas_share_pct:0}} of the plays on the world chart, and {{christmas[chart=Philippines;date=2025-12-24].christmas_share_pct:0}} in the Philippines.</li>
+<li><b>Do not forget your old songs.</b> Songs older than 18 months took {{world_old_share:0}} of the plays on the world chart in 2026. Keep them easy to find.</li>
+== charts
+<div class="pick w12" id="where"><fieldset class="opts"><legend>Which chart should the graphs below show?</legend><label><input type="radio" name="chart" value="Whole world" checked><span>Whole world</span></label><label><input type="radio" name="chart" value="United States"><span>United States</span></label><label><input type="radio" name="chart" value="Philippines"><span>Philippines</span></label></fieldset></div>
+<article class="tile w7"><h2>Fast starters fall off fast</h2><p class="sub">Share of songs still in the daily top 200, day by day after they first charted</p><div id="c-stay" class="chart"></div></article>
+<article class="tile w5"><h2>A later start lasts longer</h2><p class="sub">Share of songs still charting 30 days later, by when they first charted</p><div id="c-gap" class="chart"></div></article>
+<article class="tile w5"><h2>Songs that arrive alone last longer</h2><p class="sub">Share still charting 30 days later, by how many songs with the same lead artist charted that day</p><div id="c-once" class="chart"></div></article>
+<article class="tile w7"><h2>Older songs now take about half of the plays</h2><p class="sub">Share of top 200 plays by the age of the song, each month</p><div id="c-age" class="chart"></div></article>
+<article class="tile w12"><h2>Christmas songs peak on 24 and 25 December, then vanish</h2><p class="sub">Share of top 200 plays that went to Christmas songs, day by day</p><div id="c-xmas" class="chart"></div></article>
+== sure
+<li><b>These are only songs that reached the top 200.</b> Most songs never do, and this cannot tell you how to get there.</li>
+<li><b>A late start is a sign, not a trick.</b> A song that climbs is a song people already like. Holding a song back will not make it last.</li>
+<li><b>It held up in two separate periods.</b> I split the songs into before and after 1 November 2025, and the late songs lasted longer in both, on all three charts.</li>
+<li><b>Some groups are small.</b> The Philippine chart has the fewest new songs, and one column there stands on only {{by_gap[chart=Philippines;first_charted=3. Rest of month 1].songs}}. Christmas songs were found by words in the title, so a few are missed.</li>
+== file
+The same charts are in a Tableau workbook you can open, change and take apart. Tableau Public is free.
+== credit
+Daily charts come from <a href="https://www.kaggle.com/datasets/gonzalopezgil/spotify-charts-daily-updated">a public Spotify chart collection</a> shared under CC BY-SA 4.0, so the tables made from it carry the same licence.
