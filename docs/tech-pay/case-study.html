@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What should I ask for? | Case study</title>
+<meta name="description" content="How one public survey was turned into a pay range you can take to an interview.">
+<meta property="og:title" content="What should I ask for? | Case study">
+<meta property="og:description" content="How one public survey was turned into a pay range you can take to an interview.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/tech-pay/case-study.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+<div class="seg" role="group" aria-label="Reading level"><button id="m-plain" aria-pressed="true">Simple</button><button id="m-expert" aria-pressed="false">Technical</button></div>
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<header class="hero"><div class="console"><div class="console-body"><div class="console-side">
+<div class="hero-kick"><p class="caps lined">Case study: Tech pay</p></div>
+<h1>What should I <span class="it">ask for?</span></h1>
+<p class="spec it">6,864 employed developers</p>
+<p class="lede side-lede" data-mode="plain">Somebody asks what pay you expect. Say too little and you lose money every month. I wanted a fair number to start from.</p>
+<p class="lede side-lede" data-mode="expert">Pay depends on country and years of work before anything else. So every comparison here is made inside a group that shares both.</p>
+<dl class="specs"><div><dt>Question</dt><dd>What pay should I ask for?</dd></div><div><dt>Data</dt><dd>Stack Overflow survey, 2026</dd></div><div><dt>Built with</dt><dd>DuckDB, Python, Power BI</dd></div><div><dt>Weak spot</dt><dd>People typed in their own pay</dd></div></dl>
+<div class="side-cta"><a class="pill" href="./">Open the dashboard</a><p class="small muted">Free, no account, works on a phone.</p></div>
+</div><div class="console-main">
+<p class="display">I turned a developer survey into a pay range you can check before you name a number.</p>
+<ol class="steps"><li><span class="it">1</span><b>Group</b> same country, same years</li><li><span class="it">2</span><b>Compare</b> each skill and workplace</li><li><span class="it">3</span><b>Check</b> again with the same job title</li></ol>
+<p class="caps try">Try it here</p>
+<div class="play" id="tool">
+<div class="two"><label>Country<select name="land"></select></label><label>Years of work<select name="years"></select></label></div>
+<div class="out" aria-live="polite"></div>
+</div>
+
+</div></div></div></header>
+<div class="page-grid"><nav class="rail" aria-label="Chapters"><p class="caps rail-h">Contents</p></nav>
+<main id="main">
+<section class="panel-sec" id="data"><div class="console">
+<div class="console-head"><span class="step-no">01</span><span class="caps">The data</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">From 30,903 answers to 6,864</h2><h2 data-mode="expert">Cleaning self-reported pay</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Stack Overflow asks developers all over the world about their work every year. 14,447 of the 30,903 people who answered in 2026 also typed in their pay.</p>
+<p data-mode="expert">The 2026 survey has 30,903 responses, 14,447 with pay. I kept employed people in ten countries, paid in the local currency, with their years of work filled in: 6,864 rows.</p>
+<p>Some answers can't be a yearly wage. For seven countries I dropped anything 8 times above or below the middle, because that is a typo or a monthly figure. The other three have fixed limits.</p>
+<p>Only 40 people from the Philippines gave their pay. That is too few, so the Philippines is not on the page.</p>
+</div></div></div></section><section class="panel-sec" id="range"><div class="console">
+<div class="console-head"><span class="step-no">02</span><span class="caps">The range</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Start from your country and your years</h2><h2 data-mode="expert">Quartiles by country and experience</h2></div></div>
+<div class="console-main">
+<figure class="tile fig"><h3>In most countries pay goes flat after 20 years</h3><p class="sub">Yearly pay before tax. The bar is the middle half of people, the line is the middle person.</p><div class="pick"><label>Country<select name="land"></select></label></div><div id="c-years" class="chart"></div></figure>
+<p data-mode="plain">The bar holds the middle half of people, and the line is the person in the middle. In the United States with 6 to 10 years of work, that middle is $145,000.</p>
+<p data-mode="expert">Bands are 0 to 2, 3 to 5, 6 to 10, 11 to 20 and 21 or more years. A cell needs 15 people. The US 6 to 10 year band runs from $110,000 to $190,000 (n = 502).</p>
+<p>The advice is to open in the upper half. If you start at the middle, any bargaining takes you below it.</p>
+</div></div></div></section><section class="panel-sec" id="skills"><div class="console">
+<div class="console-head"><span class="step-no">03</span><span class="caps">Skills</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Which ones go with better pay?</h2><h2 data-mode="expert">Median gap against same country, same years</h2></div></div>
+<div class="console-main">
+<figure class="tile fig"><h3>Cloud skills come with better pay</h3><p class="sub">Compared with people who have the same years of work. The bar shows the weakest of three countries: United States, Germany and United Kingdom.</p><div id="c-skills" class="chart"></div></figure>
+<p>A skill counts only if it points the same way in the United States, Germany and the United Kingdom. Terraform does: 9 to 17% more than others with the same years.</p>
+<p data-mode="plain">That doesn't mean a Terraform course gets you a raise. People who use it tend to have the kind of job that pays more.</p>
+<p data-mode="expert">With job title held fixed as well, the Terraform gap is 5% in Germany, 6% in the UK and 11% in the US. Python loses its sign: it is not positive in all three.</p>
+</div></div></div></section><section class="panel-sec" id="jobs"><div class="console">
+<div class="console-head"><span class="step-no">04</span><span class="caps">Job titles</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">The title matters more than the tool</h2><h2 data-mode="expert">Gaps by role</h2></div></div>
+<div class="console-main">
+<figure class="tile fig"><h3>The best paid job titles beat any single skill</h3><p class="sub">Compared with people in that country who have the same years of work</p><div class="pick" id="where"><fieldset class="opts"><legend>Country</legend><label><input type="radio" name="country" value="United States" checked><span>United States</span></label><label><input type="radio" name="country" value="Germany"><span>Germany</span></label><label><input type="radio" name="country" value="United Kingdom"><span>United Kingdom</span></label></fieldset></div><div id="c-jobs" class="chart"></div></figure>
+<p>The best paid job in each country is ahead by more than any single skill I counted. That is why the page says to compare job titles first.</p>
+</div></div></div></section><section class="panel-sec" id="office"><div class="console">
+<div class="console-head"><span class="step-no">05</span><span class="caps">The office</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">A finding that shrank when I checked it</h2><h2 data-mode="expert">Confounding by job title</h2></div></div>
+<div class="console-main">
+<p>At first, people who work fully in the office seemed to earn 10% less in all three countries. That looked like the headline.</p>
+<figure class="tile fig"><h3>Fully in the office pays less</h3><p class="sub">Compared with people in the same country who have the same years of work</p><div id="c-place" class="chart"></div></figure>
+<p>Then I compared people with the same job title too. The gap fell to between 3 and 4%.</p>
+<p data-mode="plain">So most of the gap was about which jobs are done in the office, and only a part was about the office itself. The page gives both numbers.</p>
+<p data-mode="expert">This is confounding: role drives both the work setting and the pay. The second yardstick divides by the median gap of the same role in the same country, for roles with 20 people or more.</p>
+</div></div></div></section><section class="panel-sec" id="powerbi"><div class="console">
+<div class="console-head"><span class="step-no">06</span><span class="caps">The Power BI file</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">A circle that wasn't there</h2><h2 data-mode="expert">A cyclic reference while loading</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Power BI refused to load the report and blamed a loop between the tables. There was no loop. Loading the tables one at a time made the error go away.</p>
+<p data-mode="expert">The refresh failed with "a cyclic reference was encountered", although no table refers to another. Setting <code>maxParallelismPerRefresh</code> to 1 gave a clean load.</p>
+<p>The report is written by a program as a Power BI project folder, so a new survey means running it again, not clicking it together again.</p>
+</div></div></div></section><section class="panel-sec" id="limits"><div class="console">
+<div class="console-head"><span class="step-no">07</span><span class="caps">What it can't say</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">One survey, one kind of person</h2><h2 data-mode="expert">Limits</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Only people who like answering this survey are in it, and they gave their own numbers. Treat the range as a starting point and check it against a real job ad.</p>
+<p data-mode="expert">The sample is self-selected, pay is self-reported, and bonus or stock may be counted in by some and not by others. Nothing here is a causal effect of a skill.</p>
+<p>Small groups are left out, so some countries miss a row.</p>
+</div></div></div></section>
+</main></div>
+<section class="closing"><p class="display closing-line">Ask above the middle, and know <span class="it">why.</span></p></section><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Builds and measures small software projects. This page is one of his case studies.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="./">Live dashboard</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/tech-pay">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Tech pay</span><span>Made with Power BI</span><span>Code is MIT</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>

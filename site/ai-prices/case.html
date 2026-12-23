@@ -1,0 +1,67 @@
+title: Paying less for <span class="it">AI</span>
+about: How prices and blind votes for {{models_matched}} AI models were joined to show which ones are worth paying for.
+spec: {{models_matched}} AI models, list of {{votes_date}}
+statement: I put prices beside people's votes, so you can see how little the expensive models add for most jobs.
+simple: New AI models come out all the time, and the dear ones sound like the safe choice. I checked what the extra money buys.
+technical: Arena publishes ratings from blind side-by-side votes, and LiteLLM publishes list prices. Neither has both, so I joined them by model name.
+spec1: Question | Which AI is worth paying for?
+spec2: Data | Arena votes, LiteLLM prices
+spec3: Built with | Python, DuckDB, Tableau
+spec4: Weak spot | Votes measure taste, not truth
+step1: Join | votes and prices by name
+step2: Work out | wins against the top model
+step3: Find | the cheapest one that's close
+closing: Start cheap. Pay more only when it <span class="it">fails you.</span>
+
+== data | The data | Two public lists, one with votes and one with prices | Arena ratings joined to LiteLLM list prices
+S: On Arena, people type a question, see two answers with no names, and pick the better one. LiteLLM is a free tool that keeps a list of what each AI company charges.
+
+T: I kept models with at least 500 votes in a category and a price in LiteLLM's MIT-licensed price file. {{models_matched}} models are left in the overall list.
+
+My first price list came from another site. Then I read its terms, and they don't allow copying the prices. I threw that version out and started again with the LiteLLM file, which anyone may reuse.
+
+== names | Matching names | The same model has many spellings | Joining on a cleaned name
+One list says "GLM-5.3 (Max)" and the other says "zai/glm-5.3". A computer sees two different models.
+
+S: So I wrote a small cleaner that removes the extras and leaves the plain name. A model that still had no match was left out, not guessed.
+
+T: The cleaner drops the seller prefix, brackets, date stamps and the word "preview", and turns 4-5 into 4.5. When a model is listed once per thinking level, its best rating is kept. When several companies sell it, the maker's own price is used, or the middle price if the maker has none.
+
+== price | One price | Reading costs less than writing | A 3 to 1 blend of input and output price
+S: AI companies charge for the text you send and, at a higher rate, for the text you get back. I mixed three parts reading with one part writing to get one number for each model.
+
+T: Price is (3 x input + output) / 4, in dollars per million tokens. A long-form writing job leans to the output price, so its real cost is higher than this blend.
+
+A million tokens is about 750,000 words. GLM-5.3-Flash costs {{glm_price:2}} for that much, and {{top_name}} costs {{top_price:0}}.
+
+== worth | What money buys | {{beaten_by_cheaper:0r}} of 100 models lose to a cheaper one | {{beaten_by_cheaper}} of models are beaten at a lower price
+Each dot is a model. The coloured ones are the best you can get at their price.
+
+[c-map]
+
+S: The top model wins {{top_beats_glm:0r}} of 100 votes against the cheap one. If they were equally good it would win 50. That's a real lead, but a small one for the price.
+
+T: Win rates come from the ratings with the Elo formula: 100 / (1 + 10^(gap / 400)). They are worked out from two scores, not counted from votes between those two models.
+
+== job | Pick by the job | The winner changes with the task | Cheapest model within 60 of 100 votes
+For coding, the top model costs {{cheapest_close[task=Coding].times_cheaper:0r}} times as much as {{cheapest_close[task=Coding].model}}, and people still pick the cheap one about 40 times in 100.
+
+[c-close]
+
+In creative writing the gap is smaller: the best cheap choice, {{cheapest_close[task=Creative writing].model}}, costs about a fifth of the top one. So the dashboard asks for your job first, then your budget.
+
+T: "Close" means the top model wins at most 60 of 100 votes. I chose that line myself. A stricter line gives dearer picks.
+
+== top | The top spot | First place is almost a tie | Overlapping scores at the top
+{{top_name}} has {{top_votes}} votes, and its true score is likely between {{top_score_low}} and {{top_score_high}}. It beats Gemini 4 Carbon in only {{beats_gemini4carbon:0r}} of 100 votes.
+
+[c-top]
+
+So "number one" can change next week without anything getting better or worse. That's why the advice is about price groups, not about one winner.
+
+== limits | What it can't say | People vote for what they like | Limits
+S: Nobody checked whether the answers were right. A friendly wrong answer can win a vote, so check important facts yourself.
+
+T: Arena ratings measure preference. They are no substitute for a test on your own task.
+
+These are list prices from one day. Models that think before answering use extra tokens, so your bill can be higher than the price suggests.

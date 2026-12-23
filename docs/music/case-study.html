@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making a song last | Case study</title>
+<meta name="description" content="How two years of Spotify&#x27;s daily top 200 were turned into release advice for musicians.">
+<meta property="og:title" content="Making a song last | Case study">
+<meta property="og:description" content="How two years of Spotify&#x27;s daily top 200 were turned into release advice for musicians.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/music/case-study.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+<div class="seg" role="group" aria-label="Reading level"><button id="m-plain" aria-pressed="true">Simple</button><button id="m-expert" aria-pressed="false">Technical</button></div>
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<header class="hero"><div class="console"><div class="console-body"><div class="console-side">
+<div class="hero-kick"><p class="caps lined">Case study: Music</p></div>
+<h1>Making a <span class="it">song last</span></h1>
+<p class="spec it">450,579 chart places, 4,377 songs</p>
+<p class="lede side-lede" data-mode="plain">A big first day looks like a hit. I wanted to know what happens to that song a month later.</p>
+<p class="lede side-lede" data-mode="expert">Daily top 200 charts carry a rank, plays and a release date. That's enough to follow each song from its first chart day and compare groups by how it arrived.</p>
+<dl class="specs"><div><dt>Question</dt><dd>What makes a song last?</dd></div><div><dt>Data</dt><dd>Spotify daily charts, 2024 to 2026</dd></div><div><dt>Built with</dt><dd>DuckDB, Python, Tableau</dd></div><div><dt>Weak spot</dt><dd>Only songs that reached the top 200</dd></div></dl>
+<div class="side-cta"><a class="pill" href="./">Open the dashboard</a><p class="small muted">Free, no account, works on a phone.</p></div>
+</div><div class="console-main">
+<p class="display">I followed every new song on three Spotify charts, to see which ones stay after the first excitement.</p>
+<ol class="steps"><li><span class="it">1</span><b>Find</b> each song's first chart day</li><li><span class="it">2</span><b>Count</b> its days in the next 90</li><li><span class="it">3</span><b>Compare</b> early and late arrivals</li></ol>
+<p class="caps try">Try it here</p>
+<div class="play" id="tool">
+<label>Which chart is the song on?<select name="chart"></select></label>
+<fieldset class="opts"><legend>When did it first get on the chart?</legend><label><input type="radio" name="gap" value="1" checked><span>Day 1 or 2</span></label><label><input type="radio" name="gap" value="2"><span>Week 1 or 2</span></label><label><input type="radio" name="gap" value="3"><span>Rest of month 1</span></label><label><input type="radio" name="gap" value="4"><span>Month 2 or 3</span></label></fieldset>
+<div class="out" aria-live="polite"></div>
+</div>
+
+</div></div></div></header>
+<div class="page-grid"><nav class="rail" aria-label="Chapters"><p class="caps rail-h">Contents</p></nav>
+<main id="main">
+<section class="panel-sec" id="data"><div class="console">
+<div class="console-head"><span class="step-no">01</span><span class="caps">The data</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Three charts, every day</h2><h2 data-mode="expert">Daily top 200 for the world, the US and the Philippines</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Spotify publishes the 200 most played songs of each day. I used three of those lists: the whole world, the United States and the Philippines, from 1 December 2024 to 21 December 2026.</p>
+<p data-mode="expert">The file is a daily-updated Kaggle dataset under CC BY-SA 4.0. I kept the global, US and PH charts, 450,579 rows in all.</p>
+<p>The file is 11 GB, because it holds every country, so the program fetches only the three parts it needs. My first try missed the newest 103 days: the file is sorted by country, but the newest days of every country sit in a block at the end.</p>
+</div></div></div></section><section class="panel-sec" id="fair"><div class="console">
+<div class="console-head"><span class="step-no">02</span><span class="caps">A fair race</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Every song gets the same 90 days</h2><h2 data-mode="expert">A fixed 90-day window</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">A song from last week can't have lasted a month yet. So I counted only songs with 90 days of chart after their first day, and gave each one the same 90.</p>
+<p data-mode="expert">A debut is a song's first day ever on that chart, by Spotify's own day counter. Days on the chart are summed over 90 days and need not be in a row.</p>
+</div></div></div></section><section class="panel-sec" id="late"><div class="console">
+<div class="console-head"><span class="step-no">03</span><span class="caps">Early or late</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Slow climbers stay longer</h2><h2 data-mode="expert">43.9% against 15.6% on the world chart</h2></div></div>
+<div class="console-main">
+<p>Pick a chart. The graphs below follow it.</p>
+<div class="pick w12" id="where"><fieldset class="opts"><legend>Which chart should the graphs below show?</legend><label><input type="radio" name="chart" value="Whole world" checked><span>Whole world</span></label><label><input type="radio" name="chart" value="United States"><span>United States</span></label><label><input type="radio" name="chart" value="Philippines"><span>Philippines</span></label></fieldset></div>
+<figure class="tile fig"><h3>Fast starters fall off fast</h3><p class="sub">Share of songs that reached each number of days in the daily top 200</p><div id="c-stay" class="chart"></div></figure>
+<p>On the world chart, 44% of the songs that arrived after their first 2 days spent 30 days or more on it. For songs that arrived right away it was 16%.</p>
+<p data-mode="plain">The middle early song got 3 days on the world chart. The middle late one got 20.</p>
+<p data-mode="expert">Median days are 3 (n = 793) and 20 (n = 269). This is selection too: a song that climbs has already shown that people like it.</p>
+<figure class="tile fig"><h3>A later start lasts longer</h3><p class="sub">Share of songs that spent 30 days or more on the chart, by when they first charted</p><div id="c-gap" class="chart"></div></figure>
+</div></div></div></section><section class="panel-sec" id="once"><div class="console">
+<div class="console-head"><span class="step-no">04</span><span class="caps">One at a time</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">A pile of songs on one day fades faster</h2><h2 data-mode="expert">Same-day songs by the same lead artist</h2></div></div>
+<div class="console-main">
+<p>When a famous artist drops an album, ten songs can land on the chart together. Most leave together too.</p>
+<figure class="tile fig"><h3>Songs that arrive alone last longer</h3><p class="sub">Share that spent 30 days or more on the chart, by how many songs with the same lead artist charted that day</p><div id="c-once" class="chart"></div></figure>
+<p data-mode="plain">Worldwide, 25% of the songs that arrived alone got 30 days. With 6 or more on the same day, it was 17%.</p>
+<p data-mode="expert">The groups hold 358 songs that came alone and 456 that came with at least five others, on the world chart and within 14 days of release.</p>
+</div></div></div></section><section class="panel-sec" id="old"><div class="console">
+<div class="console-head"><span class="step-no">05</span><span class="caps">Old songs and Christmas</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Your new song competes with the past</h2><h2 data-mode="expert">Catalogue share and the December spike</h2></div></div>
+<div class="console-main">
+<p>Songs older than 18 months took 54% of the plays on the world chart in 2026.</p>
+<figure class="tile fig"><h3>Older songs now take about half of the plays</h3><p class="sub">Share of top 200 plays by the age of the song, each month</p><div id="c-age" class="chart"></div></figure>
+<p>Christmas songs do something no other song can: they come back every year, and they took 65% of the world chart's plays on 24 December 2025.</p>
+<figure class="tile fig"><h3>Christmas songs peak on 24 and 25 December, then vanish</h3><p class="sub">Share of top 200 plays that went to Christmas songs, day by day</p><div id="c-xmas" class="chart"></div></figure>
+</div></div></div></section><section class="panel-sec" id="check"><div class="console">
+<div class="console-head"><span class="step-no">06</span><span class="caps">A second look</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Did it hold in both halves?</h2><h2 data-mode="expert">Split at 1 November 2025</h2></div></div>
+<div class="console-main">
+<p>One lucky year can fool you. So I split the songs into two periods and counted each one alone.</p>
+<table><thead><tr><th>Got 30 days or more</th><th class="num">Before Nov 2025</th><th class="num">After</th></tr></thead><tbody>
+<tr><td>World, arrived early</td><td class="num">17.1%</td><td class="num">13.7%</td></tr>
+<tr><td>World, arrived late</td><td class="num">41.4%</td><td class="num">48%</td></tr>
+<tr><td>United States, early</td><td class="num">13.1%</td><td class="num">11.3%</td></tr>
+<tr><td>United States, late</td><td class="num">39.2%</td><td class="num">34.4%</td></tr>
+<tr><td>Philippines, early</td><td class="num">38.1%</td><td class="num">18.6%</td></tr>
+<tr><td>Philippines, late</td><td class="num">66.7%</td><td class="num">51.8%</td></tr>
+</tbody></table>
+<p>The late songs won in all six comparisons. The Philippine groups are small, 56 to 84 songs each, so trust the direction there more than the exact number.</p>
+</div></div></div></section><section class="panel-sec" id="tableau"><div class="console">
+<div class="console-head"><span class="step-no">07</span><span class="caps">The Tableau file</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Tableau refused it twice</h2><h2 data-mode="expert">Writing a .twbx by hand</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">I wrote a program that builds the Tableau file, so it can be made again when the data changes. Tableau refused to open it, twice. First two layout settings were missing. Then it wanted the data in its own file type.</p>
+<p data-mode="expert">The workbook XML is generated in Python. Tableau first rejected it because the dashboard layout had no <code>dim-percentage</code> and <code>measure-percentage</code>, then needed the CSV files converted to <code>.hyper</code> extracts.</p>
+<p>Both are fixed in the program that makes all four Tableau files on this site.</p>
+</div></div></div></section><section class="panel-sec" id="limits"><div class="console">
+<div class="console-head"><span class="step-no">08</span><span class="caps">What it can't say</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">A late start is a sign, not a trick</h2><h2 data-mode="expert">Limits</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">These songs all reached the top 200, and most songs never do. This can't tell you how to get there, and holding a song back won't make it last.</p>
+<p data-mode="expert">There is survivorship at the door, because only charting songs are seen. Arrival time is a marker of growing demand, not a treatment anyone assigned.</p>
+<p>Christmas songs were found by words in the title, so a few are missed.</p>
+</div></div></div></section>
+</main></div>
+<section class="closing"><p class="display closing-line">Judge a song on day 30, not on <span class="it">day one.</span></p></section><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Builds and measures small software projects. This page is one of his case studies.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="./">Live dashboard</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/music">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Music</span><span>Made with Tableau</span><span>Code is MIT</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>

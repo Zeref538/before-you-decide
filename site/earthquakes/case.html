@@ -1,0 +1,74 @@
+title: After the <span class="it">big one</span>
+about: How 26 years of earthquakes were turned into advice for the days after a strong quake.
+spec: {{quakes}} earthquakes, 2000 to 2025
+statement: I looked at what the ground did after every strong quake, to see how long people should stay ready.
+simple: The shaking stops and everyone asks the same thing: is it over? I counted what came next, thousands of times.
+technical: For every shallow quake of 5.5 or more with nothing as big nearby in the month before, I counted what followed within 100 km and 30 days, then compared it with random dates.
+spec1: Question | What happens after a strong quake?
+spec2: Data | US Geological Survey, whole world
+spec3: Built with | DuckDB, Python, Tableau
+spec4: Weak spot | World averages, not your town
+step1: Find | each strong first quake
+step2: Count | quakes near it for 30 days
+step3: Compare | random dates, same places
+closing: The first day matters most. The month still <span class="it">counts.</span>
+
+== data | The data | Every quake the world's sensors caught | USGS catalogue, magnitude 4.5 and up
+S: The US Geological Survey keeps a public list of earthquakes. I took every one of 4.5 or more since 2000 and kept those near the surface.
+
+T: The source is the USGS event service, pulled one year at a time as CSV. I kept events down to 70 km deep: {{quakes}} rows, of which {{strong_quakes}} are 6 or more.
+
+Smaller quakes are left out on purpose. Far from a sensor many of them go unseen, so counting them would make some countries look calmer than they are.
+
+== first | The first quake | What counts as a first one? | Defining a mainshock without hindsight
+S: A strong quake can itself be the follow-up of another one. So I only started counting at a quake of 5.5 or more that had nothing as big within 100 km in the 30 days before it. That left {{bigger_30d.n}} of them.
+
+T: An event qualifies at 5.5 or more if no event of equal or larger size sits within 100 km in the previous 30 days (n = {{bigger_30d.n}}). The rule looks only backward, so a first quake can turn out to be the smaller one.
+
+Looking only backward matters. On the day itself nobody knows if a bigger one is coming, so the count can't know either.
+
+== next | What came next | The bigger the first, the surer the next | {{another5_70_30d}} after magnitude 7, {{another5_55_30d}} after 5.5
+[c-next]
+
+<table><thead><tr><th>First quake</th><th class="num">Another within 1 day</th><th class="num">Within 30 days</th></tr></thead><tbody>
+<tr><td>7.0 or more</td><td class="num">{{another5_70_1d:0}}</td><td class="num">{{another5_70_30d:0}}</td></tr>
+<tr><td>6.5 to 6.9</td><td class="num">{{another5_65_1d:0}}</td><td class="num">{{another5_65_30d:0}}</td></tr>
+<tr><td>6.0 to 6.4</td><td class="num">{{another5_60_1d:0}}</td><td class="num">{{another5_60_30d:0}}</td></tr>
+<tr><td>5.5 to 5.9</td><td class="num">{{another5_55_1d:0}}</td><td class="num">{{another5_55_30d:0}}</td></tr>
+</tbody></table>
+
+"Another" means a quake of 5 or more within 100 km. The top group is the smallest, {{another5_70_30d.n}} quakes in 26 years.
+
+== when | The first day | Do not go back in for your things | Timing of the later quakes
+The later quakes crowd into the first hours. After a quake of 7 or more, {{when_70_1:0}} of the month's later quakes came in the first 24 hours.
+
+[c-when]
+
+S: That is why the advice splits in two. Stay away from cracked buildings on day one, and keep your shoes and torch ready for the whole month.
+
+T: Shares are of all later events of 5 or more in the 30-day window, pooled over the first quakes in each size group. A long sequence therefore counts for more than a short one.
+
+== fair | A fair comparison | Some places shake all the time | Random dates as the control
+S: Japan has many quakes, so two close together there can be chance. To check, I took the same places on random dates and counted again.
+
+T: Each first quake got 5 random dates at the same location (n = {{bigger_random_30d.n}}). That holds the place fixed and changes only whether a strong quake had just happened.
+
+[c-bigger]
+
+Within 30 days, {{bigger_30d:0}} of strong quakes were followed by one as big or bigger. On random dates in the same places it was {{bigger_random_30d:0}}.
+
+== near | Near you | The same map for {{cities}} cities | Strong quakes within 200 km of a city
+S: World averages feel far away. So the first chart lets you type a city and see how many strong quakes came near it since 2000.
+
+T: The page holds the {{strong_quakes}} strong events and {{cities}} cities, and works out the distances in the browser.
+
+[c-cities]
+
+Davao had {{near_davao}} quakes of 6 or more within 200 km, in {{years_davao}} different years. Manila had {{near_manila}}.
+
+== limits | What it can't say | A chance is not a forecast | Limits
+S: These numbers say how often something happened after other quakes. They can't tell you what this one will do. Your local earthquake office comes first.
+
+T: The rates are pooled over the whole world and across fault types, and each one ignores depth and local history. They are base rates, not a model such as ETAS.
+
+Nobody can name the date of a quake. If someone does, that is the one to ignore.

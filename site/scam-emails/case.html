@@ -1,0 +1,68 @@
+title: Spotting a <span class="it">scam email</span>
+about: How {{emails}} caught scam emails were turned into three things to check before you click.
+spec: {{emails}} scam emails, 2023 to 2026
+statement: I counted what {{emails}} real scam emails have in common, so you know where to look first.
+simple: Everybody says "be careful with email". Careful how? I took a public pile of real scams and counted which signs show up most.
+technical: The messages are raw .eml files caught by honeypot inboxes. I parsed the headers, the results of the sender checks, the links and the attachments.
+spec1: Question | Is this email a scam?
+spec2: Data | Phishing Pot, {{emails}} emails
+spec3: Built with | Python, Power BI
+spec4: Weak spot | No ordinary emails to compare with
+step1: Read | the sender, checks and links
+step2: Compare | the name with the address
+step3: Drop | signs that prove nothing
+closing: Ignore the name. Read what comes <span class="it">after the @.</span>
+
+== data | The data | A public pile of real scams | {{emails}} raw messages from honeypots
+S: Phishing Pot is a free collection of scam emails. Its owner runs trap inboxes: addresses nobody uses, so whatever lands there is junk or a trick.
+
+T: Phishing Pot is a GitHub repository of .eml files collected by honeypots. The collection keeps growing, so the download script is fixed to one commit and gives the same {{emails}} files every time.
+
+S: Opening scams is risky, so a program read them as plain text. It opened no link and no attached file, and the results here are only counts.
+
+T: The files were read from the archive in memory as text. Nothing was rendered, no link was requested and no attachment was opened. The saved tables hold counts only.
+
+== address | Name and address | {{brand_fake:0r}} of 100 used an address the company doesn't own | {{brand_fake}} of brand names had a domain that didn't match
+Anyone can type "PayPal" as their name. {{brand_fake.n}} of these emails used the name of one of 13 known companies, and {{brand_fake:0}} of them came from somewhere else.
+
+[c-brands]
+
+My first list of real Microsoft addresses included outlook.com. That was a mistake: anybody can open a free outlook.com address, so it proves nothing about Microsoft. I took it out and counted again.
+
+S: Bradesco, a bank in Brazil, is the odd one. {{brands[brand=Bradesco].fake_address_pct:0}} of its fakes had a wrong address, so a third showed the bank's real one. Forging an address is possible.
+
+T: Bradesco is the outlier at {{brands[brand=Bradesco].fake_address_pct}} (n = {{brands[brand=Bradesco].emails}}). Of all {{brand_real_all_pass.n}} messages with a matching domain, {{brand_real_all_pass}} passed SPF, DKIM and DMARC, so most of those were spoofed.
+
+== checks | Security checks | Two in three scams pass a check | SPF, DKIM and DMARC say who, not whether they're honest
+S: Mail services check whether an email really came from the address it shows. It sounds like a scam filter, but a scammer who owns an address passes with no trouble.
+
+T: Of {{one_pass_2026.n}} messages from 2026 with a recorded result, {{one_pass_2026}} passed at least one of the three checks and {{all_pass_2026}} passed all of them.
+
+[c-checks]
+
+So "passed the security checks" is on the list of things to ignore. In 2023 {{one_pass_2023:0}} of the scams passed at least one, and in 2026 it was {{one_pass_2026:0}}.
+
+== starter | The new trick | From {{starter_2025:0r}} to {{starter_2026:0r}} in 100 in one year | onmicrosoft.com went from {{starter_2025}} to {{starter_2026}}
+S: Every new Microsoft business account comes with a free address ending in onmicrosoft.com. It looks official, and scammers noticed.
+
+T: The share is counted over messages with a readable From domain (n = {{starter_2026.n}} in 2026). New tenants get the domain before they add their own.
+
+[c-starter]
+
+Free Gmail-style addresses went the other way, from {{free_2023:0}} to {{free_2026:0}}. The jump could be a single large campaign, so I'd check it again before building a rule on it.
+
+== words | The bait | A prize, or a hurry | Theme words in {{emails_2026}} messages from 2026
+A prize or reward was in {{theme_prize_2026:0}} of the 2026 scams, and "act now" words were in {{theme_urgent_2026:0}}.
+
+[c-themes]
+
+{{link_2026:0}} had a link and only {{file_2026}} had a file attached. The advice "don't open strange files" is still right, but the link is where these emails want you to go.
+
+T: Themes come from a word list searched in the message text, so one email can count for several, and wording outside the list is missed.
+
+== limits | What it can't say | A sign is a reason to check | Limits
+S: I had scams only, with no ordinary emails beside them. Real companies send links too. So a link alone doesn't make an email a scam.
+
+T: With no legitimate mail in the sample, there is no false positive rate. These numbers describe scams. They are not the accuracy of a detector.
+
+Trap inboxes also catch mass mailings. A scam written for one person, with their name and their boss's name, would not show up here.

@@ -1,0 +1,87 @@
+title: Losing fewer <span class="it">chess games</span>
+about: How {{games_2025}} public Lichess games were turned into habits that lose you fewer games.
+spec: {{games_2025}} games counted, then {{games_2026}} newer ones to check
+statement: I counted which habits cost chess players points, so a beginner can drop the expensive ones first.
+simple: Most chess advice is somebody's opinion. Lichess, a free chess site, publishes every rated game, so I counted what really happened instead.
+technical: Each rated game carries its result, both ratings, the clock after every move and sometimes an engine score. That is enough to test common chess advice.
+spec1: Question | How do I lose fewer games?
+spec2: Data | Lichess open database, {{first_day}}
+spec3: Built with | DuckDB, Python, Tableau
+spec4: Weak spot | About {{hours_2025:0}} hours of one day
+step1: Count | how every game ended
+step2: Compare | with what the ratings predict
+step3: Check | on games from 2026
+closing: Lost twice in a row? Take a break <span class="it">first.</span>
+
+== data | The data | One file, {{games_2025}} games | One parquet shard, {{games_2025}} games
+S: Lichess shares every rated game for free. A full month is huge, so I used one piece of September 2025. It holds {{games_2025}} games that people started on {{first_day}}.
+
+T: The source is the Lichess set on Hugging Face, one shard of 62 for September 2025, read with DuckDB. A game row holds the moves with <code>%clk</code> and, for some games, <code>%eval</code> notes.
+
+I first wrote that this was "one full day" of chess. Then I looked at the start times: the games cover {{hours_2025}} hours. The page now says that.
+
+S: Player names are used only to see who played their next game, and are never saved in the results.
+
+T: Player ids are used only to order each person's games. The published tables hold counts and averages, no names.
+
+== time | Running out of time | At 3 minutes each, {{tc_180_0:0r}} of 100 games end on time | {{tc_180_0:0r}}% of 3+0 games are lost on time
+In a 3-minute game, {{tc_180_0:0r}} of 100 games end because somebody's clock hit zero. Adding 2 seconds per move brings that to {{tc_180_2:0r}} of 100.
+
+[c-time]
+
+S: So the cheapest way to lose fewer games is a setting, not a skill. Choose a clock that gives you a few seconds back after each move.
+
+T: Increment helps at 3 and 5 minutes. At 10 minutes it changes little: {{tc_600_0}} without and {{tc_600_5}} with 5 seconds. Players choose their own time control, so this is a comparison of groups, not an experiment.
+
+== clock | The clock lead | More time goes with more points | Is it the clock, or the position?
+In 3-minute games, a player ahead by a fifth of the starting time after move 20 takes {{clock_3_all_l4}} of 100 points. An even match would be 50.
+
+S: But there is a trap in that number. If your position is easy, you also move faster. Then the easy position wins the game, and the clock only looks clever.
+
+T: The trap is a confounder: an easier position gives both a time lead and a better result. So I counted again, using only games where the engine score after move 20 was within one pawn, and ratings within 50 points.
+
+[c-clock]
+
+On even boards the lead still helps, but less: {{clock_3_even_l4}} points at 3 minutes, {{clock_5_even_l4}} at 5 minutes and {{clock_10_even_l4}} at 10. The dashboard has a tick box so you can see both versions.
+
+T: The even-board groups are small, {{clock_3_even_l4.n}} games for the largest 3-minute lead against {{clock_3_all_l4.n}} before the filter, because few games carry engine scores.
+
+== back | Coming back | Behind is not the same as lost | Win rate when behind at move 20
+Players rated under 1200 who were 5 to 9 points behind at move 20 still won {{back_m20_r1_b2:0r}} of 100 games. Five points is a whole rook.
+
+[c-back]
+
+S: The better your opponents get, the less they give back. Above 2000, the same gap was won {{back_m20_r4_b2:0r}} times in 100.
+
+T: The rating shown is that of the player who is behind, so stronger players also face stronger opponents. At 2000 and up, the same gap is won {{back_m20_r4_b2}} of the time (n = {{back_m20_r4_b2.n}}).
+
+The smallest box holds {{back_m20_r4_b3.n}} games, so treat that corner as a rough guess.
+
+== tilt | Two losses in a row | The next game goes a little worse | Score against the rating forecast
+Chess players say you should stop after two losses. I compared the next game with what both ratings predict, if it started within 15 minutes.
+
+[c-tilt]
+
+S: The advice holds, but the effect is small. You lose about {{tilt_blitz}} extra points per 100 fast games, and {{tilt_rapid}} per 100 slower ones. It is a reason to take a break, not a disaster.
+
+T: Expected score uses the standard Elo formula. The gap is {{tilt_blitz}} points per 100 blitz games (n = {{tilt_blitz.n}}) and {{tilt_rapid}} per 100 rapid games (n = {{tilt_rapid.n}}). The chart shows one standard error.
+
+== check | A second look | The same counts on 2026 games | Replication on November 2026
+One day can be odd. So I ran the same counts on {{games_2026}} games from the first {{hours_2026}} hours of November 2026.
+
+<table><thead><tr><th>What I counted</th><th class="num">2025</th><th class="num">2026</th></tr></thead><tbody>
+<tr><td>3 min, no extra seconds: lost on time</td><td class="num">{{tc_180_0}}</td><td class="num">{{tc_180_0_2026}}</td></tr>
+<tr><td>3 min + 2 seconds: lost on time</td><td class="num">{{tc_180_2}}</td><td class="num">{{tc_180_2_2026}}</td></tr>
+<tr><td>10 min, no extra seconds: lost on time</td><td class="num">{{tc_600_0}}</td><td class="num">{{tc_600_0_2026}}</td></tr>
+<tr><td>Under 1200, 5 to 9 points behind: still won</td><td class="num">{{back_m20_r1_b2}}</td><td class="num">{{back_2026_under1200}}</td></tr>
+<tr><td>2000 and up, 5 to 9 points behind: still won</td><td class="num">{{back_m20_r4_b2}}</td><td class="num">{{back_2026_over2000}}</td></tr>
+</tbody></table>
+
+The pattern held: extra seconds help, and weaker players let more leads slip. The clock numbers barely moved. The comeback numbers were higher in 2026, so read those as "about", not as exact.
+
+== limits | What it can't say | Things that happen together | Limits
+S: Nobody was told to play on or to take a break. People chose. So these numbers show what goes together, and cannot prove what causes what.
+
+T: This is observational data. Fatigue, time of day and choice of opponent are not controlled for.
+
+It also covers one site and a few hours. The comeback table only has games where a player asked the computer to check the moves, and people may do that more often after a wild game.

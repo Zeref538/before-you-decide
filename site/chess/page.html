@@ -2,7 +2,7 @@ question: How do I lose fewer games?
 topic: Chess
 app: Tableau
 answer: Keep more time on your clock, do not resign early, and stop after two losses in a row.
-cases: Counted from {{games_2025}} rated games on Lichess, one full day: {{first_day}}.
+cases: Counted from {{games_2025}} rated games on Lichess, about {{hours_2025:0}} hours of play on {{first_day}}.
 tables: time_losses | clock_lead | comebacks | after_losses
 
 == do
@@ -25,7 +25,7 @@ tables: time_losses | clock_lead | comebacks | after_losses
 <article class="tile w5"><h2>After two losses, the next game goes a bit worse</h2><p class="sub">Points per 100 games, compared with what the ratings predict. The next game started within 15 minutes.</p><div id="c-tilt" class="chart"></div></article>
 
 == sure
-<li><b>It is one day of games.</b> A second look at {{games_2026}} games from 2026 gave almost the same clock results.</li>
+<li><b>It is about {{hours_2025:0}} hours of one day.</b> A second look at {{games_2026}} games from 2026 gave almost the same clock results.</li>
 <li><b>The comeback table is not every game.</b> It only covers games where someone asked the computer to check the moves. The smallest box has {{comebacks[move_number=20;rating=2000 and up;behind=9 points or more].games}} games in it.</li>
 <li><b>More time can also be a sign of an easier position.</b> When only even boards are counted, the lead still helps, but less.</li>
 <li><b>These things happen together.</b> That does not prove one causes the other. Tired players may lose more with or without a break.</li>

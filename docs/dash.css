@@ -184,3 +184,31 @@ a.tile.map { overflow: hidden; }
 .pick input[type="range"] { display: block; width: min(300px, 100%); min-height: 44px; margin: 6px 0 0; accent-color: var(--proj); }
 .pick input[type="text"] { min-width: min(300px, 100%); }
 .near { max-width: 68ch; margin-bottom: 18px; } .near .say { font-size: 18px; margin: 0 0 6px; } .near .say b { color: var(--proj); } .near .say.stop b { color: var(--ink); } .near p { margin: 0; }
+
+/* A dashboard chart inside a case study: the chapter card is already the frame. */
+.tile.fig { margin: 34px 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.tile.fig h3 { margin: 0; font-size: 21px; line-height: 1.25; letter-spacing: -.02em; }
+.console-main > .fig:last-child { margin-bottom: 0; }
+.console-main > #where { margin: 8px 0 0; }
+
+/* The site has one typeface, tables and legends included. */
+.legend, th { font-family: inherit; } td.num, th.num { font-family: inherit; font-variant-numeric: normal; }
+
+/* case-study hero: everything on one 1366 x 768 laptop screen */
+.hero .play { display: grid; gap: 14px; padding: 16px 22px; margin: 0; max-width: none; }
+.hero .play .big { font-size: 46px; margin: 0; } .hero .play .big.name { font-size: 30px; }
+.hero .play .say { font-size: 16.5px; } .hero .play .small, .hero .out .chart { margin: 0; }
+@media (min-width: 901px) {
+  .hero .console-body { padding-top: 24px; grid-template-rows: auto auto auto auto auto 1fr auto; }
+  .hero h1 { margin: 4px 0 14px; font-size: clamp(52px, 5vw, 84px); line-height: .92; letter-spacing: -.055em; }
+  .hero .display { font-size: clamp(25px, 2.15vw, 34px); line-height: 1.18; max-width: 34ch; margin-bottom: 14px; }
+  .hero .side-lede { padding-top: 16px; margin-bottom: 12px; }
+  .hero .try { padding-top: 16px; margin-bottom: 10px; }
+  .hero .out { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px 22px; align-items: center; padding-top: 14px; border-top: 1px solid var(--rule); }
+  .hero .out > :not(.big, .say), .hero .out > .big.name, .hero .out > .big.name + .say { grid-column: 1 / -1; }
+  .hero .steps li { padding-top: 11px; padding-bottom: 12px; }
+  .hero .pair { grid-template-columns: 2fr 3fr; } .hero .pair > :not(label, fieldset) { grid-column: 1 / -1; }
+  .hero .play ul.plain { margin: 0; } .hero .play ul.plain li { padding: 7px 0; }
+}
+/* the dashboard shows the little chart too, so a short screen can leave it out */
+@media (min-width: 901px) and (max-height: 860px) { .hero .out .chart { display: none; } }

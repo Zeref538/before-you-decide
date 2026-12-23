@@ -12,21 +12,21 @@
       const [bold, rest] = r.first_charted[0] === "1" ? ["Do not relax yet.", "Most songs that start this fast are gone in a month. Spend your effort on weeks two to four."] : ["It is worth more of your time.", "People found this song and came back to it. Keep it in front of them."];
       const d = el("div", { class: "chart" });
       box.querySelector(".out").replaceChildren(el("p", { class: "big" }, `${v} of 100`), el("p", { class: "say" }, el("b", {}, bold), " " + rest), d,
-        el("p", { class: "small muted" }, `Songs still charting 30 days later, from ${num(r.songs)} songs like this.${r.songs < 50 ? " That is a small group, so read it as a rough guess." : ""}`));
-      dots(d, 100, v, `${v} of 100 songs were still charting after 30 days`);
+        el("p", { class: "small muted" }, `Songs that spent 30 days or more on the chart, from ${num(r.songs)} songs like this.${r.songs < 50 ? " That is a small group, so read it as a rough guess." : ""}`));
+      dots(d, 100, v, `${v} of 100 songs spent 30 days or more on the chart`);
     });
   });
 
   draw("c-stay", box => onPick(where, () => {
     const data = mine("survival"), days = uniq(data.map(r => r.day)), y = g => days.map(d => data.find(r => r.day === d && r.group_name === g).still_charting_pct);
-    lines(box, { x: days.map(String), ticks: [0, 6, 29, 59, 89], xname: d => "Day " + d, xhead: "Day", min: 0, max: 100, height: 300, fmt: v => pct(v), tip: v => pct(v, 1), label: `Songs still charting by day, ${chart()}`,
+    lines(box, { x: days.map(String), ticks: [0, 6, 29, 59, 89], xname: d => d + (d === "1" ? " day or more" : " days or more"), xhead: "Days", min: 0, max: 100, height: 300, fmt: v => pct(v), tip: v => pct(v, 1), label: `Songs that reached each number of days, ${chart()}`,
       series: [{ name: "Charted later", y: y("After 2 days"), hi: true }, { name: "Charted in the first 2 days", y: y("First 2 days") }] });
   }));
 
   const stay = (box, name, label, head) => onPick(where, () => {
     const data = mine(name);
     cols(box, data, { value: r => r.stayed_30_days_pct, label, show: r => pct(r.stayed_30_days_pct), sub: r => `${num(r.songs)} songs`, hi: r => r.stayed_30_days_pct === Math.max(...data.map(x => x.stayed_30_days_pct)), max: name === "by_gap" ? 85 : 50 });
-    box.append(table([head, "Songs", "Still charting after 30 days"], data.map(r => [label(r), num(r.songs), pct(r.stayed_30_days_pct, 1)])));
+    box.append(table([head, "Songs", "30 days or more"], data.map(r => [label(r), num(r.songs), pct(r.stayed_30_days_pct, 1)])));
   });
   draw("c-gap", box => stay(box, "by_gap", when, "First charted"));
   draw("c-once", box => stay(box, "songs_at_once", r => r.same_day_songs, "Songs that day"));

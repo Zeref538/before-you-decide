@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paying less for AI | Case study</title>
+<meta name="description" content="How prices and blind votes for 234 AI models were joined to show which ones are worth paying for.">
+<meta property="og:title" content="Paying less for AI | Case study">
+<meta property="og:description" content="How prices and blind votes for 234 AI models were joined to show which ones are worth paying for.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/ai-prices/case-study.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+<div class="seg" role="group" aria-label="Reading level"><button id="m-plain" aria-pressed="true">Simple</button><button id="m-expert" aria-pressed="false">Technical</button></div>
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<header class="hero"><div class="console"><div class="console-body"><div class="console-side">
+<div class="hero-kick"><p class="caps lined">Case study: AI prices</p></div>
+<h1>Paying less for <span class="it">AI</span></h1>
+<p class="spec it">234 AI models, list of 20 December 2026</p>
+<p class="lede side-lede" data-mode="plain">New AI models come out all the time, and the dear ones sound like the safe choice. I checked what the extra money buys.</p>
+<p class="lede side-lede" data-mode="expert">Arena publishes ratings from blind side-by-side votes, and LiteLLM publishes list prices. Neither has both, so I joined them by model name.</p>
+<dl class="specs"><div><dt>Question</dt><dd>Which AI is worth paying for?</dd></div><div><dt>Data</dt><dd>Arena votes, LiteLLM prices</dd></div><div><dt>Built with</dt><dd>Python, DuckDB, Tableau</dd></div><div><dt>Weak spot</dt><dd>Votes measure taste, not truth</dd></div></dl>
+<div class="side-cta"><a class="pill" href="./">Open the dashboard</a><p class="small muted">Free, no account, works on a phone.</p></div>
+</div><div class="console-main">
+<p class="display">I put prices beside people's votes, so you can see how little the expensive models add for most jobs.</p>
+<ol class="steps"><li><span class="it">1</span><b>Join</b> votes and prices by name</li><li><span class="it">2</span><b>Work out</b> wins against the top model</li><li><span class="it">3</span><b>Find</b> the cheapest one that's close</li></ol>
+<p class="caps try">Try it here</p>
+<div class="play" id="tool">
+<div class="two">
+<label>What do you need it for?<select name="task"></select></label>
+<label>Most you would pay<select name="budget"></select></label>
+</div>
+<div class="out" aria-live="polite"></div>
+<p class="small muted">Prices are for a million tokens, about 750,000 words of reading and writing together.</p>
+</div>
+
+</div></div></div></header>
+<div class="page-grid"><nav class="rail" aria-label="Chapters"><p class="caps rail-h">Contents</p></nav>
+<main id="main">
+<section class="panel-sec" id="data"><div class="console">
+<div class="console-head"><span class="step-no">01</span><span class="caps">The data</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Two public lists, one with votes and one with prices</h2><h2 data-mode="expert">Arena ratings joined to LiteLLM list prices</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">On Arena, people type a question, see two answers with no names, and pick the better one. LiteLLM is a free tool that keeps a list of what each AI company charges.</p>
+<p data-mode="expert">I kept models with at least 500 votes in a category and a price in LiteLLM's MIT-licensed price file. 234 models are left in the overall list.</p>
+<p>My first price list came from another site. Then I read its terms, and they don't allow copying the prices. I threw that version out and started again with the LiteLLM file, which anyone may reuse.</p>
+</div></div></div></section><section class="panel-sec" id="names"><div class="console">
+<div class="console-head"><span class="step-no">02</span><span class="caps">Matching names</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">The same model has many spellings</h2><h2 data-mode="expert">Joining on a cleaned name</h2></div></div>
+<div class="console-main">
+<p>One list says "GLM-5.3 (Max)" and the other says "zai/glm-5.3". A computer sees two different models.</p>
+<p data-mode="plain">So I wrote a small cleaner that removes the extras and leaves the plain name. A model that still had no match was left out, not guessed.</p>
+<p data-mode="expert">The cleaner drops the seller prefix, brackets, date stamps and the word "preview", and turns 4-5 into 4.5. When a model is listed once per thinking level, its best rating is kept. When several companies sell it, the maker's own price is used, or the middle price if the maker has none.</p>
+</div></div></div></section><section class="panel-sec" id="price"><div class="console">
+<div class="console-head"><span class="step-no">03</span><span class="caps">One price</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Reading costs less than writing</h2><h2 data-mode="expert">A 3 to 1 blend of input and output price</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">AI companies charge for the text you send and, at a higher rate, for the text you get back. I mixed three parts reading with one part writing to get one number for each model.</p>
+<p data-mode="expert">Price is (3 x input + output) / 4, in dollars per million tokens. A long-form writing job leans to the output price, so its real cost is higher than this blend.</p>
+<p>A million tokens is about 750,000 words. GLM-5.3-Flash costs $0.24 for that much, and GPT-6.3 Astra costs $16.</p>
+</div></div></div></section><section class="panel-sec" id="worth"><div class="console">
+<div class="console-head"><span class="step-no">04</span><span class="caps">What money buys</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">94 of 100 models lose to a cheaper one</h2><h2 data-mode="expert">94% of models are beaten at a lower price</h2></div></div>
+<div class="console-main">
+<p>Each dot is a model. The coloured ones are the best you can get at their price.</p>
+<figure class="tile fig"><h3>Paying more stops helping quite early</h3><p class="sub">Each dot is one AI model. Further right costs more, further up is liked more.</p><div class="pick"><label>What is it for?<select name="task"></select></label></div><div id="c-map" class="chart"></div></figure>
+<p data-mode="plain">The top model wins 61 of 100 votes against the cheap one. If they were equally good it would win 50. That's a real lead, but a small one for the price.</p>
+<p data-mode="expert">Win rates come from the ratings with the Elo formula: 100 / (1 + 10^(gap / 400)). They are worked out from two scores, not counted from votes between those two models.</p>
+</div></div></div></section><section class="panel-sec" id="job"><div class="console">
+<div class="console-head"><span class="step-no">05</span><span class="caps">Pick by the job</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">The winner changes with the task</h2><h2 data-mode="expert">Cheapest model within 60 of 100 votes</h2></div></div>
+<div class="console-main">
+<p>For coding, the top model costs 91 times as much as MiMo-V2.6-Flash, and people still pick the cheap one about 40 times in 100.</p>
+<figure class="tile fig"><h3>The cheap one that keeps up, job by job</h3><p class="sub">How many times cheaper than the top model, among those that still win at least 40 of 100 votes against it</p><div id="c-close" class="chart"></div></figure>
+<p>In creative writing the gap is smaller: the best cheap choice, Gemini 3.8 Flash, costs about a fifth of the top one. So the dashboard asks for your job first, then your budget.</p>
+<p data-mode="expert">"Close" means the top model wins at most 60 of 100 votes. I chose that line myself. A stricter line gives dearer picks.</p>
+</div></div></div></section><section class="panel-sec" id="top"><div class="console">
+<div class="console-head"><span class="step-no">06</span><span class="caps">The top spot</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">First place is almost a tie</h2><h2 data-mode="expert">Overlapping scores at the top</h2></div></div>
+<div class="console-main">
+<p>GPT-6.3 Astra has 5,008 votes, and its true score is likely between 1,537 and 1,558. It beats Gemini 4 Carbon in only 51 of 100 votes.</p>
+<figure class="tile fig"><h3>The best ten are close to a tie</h3><p class="sub">Votes won out of 100 against the top model, all jobs together</p><div id="c-top" class="chart"></div></figure>
+<p>So "number one" can change next week without anything getting better or worse. That's why the advice is about price groups, not about one winner.</p>
+</div></div></div></section><section class="panel-sec" id="limits"><div class="console">
+<div class="console-head"><span class="step-no">07</span><span class="caps">What it can't say</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">People vote for what they like</h2><h2 data-mode="expert">Limits</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Nobody checked whether the answers were right. A friendly wrong answer can win a vote, so check important facts yourself.</p>
+<p data-mode="expert">Arena ratings measure preference. They are no substitute for a test on your own task.</p>
+<p>These are list prices from one day. Models that think before answering use extra tokens, so your bill can be higher than the price suggests.</p>
+</div></div></div></section>
+</main></div>
+<section class="closing"><p class="display closing-line">Start cheap. Pay more only when it <span class="it">fails you.</span></p></section><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Builds and measures small software projects. This page is one of his case studies.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="./">Live dashboard</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/ai-prices">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>AI prices</span><span>Made with Tableau</span><span>Code is MIT</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>

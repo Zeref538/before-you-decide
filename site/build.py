@@ -225,10 +225,24 @@ def dashboard(slug, metas):
     write(DOCS / slug / "page.js", (SITE / slug / "page.js").read_text("utf-8"))
 
 
-def both(text):
-    """A paragraph that starts with 'S:' is for Simple, 'T:' for Technical; the rest is for both."""
+def figure(slug, name):
+    """The dashboard card (or the picker line) that holds this id, as a figure for the case study."""
+    text = (SITE / slug / "page.html").read_text("utf-8")
+    blocks = re.findall(r"<article .*?</article>", text, re.S)
+    found = [b for b in blocks if f'id="{name}"' in b] or [line for line in text.splitlines() if f'id="{name}"' in line]
+    if len(found) != 1:
+        sys.exit(f"{slug}: {len(found)} dashboard cards hold {name}, wanted 1")
+    card = re.sub(r'^<article class="tile [^"]*">', '<figure class="tile fig">', found[0])
+    return card.replace("</article>", "</figure>").replace("<h2>", "<h3>").replace("</h2>", "</h3>")
+
+
+def both(slug, text):
+    """A paragraph that starts with 'S:' is for Simple, 'T:' for Technical, '[id]' is a dashboard chart; the rest is for both."""
     out = []
     for block in re.split(r"\n\s*\n", text):
+        if chart := re.fullmatch(r"\[([\w-]+)\]", block.strip()):
+            out.append(figure(slug, chart[1]))
+            continue
         mode = {"S:": "plain", "T:": "expert"}.get(block[:2])
         if mode:
             out.append(f'<p data-mode="{mode}">{block[2:].strip()}</p>')
@@ -243,7 +257,8 @@ def case(slug, meta):
     specs = "".join("<div><dt>{}</dt><dd>{}</dd></div>".format(*c[f"spec{i}"].split(" | ")) for i in range(1, 5))
     steps = "".join("<li><span class=\"it\">{}</span><b>{}</b> {}</li>".format(i, *c[f"step{i}"].split(" | ")) for i in range(1, 4))
     hero = f"""<header class="hero"><div class="console"><div class="console-body"><div class="console-side">
-<div class="hero-kick"><p class="caps lined">Case study: {meta["topic"]}</p><h1>{c["title"]}</h1></div>
+<div class="hero-kick"><p class="caps lined">Case study: {meta["topic"]}</p></div>
+<h1>{c["title"]}</h1>
 <p class="spec it">{c["spec"]}</p>
 <p class="lede side-lede" data-mode="plain">{c["simple"]}</p>
 <p class="lede side-lede" data-mode="expert">{c["technical"]}</p>
@@ -262,7 +277,7 @@ def case(slug, meta):
 <div class="console-head"><span class="step-no">{i:02}</span><span class="caps">{label}</span></div>
 <div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">{plain}</h2><h2 data-mode="expert">{expert}</h2></div></div>
 <div class="console-main">
-{both(text)}
+{both(slug, text)}
 </div></div></div></section>""")
     body = f"""{hero}
 <div class="page-grid"><nav class="rail" aria-label="Chapters"><p class="caps rail-h">Contents</p></nav>
@@ -272,7 +287,7 @@ def case(slug, meta):
 <section class="closing"><p class="display closing-line">{c["closing"]}</p></section>"""
     foot = footer("../", "Builds and measures small software projects. This page is one of his case studies.",
                   [("./", "Live dashboard"), (REPO, "Source code"), (f"{REPO}/tree/main/data/{slug}", "Data as CSV")],
-                  [meta["topic"], f"Made with {meta['app']}", "Every number is counted from the data"])
+                  [meta["topic"], f"Made with {meta['app']}", "Code is MIT"])
     text = page(f"{re.sub('<[^>]+>', '', c['title'])} | Case study", c["about"], body + foot, "../",
                 ["data.js"] + (["../land.js"] if "land" in meta else []) + ["../charts.js", "page.js", "../site.js"],
                 slug + "/case-study.html", '<a href="../">Before you decide</a>', switch=True)

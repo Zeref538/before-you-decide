@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After the big one | Case study</title>
+<meta name="description" content="How 26 years of earthquakes were turned into advice for the days after a strong quake.">
+<meta property="og:title" content="After the big one | Case study">
+<meta property="og:description" content="How 26 years of earthquakes were turned into advice for the days after a strong quake.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/earthquakes/case-study.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+<div class="seg" role="group" aria-label="Reading level"><button id="m-plain" aria-pressed="true">Simple</button><button id="m-expert" aria-pressed="false">Technical</button></div>
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<header class="hero"><div class="console"><div class="console-body"><div class="console-side">
+<div class="hero-kick"><p class="caps lined">Case study: Earthquakes</p></div>
+<h1>After the <span class="it">big one</span></h1>
+<p class="spec it">143,585 earthquakes, 2000 to 2025</p>
+<p class="lede side-lede" data-mode="plain">The shaking stops and everyone asks the same thing: is it over? I counted what came next, thousands of times.</p>
+<p class="lede side-lede" data-mode="expert">For every shallow quake of 5.5 or more with nothing as big nearby in the month before, I counted what followed within 100 km and 30 days, then compared it with random dates.</p>
+<dl class="specs"><div><dt>Question</dt><dd>What happens after a strong quake?</dd></div><div><dt>Data</dt><dd>US Geological Survey, whole world</dd></div><div><dt>Built with</dt><dd>DuckDB, Python, Tableau</dd></div><div><dt>Weak spot</dt><dd>World averages, not your town</dd></div></dl>
+<div class="side-cta"><a class="pill" href="./">Open the dashboard</a><p class="small muted">Free, no account, works on a phone.</p></div>
+</div><div class="console-main">
+<p class="display">I looked at what the ground did after every strong quake, to see how long people should stay ready.</p>
+<ol class="steps"><li><span class="it">1</span><b>Find</b> each strong first quake</li><li><span class="it">2</span><b>Count</b> quakes near it for 30 days</li><li><span class="it">3</span><b>Compare</b> random dates, same places</li></ol>
+<p class="caps try">Try it here</p>
+<div class="play" id="tool">
+<label>How strong was the first quake?<select name="size"></select></label>
+<fieldset class="opts"><legend>Another strong one within</legend><label><input type="radio" name="days" value="1" checked><span>1 day</span></label><label><input type="radio" name="days" value="3"><span>3 days</span></label><label><input type="radio" name="days" value="7"><span>7 days</span></label><label><input type="radio" name="days" value="30"><span>30 days</span></label></fieldset>
+<div class="out" aria-live="polite"></div>
+</div>
+
+</div></div></div></header>
+<div class="page-grid"><nav class="rail" aria-label="Chapters"><p class="caps rail-h">Contents</p></nav>
+<main id="main">
+<section class="panel-sec" id="data"><div class="console">
+<div class="console-head"><span class="step-no">01</span><span class="caps">The data</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Every quake the world's sensors caught</h2><h2 data-mode="expert">USGS catalogue, magnitude 4.5 and up</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">The US Geological Survey keeps a public list of earthquakes. I took every one of 4.5 or more since 2000 and kept those near the surface.</p>
+<p data-mode="expert">The source is the USGS event service, pulled one year at a time as CSV. I kept events down to 70 km deep: 143,585 rows, of which 3,065 are 6 or more.</p>
+<p>Smaller quakes are left out on purpose. Far from a sensor many of them go unseen, so counting them would make some countries look calmer than they are.</p>
+</div></div></div></section><section class="panel-sec" id="first"><div class="console">
+<div class="console-head"><span class="step-no">02</span><span class="caps">The first quake</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">What counts as a first one?</h2><h2 data-mode="expert">Defining a mainshock without hindsight</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">A strong quake can itself be the follow-up of another one. So I only started counting at a quake of 5.5 or more that had nothing as big within 100 km in the 30 days before it. That left 7,498 of them.</p>
+<p data-mode="expert">An event qualifies at 5.5 or more if no event of equal or larger size sits within 100 km in the previous 30 days (n = 7,498). The rule looks only backward, so a first quake can turn out to be the smaller one.</p>
+<p>Looking only backward matters. On the day itself nobody knows if a bigger one is coming, so the count can't know either.</p>
+</div></div></div></section><section class="panel-sec" id="next"><div class="console">
+<div class="console-head"><span class="step-no">03</span><span class="caps">What came next</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">The bigger the first, the surer the next</h2><h2 data-mode="expert">91.7% after magnitude 7, 35.1% after 5.5</h2></div></div>
+<div class="console-main">
+<figure class="tile fig"><h3>The bigger the first quake, the surer the next one</h3><p class="sub">How often another quake of 5 or more came within 100 km</p><div id="c-next" class="chart"></div></figure>
+<table><thead><tr><th>First quake</th><th class="num">Another within 1 day</th><th class="num">Within 30 days</th></tr></thead><tbody>
+<tr><td>7.0 or more</td><td class="num">83%</td><td class="num">92%</td></tr>
+<tr><td>6.5 to 6.9</td><td class="num">56%</td><td class="num">70%</td></tr>
+<tr><td>6.0 to 6.4</td><td class="num">31%</td><td class="num">50%</td></tr>
+<tr><td>5.5 to 5.9</td><td class="num">19%</td><td class="num">35%</td></tr>
+</tbody></table>
+<p>"Another" means a quake of 5 or more within 100 km. The top group is the smallest, 276 quakes in 26 years.</p>
+</div></div></div></section><section class="panel-sec" id="when"><div class="console">
+<div class="console-head"><span class="step-no">04</span><span class="caps">The first day</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Do not go back in for your things</h2><h2 data-mode="expert">Timing of the later quakes</h2></div></div>
+<div class="console-main">
+<p>The later quakes crowd into the first hours. After a quake of 7 or more, 49% of the month's later quakes came in the first 24 hours.</p>
+<figure class="tile fig"><h3>Many come on the first day</h3><p class="sub">When the later quakes of the first 30 days came</p><div class="pick"><label>First quake<select name="size"></select></label></div><div id="c-when" class="chart"></div></figure>
+<p data-mode="plain">That is why the advice splits in two. Stay away from cracked buildings on day one, and keep your shoes and torch ready for the whole month.</p>
+<p data-mode="expert">Shares are of all later events of 5 or more in the 30-day window, pooled over the first quakes in each size group. A long sequence therefore counts for more than a short one.</p>
+</div></div></div></section><section class="panel-sec" id="fair"><div class="console">
+<div class="console-head"><span class="step-no">05</span><span class="caps">A fair comparison</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Some places shake all the time</h2><h2 data-mode="expert">Random dates as the control</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Japan has many quakes, so two close together there can be chance. To check, I took the same places on random dates and counted again.</p>
+<p data-mode="expert">Each first quake got 5 random dates at the same location (n = 37,490). That holds the place fixed and changes only whether a strong quake had just happened.</p>
+<figure class="tile fig"><h3>Sometimes the first one is only the warning</h3><p class="sub">After a quake of 5.5 or more, how often one as big or bigger came within 100 km. The grey bars are random dates in the same places.</p><div id="c-bigger" class="chart"></div></figure>
+<p>Within 30 days, 10% of strong quakes were followed by one as big or bigger. On random dates in the same places it was 3%.</p>
+</div></div></div></section><section class="panel-sec" id="near"><div class="console">
+<div class="console-head"><span class="step-no">06</span><span class="caps">Near you</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">The same map for 1,251 cities</h2><h2 data-mode="expert">Strong quakes within 200 km of a city</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">World averages feel far away. So the first chart lets you type a city and see how many strong quakes came near it since 2000.</p>
+<p data-mode="expert">The page holds the 3,065 strong events and 1,251 cities, and works out the distances in the browser.</p>
+<figure class="tile fig"><h3>Cities with the most strong quakes nearby</h3><p class="sub">Quakes of 6 or more within 200 km, 2000 to 2025</p><div id="c-cities" class="chart"></div></figure>
+<p>Davao had 36 quakes of 6 or more within 200 km, in 17 different years. Manila had 5.</p>
+</div></div></div></section><section class="panel-sec" id="limits"><div class="console">
+<div class="console-head"><span class="step-no">07</span><span class="caps">What it can't say</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">A chance is not a forecast</h2><h2 data-mode="expert">Limits</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">These numbers say how often something happened after other quakes. They can't tell you what this one will do. Your local earthquake office comes first.</p>
+<p data-mode="expert">The rates are pooled over the whole world and across fault types, and each one ignores depth and local history. They are base rates, not a model such as ETAS.</p>
+<p>Nobody can name the date of a quake. If someone does, that is the one to ignore.</p>
+</div></div></div></section>
+</main></div>
+<section class="closing"><p class="display closing-line">The first day matters most. The month still <span class="it">counts.</span></p></section><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Builds and measures small software projects. This page is one of his case studies.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="./">Live dashboard</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/earthquakes">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Earthquakes</span><span>Made with Tableau</span><span>Code is MIT</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../land.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>

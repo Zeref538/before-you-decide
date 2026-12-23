@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spotting a scam email | Case study</title>
+<meta name="description" content="How 12,864 caught scam emails were turned into three things to check before you click.">
+<meta property="og:title" content="Spotting a scam email | Case study">
+<meta property="og:description" content="How 12,864 caught scam emails were turned into three things to check before you click.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/scam-emails/case-study.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+<div class="seg" role="group" aria-label="Reading level"><button id="m-plain" aria-pressed="true">Simple</button><button id="m-expert" aria-pressed="false">Technical</button></div>
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<header class="hero"><div class="console"><div class="console-body"><div class="console-side">
+<div class="hero-kick"><p class="caps lined">Case study: Scam emails</p></div>
+<h1>Spotting a <span class="it">scam email</span></h1>
+<p class="spec it">12,864 scam emails, 2023 to 2026</p>
+<p class="lede side-lede" data-mode="plain">Everybody says "be careful with email". Careful how? I took a public pile of real scams and counted which signs show up most.</p>
+<p class="lede side-lede" data-mode="expert">The messages are raw .eml files caught by honeypot inboxes. I parsed the headers, the results of the sender checks, the links and the attachments.</p>
+<dl class="specs"><div><dt>Question</dt><dd>Is this email a scam?</dd></div><div><dt>Data</dt><dd>Phishing Pot, 12,864 emails</dd></div><div><dt>Built with</dt><dd>Python, Power BI</dd></div><div><dt>Weak spot</dt><dd>No ordinary emails to compare with</dd></div></dl>
+<div class="side-cta"><a class="pill" href="./">Open the dashboard</a><p class="small muted">Free, no account, works on a phone.</p></div>
+</div><div class="console-main">
+<p class="display">I counted what 12,864 real scam emails have in common, so you know where to look first.</p>
+<ol class="steps"><li><span class="it">1</span><b>Read</b> the sender, checks and links</li><li><span class="it">2</span><b>Compare</b> the name with the address</li><li><span class="it">3</span><b>Drop</b> signs that prove nothing</li></ol>
+<p class="caps try">Try it here</p>
+<div class="play pair" id="tool">
+<label>Who does the email say it is from?<select name="brand"></select></label>
+<label>What is the sender's address?<input type="text" name="from" value="service@paypal.com.account-help.example" autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="email"></label>
+<div class="out" aria-live="polite"></div>
+<p class="small muted">That address is an example. Type yours over it. Nothing you type leaves this page.</p>
+</div>
+
+</div></div></div></header>
+<div class="page-grid"><nav class="rail" aria-label="Chapters"><p class="caps rail-h">Contents</p></nav>
+<main id="main">
+<section class="panel-sec" id="data"><div class="console">
+<div class="console-head"><span class="step-no">01</span><span class="caps">The data</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">A public pile of real scams</h2><h2 data-mode="expert">12,864 raw messages from honeypots</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Phishing Pot is a free collection of scam emails. Its owner runs trap inboxes: addresses nobody uses, so whatever lands there is junk or a trick.</p>
+<p data-mode="expert">Phishing Pot is a GitHub repository of .eml files collected by honeypots. The collection keeps growing, so the download script is fixed to one commit and gives the same 12,864 files every time.</p>
+<p data-mode="plain">Opening scams is risky, so a program read them as plain text. It opened no link and no attached file, and the results here are only counts.</p>
+<p data-mode="expert">The files were read from the archive in memory as text. Nothing was rendered, no link was requested and no attachment was opened. The saved tables hold counts only.</p>
+</div></div></div></section><section class="panel-sec" id="address"><div class="console">
+<div class="console-head"><span class="step-no">02</span><span class="caps">Name and address</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">91 of 100 used an address the company doesn't own</h2><h2 data-mode="expert">91.1% of brand names had a domain that didn't match</h2></div></div>
+<div class="console-main">
+<p>Anyone can type "PayPal" as their name. 1,004 of these emails used the name of one of 13 known companies, and 91% of them came from somewhere else.</p>
+<figure class="tile fig"><h3>The name says PayPal. The address does not.</h3><p class="sub">Scam emails that used a company's name, and how many came from an address that is not the company's</p><div id="c-brands" class="chart"></div></figure>
+<p>My first list of real Microsoft addresses included outlook.com. That was a mistake: anybody can open a free outlook.com address, so it proves nothing about Microsoft. I took it out and counted again.</p>
+<p data-mode="plain">Bradesco, a bank in Brazil, is the odd one. 67% of its fakes had a wrong address, so a third showed the bank's real one. Forging an address is possible.</p>
+<p data-mode="expert">Bradesco is the outlier at 66.9% (n = 245). Of all 89 messages with a matching domain, 2.2% passed SPF, DKIM and DMARC, so most of those were spoofed.</p>
+</div></div></div></section><section class="panel-sec" id="checks"><div class="console">
+<div class="console-head"><span class="step-no">03</span><span class="caps">Security checks</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Two in three scams pass a check</h2><h2 data-mode="expert">SPF, DKIM and DMARC say who, not whether they're honest</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Mail services check whether an email really came from the address it shows. It sounds like a scam filter, but a scammer who owns an address passes with no trouble.</p>
+<p data-mode="expert">Of 5,988 messages from 2026 with a recorded result, 66.9% passed at least one of the three checks and 14.5% passed all of them.</p>
+<figure class="tile fig"><h3>Two in three scams pass a security check</h3><p class="sub">Share of scam emails that passed the checks mail services run (named SPF, DKIM and DMARC)</p><div id="c-checks" class="chart"></div></figure>
+<p>So "passed the security checks" is on the list of things to ignore. In 2023 49% of the scams passed at least one, and in 2026 it was 67%.</p>
+</div></div></div></section><section class="panel-sec" id="starter"><div class="console">
+<div class="console-head"><span class="step-no">04</span><span class="caps">The new trick</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">From 4 to 40 in 100 in one year</h2><h2 data-mode="expert">onmicrosoft.com went from 3.5% to 40.3%</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Every new Microsoft business account comes with a free address ending in onmicrosoft.com. It looks official, and scammers noticed.</p>
+<p data-mode="expert">The share is counted over messages with a readable From domain (n = 6,227 in 2026). New tenants get the domain before they add their own.</p>
+<figure class="tile fig"><h3>A new trick: free addresses from Microsoft</h3><p class="sub">Share of scams sent from an address ending in onmicrosoft.com, which comes with every new Microsoft business account</p><div id="c-starter" class="chart"></div></figure>
+<p>Free Gmail-style addresses went the other way, from 13% to 1%. The jump could be a single large campaign, so I'd check it again before building a rule on it.</p>
+</div></div></div></section><section class="panel-sec" id="words"><div class="console">
+<div class="console-head"><span class="step-no">05</span><span class="caps">The bait</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">A prize, or a hurry</h2><h2 data-mode="expert">Theme words in 6,233 messages from 2026</h2></div></div>
+<div class="console-main">
+<p>A prize or reward was in 32% of the 2026 scams, and "act now" words were in 27%.</p>
+<figure class="tile fig"><h3>Prizes and panic do most of the work</h3><p class="sub">Share of 2026 scam emails with words like these. One email can use several.</p><div id="c-themes" class="chart"></div></figure>
+<p>99% had a link and only 1.6% had a file attached. The advice "don't open strange files" is still right, but the link is where these emails want you to go.</p>
+<p data-mode="expert">Themes come from a word list searched in the message text, so one email can count for several, and wording outside the list is missed.</p>
+</div></div></div></section><section class="panel-sec" id="limits"><div class="console">
+<div class="console-head"><span class="step-no">06</span><span class="caps">What it can't say</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">A sign is a reason to check</h2><h2 data-mode="expert">Limits</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">I had scams only, with no ordinary emails beside them. Real companies send links too. So a link alone doesn't make an email a scam.</p>
+<p data-mode="expert">With no legitimate mail in the sample, there is no false positive rate. These numbers describe scams. They are not the accuracy of a detector.</p>
+<p>Trap inboxes also catch mass mailings. A scam written for one person, with their name and their boss's name, would not show up here.</p>
+</div></div></div></section>
+</main></div>
+<section class="closing"><p class="display closing-line">Ignore the name. Read what comes <span class="it">after the @.</span></p></section><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Builds and measures small software projects. This page is one of his case studies.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="./">Live dashboard</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/scam-emails">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Scam emails</span><span>Made with Power BI</span><span>Code is MIT</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>

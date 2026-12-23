@@ -1,0 +1,87 @@
+title: Making a <span class="it">song last</span>
+about: How two years of Spotify's daily top 200 were turned into release advice for musicians.
+spec: {{rows}} chart places, {{songs}} songs
+statement: I followed every new song on three Spotify charts, to see which ones stay after the first excitement.
+simple: A big first day looks like a hit. I wanted to know what happens to that song a month later.
+technical: Daily top 200 charts carry a rank, plays and a release date. That's enough to follow each song from its first chart day and compare groups by how it arrived.
+spec1: Question | What makes a song last?
+spec2: Data | Spotify daily charts, 2024 to 2026
+spec3: Built with | DuckDB, Python, Tableau
+spec4: Weak spot | Only songs that reached the top 200
+step1: Find | each song's first chart day
+step2: Count | its days in the next 90
+step3: Compare | early and late arrivals
+closing: Judge a song on day 30, not on <span class="it">day one.</span>
+
+== data | The data | Three charts, every day | Daily top 200 for the world, the US and the Philippines
+S: Spotify publishes the 200 most played songs of each day. I used three of those lists: the whole world, the United States and the Philippines, from {{from}} to {{to}}.
+
+T: The file is a daily-updated Kaggle dataset under CC BY-SA 4.0. I kept the global, US and PH charts, {{rows}} rows in all.
+
+The file is 11 GB, because it holds every country, so the program fetches only the three parts it needs. My first try missed the newest 103 days: the file is sorted by country, but the newest days of every country sit in a block at the end.
+
+== fair | A fair race | Every song gets the same 90 days | A fixed 90-day window
+S: A song from last week can't have lasted a month yet. So I counted only songs with 90 days of chart after their first day, and gave each one the same 90.
+
+T: A debut is a song's first day ever on that chart, by Spotify's own day counter. Days on the chart are summed over 90 days and need not be in a row.
+
+== late | Early or late | Slow climbers stay longer | {{world_late_stay30}} against {{world_early_stay30}} on the world chart
+Pick a chart. The graphs below follow it.
+
+[where]
+
+[c-stay]
+
+On the world chart, {{world_late_stay30:0}} of the songs that arrived after their first 2 days spent 30 days or more on it. For songs that arrived right away it was {{world_early_stay30:0}}.
+
+S: The middle early song got {{world_early_middle_days}} days on the world chart. The middle late one got {{world_late_middle_days}}.
+
+T: Median days are {{world_early_middle_days}} (n = {{world_early_middle_days.n}}) and {{world_late_middle_days}} (n = {{world_late_middle_days.n}}). This is selection too: a song that climbs has already shown that people like it.
+
+[c-gap]
+
+== once | One at a time | A pile of songs on one day fades faster | Same-day songs by the same lead artist
+When a famous artist drops an album, ten songs can land on the chart together. Most leave together too.
+
+[c-once]
+
+S: Worldwide, {{songs_at_once[chart=Whole world;same_day_songs=1 song].stayed_30_days_pct:0}} of the songs that arrived alone got 30 days. With 6 or more on the same day, it was {{songs_at_once[chart=Whole world;same_day_songs=6 or more songs].stayed_30_days_pct:0}}.
+
+T: The groups hold {{songs_at_once[chart=Whole world;same_day_songs=1 song].songs}} songs that came alone and {{songs_at_once[chart=Whole world;same_day_songs=6 or more songs].songs}} that came with at least five others, on the world chart and within 14 days of release.
+
+== old | Old songs and Christmas | Your new song competes with the past | Catalogue share and the December spike
+Songs older than 18 months took {{world_old_share:0}} of the plays on the world chart in 2026.
+
+[c-age]
+
+Christmas songs do something no other song can: they come back every year, and they took {{christmas[chart=Whole world;date=2025-12-24].christmas_share_pct:0}} of the world chart's plays on 24 December 2025.
+
+[c-xmas]
+
+== check | A second look | Did it hold in both halves? | Split at 1 November 2025
+One lucky year can fool you. So I split the songs into two periods and counted each one alone.
+
+<table><thead><tr><th>Got 30 days or more</th><th class="num">Before Nov 2025</th><th class="num">After</th></tr></thead><tbody>
+<tr><td>World, arrived early</td><td class="num">{{world_early_h1}}</td><td class="num">{{world_early_h2}}</td></tr>
+<tr><td>World, arrived late</td><td class="num">{{world_late_h1}}</td><td class="num">{{world_late_h2}}</td></tr>
+<tr><td>United States, early</td><td class="num">{{us_early_h1}}</td><td class="num">{{us_early_h2}}</td></tr>
+<tr><td>United States, late</td><td class="num">{{us_late_h1}}</td><td class="num">{{us_late_h2}}</td></tr>
+<tr><td>Philippines, early</td><td class="num">{{ph_early_h1}}</td><td class="num">{{ph_early_h2}}</td></tr>
+<tr><td>Philippines, late</td><td class="num">{{ph_late_h1}}</td><td class="num">{{ph_late_h2}}</td></tr>
+</tbody></table>
+
+The late songs won in all six comparisons. The Philippine groups are small, {{ph_late_h2.n}} to {{ph_early_h1.n}} songs each, so trust the direction there more than the exact number.
+
+== tableau | The Tableau file | Tableau refused it twice | Writing a .twbx by hand
+S: I wrote a program that builds the Tableau file, so it can be made again when the data changes. Tableau refused to open it, twice. First two layout settings were missing. Then it wanted the data in its own file type.
+
+T: The workbook XML is generated in Python. Tableau first rejected it because the dashboard layout had no <code>dim-percentage</code> and <code>measure-percentage</code>, then needed the CSV files converted to <code>.hyper</code> extracts.
+
+Both are fixed in the program that makes all four Tableau files on this site.
+
+== limits | What it can't say | A late start is a sign, not a trick | Limits
+S: These songs all reached the top 200, and most songs never do. This can't tell you how to get there, and holding a song back won't make it last.
+
+T: There is survivorship at the door, because only charting songs are seen. Arrival time is a marker of growing demand, not a treatment anyone assigned.
+
+Christmas songs were found by words in the title, so a few are missed.

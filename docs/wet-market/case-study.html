@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skip two, save more | Case study</title>
+<meta name="description" content="How eight plans for a cheaper market bill were tested on prices they had never seen.">
+<meta property="og:title" content="Skip two, save more | Case study">
+<meta property="og:description" content="How eight plans for a cheaper market bill were tested on prices they had never seen.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/wet-market/case-study.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+<div class="seg" role="group" aria-label="Reading level"><button id="m-plain" aria-pressed="true">Simple</button><button id="m-expert" aria-pressed="false">Technical</button></div>
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<header class="hero"><div class="console"><div class="console-body"><div class="console-side">
+<div class="hero-kick"><p class="caps lined">Case study: Wet market prices</p></div>
+<h1>Skip two, <span class="it">save more</span></h1>
+<p class="spec it">86,251 market prices, Philippines</p>
+<p class="lede side-lede" data-mode="plain">Vegetable prices jump all the time. I wanted a rule a small eatery can use on market day without a computer.</p>
+<p class="lede side-lede" data-mode="expert">Each plan was picked on 2021 to 2023 and scored once on 2024 to 2026, against buying the same basket every month.</p>
+<dl class="specs"><div><dt>Question</dt><dd>What should I skip this month?</dd></div><div><dt>Data</dt><dd>World Food Programme prices</dd></div><div><dt>Built with</dt><dd>DuckDB, Python, Power BI</dd></div><div><dt>Weak spot</dt><dd>Shop prices, no bulk discounts</dd></div></dl>
+<div class="side-cta"><a class="pill" href="./">Open the dashboard</a><p class="small muted">Free, no account, works on a phone.</p></div>
+</div><div class="console-main">
+<p class="display">I tested ways to spend less at the wet market, and the clever one lost to the simple one.</p>
+<ol class="steps"><li><span class="it">1</span><b>Pick</b> rules on the old prices</li><li><span class="it">2</span><b>Lock</b> them, no more changes</li><li><span class="it">3</span><b>Score</b> once on the new prices</li></ol>
+<p class="caps try">Try it here</p>
+<div class="play" id="tool">
+<label>Where do you buy?<select name="province"></select></label>
+<div class="out" aria-live="polite"></div>
+</div>
+
+</div></div></div></header>
+<div class="page-grid"><nav class="rail" aria-label="Chapters"><p class="caps rail-h">Contents</p></nav>
+<main id="main">
+<section class="panel-sec" id="data"><div class="console">
+<div class="console-head"><span class="step-no">01</span><span class="caps">The data</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Prices from markets across the country</h2><h2 data-mode="expert">WFP food prices via HDX</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">The World Food Programme collects food prices from Philippine markets every month. I used 86,251 of them, up to November 2026.</p>
+<p data-mode="expert">The WFP food price file comes from the Humanitarian Data Exchange. After cleaning, 86,251 monthly prices are left. About 1% are gaps filled with the last known price.</p>
+</div></div></div></section><section class="panel-sec" id="rule"><div class="console">
+<div class="console-head"><span class="step-no">02</span><span class="caps">The rule</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Compare each vegetable with itself</h2><h2 data-mode="expert">Price over its own trailing median</h2></div></div>
+<div class="console-main">
+<p>A price tag alone says little. What matters is whether carrots cost more than carrots usually do.</p>
+<p data-mode="plain">So "usual" is the middle price of the past 12 months. On market day you skip the two of eight vegetables that are furthest above it, and spend the money on the other six.</p>
+<p data-mode="expert">Heat is this month's price over the median of the 12 months before it. The plan starts from equal pesos on all eight, drops the top two by heat, and shares their part out over the other six.</p>
+<figure class="tile fig"><h3>What to skip across the country</h3><p class="sub">Number of provinces where each vegetable is one of the two to skip, November 2026</p><div id="c-skip" class="chart"></div></figure>
+</div></div></div></section><section class="panel-sec" id="result"><div class="console">
+<div class="console-head"><span class="step-no">03</span><span class="caps">The result</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">It worked in every place</h2><h2 data-mode="expert">6.3% saved, 29 of 29 markets ahead</h2></div></div>
+<div class="console-main">
+<figure class="tile fig"><h3>Skipping beats stocking up</h3><p class="sub">How much each plan saved from January 2024 to November 2026, compared with buying the same things every month</p><div id="c-plans" class="chart"></div></figure>
+<p>Skipping two vegetables saved 6.3% from January 2024 to November 2026. It came out cheaper in 29 of 29 places, and the worst place still saved 2.8%.</p>
+<table><thead><tr><th>Year</th><th class="num">Saved by skipping two</th></tr></thead><tbody>
+<tr><td>2024</td><td class="num">5.9%</td></tr>
+<tr><td>2025</td><td class="num">5.7%</td></tr>
+<tr><td>2026, to November</td><td class="num">7.3%</td></tr>
+</tbody></table>
+<p>The same idea with meat and fish, skipping one of five, saved 1.7%.</p>
+</div></div></div></section><section class="panel-sec" id="trap"><div class="console">
+<div class="console-head"><span class="step-no">04</span><span class="caps">The onion trap</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">The best rule on paper lost money</h2><h2 data-mode="expert">Overfitting, caught by a holdout</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Onions are famous for price jumps here, so buying them early sounded smart. I tried 18 versions of that rule and kept the best one. On the old prices it saved 2.6%.</p>
+<p data-mode="expert">Eighteen variants of the stock-up rule were scored on 2021 to 2023 and the best one was kept, at 2.6%. Taking the best of 18 guarantees a flattering number.</p>
+<figure class="tile fig"><h3>The onion plan only worked on old prices</h3><p class="sub">Saved by buying red onions early when they look cheap</p><div id="c-onion" class="chart"></div><p class="after">I tried 18 versions of the onion rule and kept the best one. On prices it had never seen, it came out cheaper in only 2 of 60 places. When you test many plans on the same old prices, one of them will look good by luck.</p></figure>
+<p>On prices it had never seen, the same rule lost 1.0%. It came out cheaper in 2 of 60 places.</p>
+<p>If I had stopped at the old prices, this page would tell you to buy sacks of onions.</p>
+</div></div></div></section><section class="panel-sec" id="bill"><div class="console">
+<div class="console-head"><span class="step-no">05</span><span class="caps">Month by month</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">A small saving that keeps coming</h2><h2 data-mode="expert">Index of the two baskets</h2></div></div>
+<div class="console-main">
+<figure class="tile fig"><h3>The smaller bill, month by month</h3><p class="sub">What the vegetables cost. 100 is the usual price.</p><div id="c-bill" class="chart"></div></figure>
+<p data-mode="plain">The two lines are the same shopping bill with and without the rule. It doesn't stop prices from rising. It keeps you a little below them.</p>
+<p data-mode="expert">Both lines are an index where 100 is the usual price. The gap between the lines is the saving, and it is not one lucky month.</p>
+</div></div></div></section><section class="panel-sec" id="limits"><div class="console">
+<div class="console-head"><span class="step-no">06</span><span class="caps">What it can't say</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Your customers get a vote</h2><h2 data-mode="expert">Limits</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">The numbers assume people are happy to eat the other six vegetables. If your menu is printed, that is harder.</p>
+<p data-mode="expert">The basket is equal pesos at average retail prices by province. There are no bulk prices in the data, so a real sack discount could change the rice result.</p>
+<p>Spoilage was a guess: 1% a month for rice, 8% for onions. Even with none at all, both plans still lost.</p>
+</div></div></div></section>
+</main></div>
+<section class="closing"><p class="display closing-line">Skip what jumped. Buy the <span class="it">rest.</span></p></section><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Builds and measures small software projects. This page is one of his case studies.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="./">Live dashboard</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/wet-market">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Wet market prices</span><span>Made with Power BI</span><span>Code is MIT</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>

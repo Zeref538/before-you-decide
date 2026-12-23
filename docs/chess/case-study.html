@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Losing fewer chess games | Case study</title>
+<meta name="description" content="How 1,403,604 public Lichess games were turned into habits that lose you fewer games.">
+<meta property="og:title" content="Losing fewer chess games | Case study">
+<meta property="og:description" content="How 1,403,604 public Lichess games were turned into habits that lose you fewer games.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/chess/case-study.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+<div class="seg" role="group" aria-label="Reading level"><button id="m-plain" aria-pressed="true">Simple</button><button id="m-expert" aria-pressed="false">Technical</button></div>
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<header class="hero"><div class="console"><div class="console-body"><div class="console-side">
+<div class="hero-kick"><p class="caps lined">Case study: Chess</p></div>
+<h1>Losing fewer <span class="it">chess games</span></h1>
+<p class="spec it">1,403,604 games counted, then 176,841 newer ones to check</p>
+<p class="lede side-lede" data-mode="plain">Most chess advice is somebody's opinion. Lichess, a free chess site, publishes every rated game, so I counted what really happened instead.</p>
+<p class="lede side-lede" data-mode="expert">Each rated game carries its result, both ratings, the clock after every move and sometimes an engine score. That is enough to test common chess advice.</p>
+<dl class="specs"><div><dt>Question</dt><dd>How do I lose fewer games?</dd></div><div><dt>Data</dt><dd>Lichess open database, 15 September 2025</dd></div><div><dt>Built with</dt><dd>DuckDB, Python, Tableau</dd></div><div><dt>Weak spot</dt><dd>About 11 hours of one day</dd></div></dl>
+<div class="side-cta"><a class="pill" href="./">Open the dashboard</a><p class="small muted">Free, no account, works on a phone.</p></div>
+</div><div class="console-main">
+<p class="display">I counted which habits cost chess players points, so a beginner can drop the expensive ones first.</p>
+<ol class="steps"><li><span class="it">1</span><b>Count</b> how every game ended</li><li><span class="it">2</span><b>Compare</b> with what the ratings predict</li><li><span class="it">3</span><b>Check</b> on games from 2026</li></ol>
+<p class="caps try">Try it here</p>
+<div class="play" id="tool">
+<div class="two">
+<label>Your rating<select name="rating"></select></label>
+<label>How far behind are you?<select name="behind"></select></label>
+</div>
+<fieldset class="opts"><legend>Which move is it?</legend><label><input type="radio" name="move" value="20" checked><span>About move 20</span></label><label><input type="radio" name="move" value="30"><span>About move 30</span></label></fieldset>
+<div class="out" aria-live="polite"></div>
+<p class="small muted">A pawn is worth 1 point, a knight or bishop 3, a rook 5, a queen 9.</p>
+</div>
+
+</div></div></div></header>
+<div class="page-grid"><nav class="rail" aria-label="Chapters"><p class="caps rail-h">Contents</p></nav>
+<main id="main">
+<section class="panel-sec" id="data"><div class="console">
+<div class="console-head"><span class="step-no">01</span><span class="caps">The data</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">One file, 1,403,604 games</h2><h2 data-mode="expert">One parquet shard, 1,403,604 games</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Lichess shares every rated game for free. A full month is huge, so I used one piece of September 2025. It holds 1,403,604 games that people started on 15 September 2025.</p>
+<p data-mode="expert">The source is the Lichess set on Hugging Face, one shard of 62 for September 2025, read with DuckDB. A game row holds the moves with <code>%clk</code> and, for some games, <code>%eval</code> notes.</p>
+<p>I first wrote that this was "one full day" of chess. Then I looked at the start times: the games cover 11.4 hours. The page now says that.</p>
+<p data-mode="plain">Player names are used only to see who played their next game, and are never saved in the results.</p>
+<p data-mode="expert">Player ids are used only to order each person's games. The published tables hold counts and averages, no names.</p>
+</div></div></div></section><section class="panel-sec" id="time"><div class="console">
+<div class="console-head"><span class="step-no">02</span><span class="caps">Running out of time</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">At 3 minutes each, 28 of 100 games end on time</h2><h2 data-mode="expert">28% of 3+0 games are lost on time</h2></div></div>
+<div class="console-main">
+<p>In a 3-minute game, 28 of 100 games end because somebody's clock hit zero. Adding 2 seconds per move brings that to 21 of 100.</p>
+<figure class="tile fig"><h3>Two extra seconds per move save many games</h3><p class="sub">Games that ended because a player ran out of time, out of 100.</p><div id="c-time" class="chart"></div></figure>
+<p data-mode="plain">So the cheapest way to lose fewer games is a setting, not a skill. Choose a clock that gives you a few seconds back after each move.</p>
+<p data-mode="expert">Increment helps at 3 and 5 minutes. At 10 minutes it changes little: 11.9% without and 11.7% with 5 seconds. Players choose their own time control, so this is a comparison of groups, not an experiment.</p>
+</div></div></div></section><section class="panel-sec" id="clock"><div class="console">
+<div class="console-head"><span class="step-no">03</span><span class="caps">The clock lead</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">More time goes with more points</h2><h2 data-mode="expert">Is it the clock, or the position?</h2></div></div>
+<div class="console-main">
+<p>In 3-minute games, a player ahead by a fifth of the starting time after move 20 takes 70.1 of 100 points. An even match would be 50.</p>
+<p data-mode="plain">But there is a trap in that number. If your position is easy, you also move faster. Then the easy position wins the game, and the clock only looks clever.</p>
+<p data-mode="expert">The trap is a confounder: an easier position gives both a time lead and a better result. So I counted again, using only games where the engine score after move 20 was within one pawn, and ratings within 50 points.</p>
+<figure class="tile fig"><h3>The player with more time scores more</h3><p class="sub">Points out of 100 for the player ahead on the clock after move 20. 50 is an even match.</p>
+<div class="pick"><fieldset class="opts"><legend>Starting time</legend><label><input type="radio" name="base" value="3 min" checked><span>3 min</span></label><label><input type="radio" name="base" value="5 min"><span>5 min</span></label><label><input type="radio" name="base" value="10 min"><span>10 min</span></label></fieldset></div>
+<div id="c-clock" class="chart"></div>
+<p class="after"><label class="tick"><input type="checkbox" id="even"> Only games where the board was still even</label></p></figure>
+<p>On even boards the lead still helps, but less: 66.8 points at 3 minutes, 60.8 at 5 minutes and 56.7 at 10. The dashboard has a tick box so you can see both versions.</p>
+<p data-mode="expert">The even-board groups are small, 483 games for the largest 3-minute lead against 29,612 before the filter, because few games carry engine scores.</p>
+</div></div></div></section><section class="panel-sec" id="back"><div class="console">
+<div class="console-head"><span class="step-no">04</span><span class="caps">Coming back</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Behind is not the same as lost</h2><h2 data-mode="expert">Win rate when behind at move 20</h2></div></div>
+<div class="console-main">
+<p>Players rated under 1200 who were 5 to 9 points behind at move 20 still won 22 of 100 games. Five points is a whole rook.</p>
+<figure class="tile fig"><h3>Losing at move 20 is not lost yet</h3><p class="sub">How often the player who was behind still won, out of 100 games.</p><div id="c-back" class="chart"></div></figure>
+<p data-mode="plain">The better your opponents get, the less they give back. Above 2000, the same gap was won 11 times in 100.</p>
+<p data-mode="expert">The rating shown is that of the player who is behind, so stronger players also face stronger opponents. At 2000 and up, the same gap is won 10.6% of the time (n = 2,274).</p>
+<p>The smallest box holds 141 games, so treat that corner as a rough guess.</p>
+</div></div></div></section><section class="panel-sec" id="tilt"><div class="console">
+<div class="console-head"><span class="step-no">05</span><span class="caps">Two losses in a row</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">The next game goes a little worse</h2><h2 data-mode="expert">Score against the rating forecast</h2></div></div>
+<div class="console-main">
+<p>Chess players say you should stop after two losses. I compared the next game with what both ratings predict, if it started within 15 minutes.</p>
+<figure class="tile fig"><h3>After two losses, the next game goes a bit worse</h3><p class="sub">Points per 100 games, compared with what the ratings predict. The next game started within 15 minutes.</p><div id="c-tilt" class="chart"></div></figure>
+<p data-mode="plain">The advice holds, but the effect is small. You lose about 1.1 extra points per 100 fast games, and 2.5 per 100 slower ones. It is a reason to take a break, not a disaster.</p>
+<p data-mode="expert">Expected score uses the standard Elo formula. The gap is 1.1 points per 100 blitz games (n = 145,284) and 2.5 per 100 rapid games (n = 30,002). The chart shows one standard error.</p>
+</div></div></div></section><section class="panel-sec" id="check"><div class="console">
+<div class="console-head"><span class="step-no">06</span><span class="caps">A second look</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">The same counts on 2026 games</h2><h2 data-mode="expert">Replication on November 2026</h2></div></div>
+<div class="console-main">
+<p>One day can be odd. So I ran the same counts on 176,841 games from the first 2.5 hours of November 2026.</p>
+<table><thead><tr><th>What I counted</th><th class="num">2025</th><th class="num">2026</th></tr></thead><tbody>
+<tr><td>3 min, no extra seconds: lost on time</td><td class="num">28%</td><td class="num">28.5%</td></tr>
+<tr><td>3 min + 2 seconds: lost on time</td><td class="num">21.3%</td><td class="num">23.2%</td></tr>
+<tr><td>10 min, no extra seconds: lost on time</td><td class="num">11.9%</td><td class="num">10.9%</td></tr>
+<tr><td>Under 1200, 5 to 9 points behind: still won</td><td class="num">22.3%</td><td class="num">26.8%</td></tr>
+<tr><td>2000 and up, 5 to 9 points behind: still won</td><td class="num">10.6%</td><td class="num">15.5%</td></tr>
+</tbody></table>
+<p>The pattern held: extra seconds help, and weaker players let more leads slip. The clock numbers barely moved. The comeback numbers were higher in 2026, so read those as "about", not as exact.</p>
+</div></div></div></section><section class="panel-sec" id="limits"><div class="console">
+<div class="console-head"><span class="step-no">07</span><span class="caps">What it can't say</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Things that happen together</h2><h2 data-mode="expert">Limits</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Nobody was told to play on or to take a break. People chose. So these numbers show what goes together, and cannot prove what causes what.</p>
+<p data-mode="expert">This is observational data. Fatigue, time of day and choice of opponent are not controlled for.</p>
+<p>It also covers one site and a few hours. The comeback table only has games where a player asked the computer to check the moves, and people may do that more often after a wild game.</p>
+</div></div></div></section>
+</main></div>
+<section class="closing"><p class="display closing-line">Lost twice in a row? Take a break <span class="it">first.</span></p></section><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Builds and measures small software projects. This page is one of his case studies.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="./">Live dashboard</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/chess">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Chess</span><span>Made with Tableau</span><span>Code is MIT</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>

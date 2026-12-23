@@ -1,0 +1,78 @@
+title: Getting hired <span class="it">in tech</span>
+about: How Indeed's job adverts and {{posts}} startup job posts were turned into advice for job hunters.
+spec: Indeed adverts to {{last_day}}, {{posts}} startup posts
+statement: I counted what employers write in their adverts, so a job hunter can work on what is really asked for.
+simple: The news says tech jobs are gone, or that they're back, depending on the day. I looked at the adverts instead.
+technical: Indeed Hiring Lab publishes a daily index of adverts by sector and country. Hacker News has a monthly hiring thread with free-text posts. Together they show demand and wording.
+spec1: Question | What gets people hired in tech?
+spec2: Data | Indeed Hiring Lab, Hacker News
+spec3: Built with | DuckDB, Python, Power BI
+spec4: Weak spot | Two countries, mostly startups
+step1: Follow | adverts by field and country
+step2: Count | the words in startup posts
+step3: Compare | each year with the one before
+closing: Build one AI project you can <span class="it">explain.</span>
+
+== data | The data | One source for how many, one for what | A postings index and a set of free-text posts
+S: Indeed, the job site, shares how many adverts it has for each kind of work. That tells you how much hiring is going on. It doesn't tell you what employers want.
+
+T: The Indeed series is an index, with 1 February 2020 set to 100, for ten sectors in the United States and the United Kingdom. The latest day used is {{last_day}}.
+
+For the wording I used "Who is hiring?", a thread where startups post jobs every month on Hacker News, a site for programmers. I counted {{posts}} posts since 2023 and kept only the totals, not the posts.
+
+== country | Two countries | {{US_software_1y:0s}} in one place, {{GB_software_1y:0s}} in the other | Software: US {{US_software_1y:0s}}, UK {{GB_software_1y:0s}} in one year
+Pick a field and a country. The line shows adverts since 2020, where 100 is the level just before Covid.
+
+[c-months]
+
+S: Software adverts grew by {{US_software_1y:0}} in the United States in one year. In the United Kingdom they shrank a little. One headline can't be true for both.
+
+T: The index is relative to each field's own start, so levels can't be compared across fields. US software stands at {{US_software_now:0}}, still under its February 2020 level.
+
+== fields | Other fields | Engineering is growing faster than software | One-year change by sector
+Mechanical engineering adverts in the United States went up by {{US_mechanical_engineering_1y:0}} and electrical engineering by {{US_electrical_engineering_1y:0}}.
+
+[c-change]
+
+S: That's useful to know if you can still choose what to study, or if you write software and wouldn't mind working on machines.
+
+T: One-year change compares the latest day with the same day a year earlier, so read small moves as flat.
+
+== ai | AI in job posts | From {{post_ai_2023:0r}} to {{post_ai_2026:0r}} posts in 100 | {{post_ai_2023}} to {{post_ai_2026}} in three years
+This was the clearest change I found. In 2023, {{post_ai_2023:0}} of startup posts named AI. In 2026 it was {{post_ai_2026:0}}.
+
+[c-ai]
+
+S: It doesn't mean every job is about building AI. Some companies just say they use it. But more than half of these posts now bring it up, so have one AI project of your own ready to talk about.
+
+T: The count is the share of posts with at least one match for the AI words (n = {{post_ai_2026.n}} posts in 2026). It measures mentions, not requirements.
+
+== tools | Tools | Learn what they ask for, not what's in fashion | Share of posts naming each tool
+Python was in {{post_python_2026:0}} of the 2026 posts and SQL in {{post_sql_2026:0}}. Rust gets plenty of talk online, and it was in {{post_rust_2026:0}}.
+
+[c-tools]
+
+== office | Office and level | Fewer say remote, few say junior | Remote {{post_remote_2023:0}} to {{post_remote_2026:0}}, junior flat at {{post_junior_2026:0}}
+Remote work was named in {{post_remote_2023:0}} of posts in 2023 and {{post_remote_2026:0}} in 2026.
+
+[c-where]
+
+S: Only {{post_junior_2026:0r}} in 100 posts say "junior", and it was the same in 2023. If you wait for that word, you skip nearly every post.
+
+T: "Junior" stayed between {{post_junior_2024}} and {{post_junior_2023}} from 2023 to 2026, so the data shows no collapse in that label. It was always rare here.
+
+[c-level]
+
+== bug | One bug | Two charts were fighting over one button | A shared radio group
+Two charts on this page each had their own set of choices. Picking one in the first chart quietly cleared the choice in the second.
+
+S: A browser treats buttons with the same name as one group, and only one in a group can be on. Both sets had the same name. Now each has its own, and the site stops building if it ever happens again.
+
+T: Both radio sets used the same <code>name</code>, so the browser merged them. The build now fails when two groups on a page share a name.
+
+== limits | What it can't say | An advert is not a job | Limits
+Companies leave old adverts up, and some jobs are never advertised. So these numbers show direction, not how many people got hired.
+
+S: The startup posts are from one website, and mostly from small tech companies. Banks and hospitals are hardly there.
+
+T: Hacker News leans toward startups, and Indeed's index covers only Indeed. Only two countries are covered, and neither is the Philippines.

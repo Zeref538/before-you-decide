@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting hired in tech | Case study</title>
+<meta name="description" content="How Indeed&#x27;s job adverts and 15,313 startup job posts were turned into advice for job hunters.">
+<meta property="og:title" content="Getting hired in tech | Case study">
+<meta property="og:description" content="How Indeed&#x27;s job adverts and 15,313 startup job posts were turned into advice for job hunters.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/tech-jobs/case-study.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+<div class="seg" role="group" aria-label="Reading level"><button id="m-plain" aria-pressed="true">Simple</button><button id="m-expert" aria-pressed="false">Technical</button></div>
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<header class="hero"><div class="console"><div class="console-body"><div class="console-side">
+<div class="hero-kick"><p class="caps lined">Case study: Tech jobs</p></div>
+<h1>Getting hired <span class="it">in tech</span></h1>
+<p class="spec it">Indeed adverts to 4 December 2026, 15,313 startup posts</p>
+<p class="lede side-lede" data-mode="plain">The news says tech jobs are gone, or that they're back, depending on the day. I looked at the adverts instead.</p>
+<p class="lede side-lede" data-mode="expert">Indeed Hiring Lab publishes a daily index of adverts by sector and country. Hacker News has a monthly hiring thread with free-text posts. Together they show demand and wording.</p>
+<dl class="specs"><div><dt>Question</dt><dd>What gets people hired in tech?</dd></div><div><dt>Data</dt><dd>Indeed Hiring Lab, Hacker News</dd></div><div><dt>Built with</dt><dd>DuckDB, Python, Power BI</dd></div><div><dt>Weak spot</dt><dd>Two countries, mostly startups</dd></div></dl>
+<div class="side-cta"><a class="pill" href="./">Open the dashboard</a><p class="small muted">Free, no account, works on a phone.</p></div>
+</div><div class="console-main">
+<p class="display">I counted what employers write in their adverts, so a job hunter can work on what is really asked for.</p>
+<ol class="steps"><li><span class="it">1</span><b>Follow</b> adverts by field and country</li><li><span class="it">2</span><b>Count</b> the words in startup posts</li><li><span class="it">3</span><b>Compare</b> each year with the one before</li></ol>
+<p class="caps try">Try it here</p>
+<div class="play pair" id="tool">
+<label>What kind of work do you want?<select name="field"></select></label>
+<fieldset class="opts"><legend>Where are you looking?</legend><label><input type="radio" name="land" value="United States" checked><span>United States</span></label><label><input type="radio" name="land" value="United Kingdom"><span>United Kingdom</span></label></fieldset>
+<div class="out" aria-live="polite"></div>
+</div>
+
+</div></div></div></header>
+<div class="page-grid"><nav class="rail" aria-label="Chapters"><p class="caps rail-h">Contents</p></nav>
+<main id="main">
+<section class="panel-sec" id="data"><div class="console">
+<div class="console-head"><span class="step-no">01</span><span class="caps">The data</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">One source for how many, one for what</h2><h2 data-mode="expert">A postings index and a set of free-text posts</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Indeed, the job site, shares how many adverts it has for each kind of work. That tells you how much hiring is going on. It doesn't tell you what employers want.</p>
+<p data-mode="expert">The Indeed series is an index, with 1 February 2020 set to 100, for ten sectors in the United States and the United Kingdom. The latest day used is 4 December 2026.</p>
+<p>For the wording I used "Who is hiring?", a thread where startups post jobs every month on Hacker News, a site for programmers. I counted 15,313 posts since 2023 and kept only the totals, not the posts.</p>
+</div></div></div></section><section class="panel-sec" id="country"><div class="console">
+<div class="console-head"><span class="step-no">02</span><span class="caps">Two countries</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">+23% in one place, −3% in the other</h2><h2 data-mode="expert">Software: US +23%, UK −3% in one year</h2></div></div>
+<div class="console-main">
+<p>Pick a field and a country. The line shows adverts since 2020, where 100 is the level just before Covid.</p>
+<figure class="tile fig"><h3>The same job can grow in one country and shrink in another</h3><p class="sub">Number of job adverts on Indeed. 100 is the level in February 2020, before Covid.</p><div class="pick"><label>Kind of work<select name="field"></select></label></div><div id="c-months" class="chart"></div></figure>
+<p data-mode="plain">Software adverts grew by 23% in the United States in one year. In the United Kingdom they shrank a little. One headline can't be true for both.</p>
+<p data-mode="expert">The index is relative to each field's own start, so levels can't be compared across fields. US software stands at 82, still under its February 2020 level.</p>
+</div></div></div></section><section class="panel-sec" id="fields"><div class="console">
+<div class="console-head"><span class="step-no">03</span><span class="caps">Other fields</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Engineering is growing faster than software</h2><h2 data-mode="expert">One-year change by sector</h2></div></div>
+<div class="console-main">
+<p>Mechanical engineering adverts in the United States went up by 46% and electrical engineering by 37%.</p>
+<figure class="tile fig"><h3>Where adverts grew in the past year</h3><p class="sub">Change in job adverts from one year earlier, up to 4 December 2026</p><div class="pick"><fieldset class="opts"><legend>Country</legend><label><input type="radio" name="country" value="United States" checked><span>United States</span></label><label><input type="radio" name="country" value="United Kingdom"><span>United Kingdom</span></label></fieldset></div><div id="c-change" class="chart"></div></figure>
+<p data-mode="plain">That's useful to know if you can still choose what to study, or if you write software and wouldn't mind working on machines.</p>
+<p data-mode="expert">One-year change compares the latest day with the same day a year earlier, so read small moves as flat.</p>
+</div></div></div></section><section class="panel-sec" id="ai"><div class="console">
+<div class="console-head"><span class="step-no">04</span><span class="caps">AI in job posts</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">From 18 to 59 posts in 100</h2><h2 data-mode="expert">18.4% to 58.6% in three years</h2></div></div>
+<div class="console-main">
+<p>This was the clearest change I found. In 2023, 18% of startup posts named AI. In 2026 it was 59%.</p>
+<figure class="tile fig"><h3>AI went from rare to normal</h3><p class="sub">Share of startup job posts that name AI</p><div id="c-ai" class="chart"></div></figure>
+<p data-mode="plain">It doesn't mean every job is about building AI. Some companies just say they use it. But more than half of these posts now bring it up, so have one AI project of your own ready to talk about.</p>
+<p data-mode="expert">The count is the share of posts with at least one match for the AI words (n = 3,306 posts in 2026). It measures mentions, not requirements.</p>
+</div></div></div></section><section class="panel-sec" id="tools"><div class="console">
+<div class="console-head"><span class="step-no">05</span><span class="caps">Tools</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Learn what they ask for, not what's in fashion</h2><h2 data-mode="expert">Share of posts naming each tool</h2></div></div>
+<div class="console-main">
+<p>Python was in 25% of the 2026 posts and SQL in 21%. Rust gets plenty of talk online, and it was in 9%.</p>
+<figure class="tile fig"><h3>Python is the tool named most</h3><p class="sub">Share of 2026 startup job posts that name each tool. Coloured bars went up by 1 point or more since 2023.</p><div id="c-tools" class="chart"></div></figure>
+</div></div></div></section><section class="panel-sec" id="office"><div class="console">
+<div class="console-head"><span class="step-no">06</span><span class="caps">Office and level</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Fewer say remote, few say junior</h2><h2 data-mode="expert">Remote 69% to 55%, junior flat at 5%</h2></div></div>
+<div class="console-main">
+<p>Remote work was named in 69% of posts in 2023 and 55% in 2026.</p>
+<figure class="tile fig"><h3>Remote work is named less every year</h3><p class="sub">Share of startup job posts that name each way of working</p><div id="c-where" class="chart"></div></figure>
+<p data-mode="plain">Only 5 in 100 posts say "junior", and it was the same in 2023. If you wait for that word, you skip nearly every post.</p>
+<p data-mode="expert">"Junior" stayed between 4.2% and 5.3% from 2023 to 2026, so the data shows no collapse in that label. It was always rare here.</p>
+<figure class="tile fig"><h3>More than half say senior</h3><p class="sub">Share of 2026 startup job posts that use each word. Coloured bars went up by 1 point or more since 2023.</p><div id="c-level" class="chart"></div></figure>
+</div></div></div></section><section class="panel-sec" id="bug"><div class="console">
+<div class="console-head"><span class="step-no">07</span><span class="caps">One bug</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Two charts were fighting over one button</h2><h2 data-mode="expert">A shared radio group</h2></div></div>
+<div class="console-main">
+<p>Two charts on this page each had their own set of choices. Picking one in the first chart quietly cleared the choice in the second.</p>
+<p data-mode="plain">A browser treats buttons with the same name as one group, and only one in a group can be on. Both sets had the same name. Now each has its own, and the site stops building if it ever happens again.</p>
+<p data-mode="expert">Both radio sets used the same <code>name</code>, so the browser merged them. The build now fails when two groups on a page share a name.</p>
+</div></div></div></section><section class="panel-sec" id="limits"><div class="console">
+<div class="console-head"><span class="step-no">08</span><span class="caps">What it can't say</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">An advert is not a job</h2><h2 data-mode="expert">Limits</h2></div></div>
+<div class="console-main">
+<p>Companies leave old adverts up, and some jobs are never advertised. So these numbers show direction, not how many people got hired.</p>
+<p data-mode="plain">The startup posts are from one website, and mostly from small tech companies. Banks and hospitals are hardly there.</p>
+<p data-mode="expert">Hacker News leans toward startups, and Indeed's index covers only Indeed. Only two countries are covered, and neither is the Philippines.</p>
+</div></div></div></section>
+</main></div>
+<section class="closing"><p class="display closing-line">Build one AI project you can <span class="it">explain.</span></p></section><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Builds and measures small software projects. This page is one of his case studies.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="./">Live dashboard</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/tech-jobs">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Tech jobs</span><span>Made with Power BI</span><span>Code is MIT</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>

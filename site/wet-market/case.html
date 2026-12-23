@@ -1,0 +1,66 @@
+title: Skip two, <span class="it">save more</span>
+about: How eight plans for a cheaper market bill were tested on prices they had never seen.
+spec: {{prices_used}} market prices, Philippines
+statement: I tested ways to spend less at the wet market, and the clever one lost to the simple one.
+simple: Vegetable prices jump all the time. I wanted a rule a small eatery can use on market day without a computer.
+technical: Each plan was picked on 2021 to 2023 and scored once on 2024 to 2026, against buying the same basket every month.
+spec1: Question | What should I skip this month?
+spec2: Data | World Food Programme prices
+spec3: Built with | DuckDB, Python, Power BI
+spec4: Weak spot | Shop prices, no bulk discounts
+step1: Pick | rules on the old prices
+step2: Lock | them, no more changes
+step3: Score | once on the new prices
+closing: Skip what jumped. Buy the <span class="it">rest.</span>
+
+== data | The data | Prices from markets across the country | WFP food prices via HDX
+S: The World Food Programme collects food prices from Philippine markets every month. I used {{prices_used}} of them, up to {{newest_month}}.
+
+T: The WFP food price file comes from the Humanitarian Data Exchange. After cleaning, {{prices_used}} monthly prices are left. About 1% are gaps filled with the last known price.
+
+== rule | The rule | Compare each vegetable with itself | Price over its own trailing median
+A price tag alone says little. What matters is whether carrots cost more than carrots usually do.
+
+S: So "usual" is the middle price of the past 12 months. On market day you skip the two of eight vegetables that are furthest above it, and spend the money on the other six.
+
+T: Heat is this month's price over the median of the 12 months before it. The plan starts from equal pesos on all eight, drops the top two by heat, and shares their part out over the other six.
+
+[c-skip]
+
+== result | The result | It worked in every place | {{veg_saved}} saved, {{veg_ahead}} of {{veg_ahead.n}} markets ahead
+[c-plans]
+
+Skipping two vegetables saved {{veg_saved}} from January 2024 to {{newest_month}}. It came out cheaper in {{veg_ahead}} of {{veg_ahead.n}} places, and the worst place still saved {{veg_worst}}.
+
+<table><thead><tr><th>Year</th><th class="num">Saved by skipping two</th></tr></thead><tbody>
+<tr><td>2024</td><td class="num">{{veg_saved_2024}}</td></tr>
+<tr><td>2025</td><td class="num">{{veg_saved_2025}}</td></tr>
+<tr><td>2026, to November</td><td class="num">{{veg_saved_2026}}</td></tr>
+</tbody></table>
+
+The same idea with meat and fish, skipping one of five, saved {{meat_saved}}.
+
+== trap | The onion trap | The best rule on paper lost money | Overfitting, caught by a holdout
+S: Onions are famous for price jumps here, so buying them early sounded smart. I tried 18 versions of that rule and kept the best one. On the old prices it saved {{onion_before}}.
+
+T: Eighteen variants of the stock-up rule were scored on 2021 to 2023 and the best one was kept, at {{onion_before}}. Taking the best of 18 guarantees a flattering number.
+
+[c-onion]
+
+On prices it had never seen, the same rule lost {{stock_red_onions:1a}}. It came out cheaper in {{ahead_red_onions}} of {{ahead_red_onions.n}} places.
+
+If I had stopped at the old prices, this page would tell you to buy sacks of onions.
+
+== bill | Month by month | A small saving that keeps coming | Index of the two baskets
+[c-bill]
+
+S: The two lines are the same shopping bill with and without the rule. It doesn't stop prices from rising. It keeps you a little below them.
+
+T: Both lines are an index where 100 is the usual price. The gap between the lines is the saving, and it is not one lucky month.
+
+== limits | What it can't say | Your customers get a vote | Limits
+S: The numbers assume people are happy to eat the other six vegetables. If your menu is printed, that is harder.
+
+T: The basket is equal pesos at average retail prices by province. There are no bulk prices in the data, so a real sack discount could change the rice result.
+
+Spoilage was a guess: 1% a month for rice, 8% for onions. Even with none at all, both plans still lost.
