@@ -1,0 +1,46 @@
+table checks_by_year
+	lineageTag: e0297eb8-6e0a-5235-a4f8-bc71d07e0838
+
+	column year
+		dataType: int64
+		lineageTag: c92b7bda-dd35-5018-8edb-98f0c544a33f
+		summarizeBy: sum
+		sourceColumn: year
+
+	column result
+		dataType: string
+		lineageTag: 673be390-dffe-5e68-825f-7b14e0bedb1c
+		summarizeBy: none
+		sourceColumn: result
+
+	column emails
+		dataType: int64
+		lineageTag: 0500a662-598b-5a80-b415-5a1cde950fe6
+		summarizeBy: sum
+		sourceColumn: emails
+
+	column pct
+		dataType: double
+		formatString: 0
+		lineageTag: 1cfa6bd1-fd8f-53ac-9a48-b5ada1450eff
+		summarizeBy: sum
+		sourceColumn: pct
+
+	partition checks_by_year = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [year = Int64.Type, result = text, emails = Int64.Type, pct = number], {
+						{2023, "Passed at least one", 2200, 48.5},
+						{2023, "Passed all three", 2200, 23.0},
+						{2024, "Passed at least one", 2168, 49.4},
+						{2024, "Passed all three", 2168, 15.9},
+						{2025, "Passed at least one", 2009, 66.3},
+						{2025, "Passed all three", 2009, 22.6},
+						{2026, "Passed at least one", 5988, 66.9},
+						{2026, "Passed all three", 5988, 14.5}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

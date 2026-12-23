@@ -1,0 +1,66 @@
+table themes
+	lineageTag: 4676fe70-eb09-5518-adf2-79e490805d00
+
+	column theme
+		dataType: string
+		lineageTag: 98d4e318-2a45-555c-92eb-885c01fdf614
+		summarizeBy: none
+		sourceColumn: theme
+
+	column year
+		dataType: int64
+		lineageTag: a200d585-4861-59d7-b90f-4c5501a0b340
+		summarizeBy: sum
+		sourceColumn: year
+
+	column emails
+		dataType: int64
+		lineageTag: c9511ca0-3c4a-58dc-8c03-0abcc392ccee
+		summarizeBy: sum
+		sourceColumn: emails
+
+	column pct
+		dataType: double
+		formatString: 0
+		lineageTag: 912a8d08-a5bb-56db-b0a3-9a13a36e3252
+		summarizeBy: sum
+		sourceColumn: pct
+
+	partition themes = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [theme = text, year = Int64.Type, emails = Int64.Type, pct = number], {
+						{"Prize or reward", 2023, 2230, 14.2},
+						{"Prize or reward", 2024, 2176, 14.4},
+						{"Prize or reward", 2025, 2012, 13.7},
+						{"Prize or reward", 2026, 6233, 32.1},
+						{"Act now", 2023, 2230, 19.5},
+						{"Act now", 2024, 2176, 11.6},
+						{"Act now", 2025, 2012, 8.6},
+						{"Act now", 2026, 6233, 26.5},
+						{"Problem with your account", 2023, 2230, 28.2},
+						{"Problem with your account", 2024, 2176, 11.4},
+						{"Problem with your account", 2025, 2012, 16.7},
+						{"Problem with your account", 2026, 6233, 15.7},
+						{"Crypto wallet", 2023, 2230, 9.3},
+						{"Crypto wallet", 2024, 2176, 9.1},
+						{"Crypto wallet", 2025, 2012, 11.0},
+						{"Crypto wallet", 2026, 6233, 3.2},
+						{"Payment or bill", 2023, 2230, 3.4},
+						{"Payment or bill", 2024, 2176, 2.2},
+						{"Payment or bill", 2025, 2012, 6.0},
+						{"Payment or bill", 2026, 6233, 7.9},
+						{"Parcel delivery", 2023, 2230, 2.9},
+						{"Parcel delivery", 2024, 2176, 1.8},
+						{"Parcel delivery", 2025, 2012, 2.4},
+						{"Parcel delivery", 2026, 6233, 8.7},
+						{"Storage is full", 2023, 2230, 2.6},
+						{"Storage is full", 2024, 2176, 1.4},
+						{"Storage is full", 2025, 2012, 2.1},
+						{"Storage is full", 2026, 6233, 4.5}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

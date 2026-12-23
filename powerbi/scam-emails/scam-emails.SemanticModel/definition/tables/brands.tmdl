@@ -1,0 +1,57 @@
+table brands
+	lineageTag: 05de62c7-1c91-517a-93e7-3b5c85b985b7
+
+	column brand
+		dataType: string
+		lineageTag: a559cce1-4884-5939-8206-1a96c979e707
+		summarizeBy: none
+		sourceColumn: brand
+
+	column emails
+		dataType: int64
+		lineageTag: a05116a5-b7c9-55ae-8e11-328b1169ad6b
+		summarizeBy: sum
+		sourceColumn: emails
+
+	column fake_address
+		dataType: int64
+		lineageTag: edba2fd7-70c3-5ca9-97c0-7e864a46d5f6
+		summarizeBy: sum
+		sourceColumn: fake_address
+
+	column fake_address_pct
+		dataType: double
+		formatString: 0
+		lineageTag: f16041c4-7b78-5b21-a94b-50dbe35204b6
+		summarizeBy: sum
+		sourceColumn: fake_address_pct
+
+	column real_addresses
+		dataType: string
+		lineageTag: 0a300731-7a56-53ea-b9d8-8df822650ff7
+		summarizeBy: none
+		sourceColumn: real_addresses
+
+	partition brands = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [brand = text, emails = Int64.Type, fake_address = Int64.Type, fake_address_pct = number, real_addresses = text], {
+						{"Bradesco", 245, 164, 66.9, "bradesco.com.br, bradesco.com, bradescocartoes.com.br"},
+						{"Microsoft", 216, 214, 99.1, "microsoft.com, microsoftonline.com, office.com"},
+						{"McAfee", 93, 93, 100.0, "mcafee.com"},
+						{"Amazon", 68, 68, 100.0, "amazon.com, amazon.de, amazon.co.uk"},
+						{"Netflix", 53, 51, 96.2, "netflix.com"},
+						{"PayPal", 52, 50, 96.2, "paypal.com"},
+						{"Costco", 51, 49, 96.1, "costco.com"},
+						{"DHL", 49, 49, 100.0, "dhl.com, dhl.de"},
+						{"MetaMask", 46, 46, 100.0, "metamask.io, consensys.net"},
+						{"Lowe's", 43, 43, 100.0, "lowes.com"},
+						{"Facebook", 42, 42, 100.0, "facebook.com, facebookmail.com, meta.com"},
+						{"FedEx", 24, 24, 100.0, "fedex.com"},
+						{"Norton", 22, 22, 100.0, "norton.com, nortonlifelock.com"}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

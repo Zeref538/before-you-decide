@@ -1,0 +1,30 @@
+table pick
+	lineageTag: bd51cd74-ce62-56e9-bb26-171e6bf7ea39
+
+	column year
+		dataType: int64
+		lineageTag: 6701fedd-2ec2-5b2b-9024-5ec4ea4e5a1d
+		summarizeBy: sum
+		sourceColumn: year
+		sortByColumn: position
+
+	column position
+		dataType: int64
+		lineageTag: c3e07033-e8d0-56e3-891a-dcc5901a3f2e
+		summarizeBy: sum
+		sourceColumn: position
+
+	partition pick = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [year = Int64.Type, position = Int64.Type], {
+						{2023, 0},
+						{2024, 1},
+						{2025, 2},
+						{2026, 3}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

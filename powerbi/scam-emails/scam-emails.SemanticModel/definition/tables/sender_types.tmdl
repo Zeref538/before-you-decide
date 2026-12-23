@@ -1,0 +1,42 @@
+table sender_types
+	lineageTag: 0d42b890-0661-5d36-a8c4-3a837129ddd6
+
+	column year
+		dataType: int64
+		lineageTag: b10b0841-aabc-5d20-8a9f-328e7d5ee521
+		summarizeBy: sum
+		sourceColumn: year
+
+	column sender
+		dataType: string
+		lineageTag: f9dae299-c243-57ee-a7f5-e85599b9b2a0
+		summarizeBy: none
+		sourceColumn: sender
+
+	column emails
+		dataType: int64
+		lineageTag: 788c5331-e646-5c47-a3a5-5cbe4d758ff0
+		summarizeBy: sum
+		sourceColumn: emails
+
+	column pct
+		dataType: double
+		formatString: 0
+		lineageTag: a1f38108-3a3f-5e28-bf55-7883cebe26c4
+		summarizeBy: sum
+		sourceColumn: pct
+
+	partition sender_types = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [year = Int64.Type, sender = text, emails = Int64.Type, pct = number], {
+						{2023, "Microsoft starter address", 2197, 1.9},
+						{2024, "Microsoft starter address", 2157, 0.2},
+						{2025, "Microsoft starter address", 1986, 3.5},
+						{2026, "Microsoft starter address", 6227, 40.3}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table
