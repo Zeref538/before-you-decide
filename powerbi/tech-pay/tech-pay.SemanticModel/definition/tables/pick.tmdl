@@ -1,0 +1,29 @@
+table pick
+	lineageTag: bd51cd74-ce62-56e9-bb26-171e6bf7ea39
+
+	column country
+		dataType: string
+		lineageTag: d8d5183b-0e34-50ca-9784-ab38ab613770
+		summarizeBy: none
+		sourceColumn: country
+		sortByColumn: position
+
+	column position
+		dataType: int64
+		lineageTag: c3e07033-e8d0-56e3-891a-dcc5901a3f2e
+		summarizeBy: sum
+		sourceColumn: position
+
+	partition pick = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [country = text, position = Int64.Type], {
+						{"United States", 0},
+						{"Germany", 1},
+						{"United Kingdom", 2}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

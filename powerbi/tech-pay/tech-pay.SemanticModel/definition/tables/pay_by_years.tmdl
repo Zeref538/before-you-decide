@@ -1,0 +1,112 @@
+table pay_by_years
+	lineageTag: aac0306f-f75e-5a22-8df6-0ea5062a1488
+
+	column country
+		dataType: string
+		lineageTag: 61dc2746-c078-595a-9da1-0a85556b3cb5
+		summarizeBy: none
+		sourceColumn: country
+
+	column currency
+		dataType: string
+		lineageTag: 83c13190-3695-53ea-9ed7-397c99c4b07f
+		summarizeBy: none
+		sourceColumn: currency
+
+	column years_order
+		dataType: int64
+		lineageTag: 20a446b8-74aa-518d-b4fb-91ea10f3f625
+		summarizeBy: sum
+		sourceColumn: years_order
+
+	column years_of_work
+		dataType: string
+		lineageTag: c90e3629-e6a0-525e-919c-2157c53a6118
+		summarizeBy: none
+		sourceColumn: years_of_work
+		sortByColumn: years_order
+
+	column people
+		dataType: int64
+		lineageTag: f6b4f118-1a4a-526d-891c-fad4b681aecf
+		summarizeBy: sum
+		sourceColumn: people
+
+	column low_quarter
+		dataType: int64
+		formatString: #,0
+		lineageTag: 6508fc2e-5cce-5a68-85d4-4df3d3204c44
+		summarizeBy: sum
+		sourceColumn: low_quarter
+
+	column middle
+		dataType: int64
+		formatString: #,0
+		lineageTag: a9d224f6-8e92-5f04-95b6-9247451e966f
+		summarizeBy: sum
+		sourceColumn: middle
+
+	column high_quarter
+		dataType: int64
+		formatString: #,0
+		lineageTag: 9a12ba5b-ac9d-5da0-9168-3ed7bb2bcebc
+		summarizeBy: sum
+		sourceColumn: high_quarter
+
+	partition pay_by_years = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [country = text, currency = text, years_order = Int64.Type, years_of_work = text, people = Int64.Type, low_quarter = Int64.Type, middle = Int64.Type, high_quarter = Int64.Type], {
+						{"Australia", "AUD", 2, "3 to 5 years", 22, 87000, 100000, 113000},
+						{"Australia", "AUD", 3, "6 to 10 years", 53, 120000, 140000, 165000},
+						{"Australia", "AUD", 4, "11 to 20 years", 91, 125000, 155000, 200000},
+						{"Australia", "AUD", 5, "21 years or more", 91, 140000, 170000, 195500},
+						{"Canada", "CAD", 1, "0 to 2 years", 23, 48425, 67000, 82500},
+						{"Canada", "CAD", 2, "3 to 5 years", 52, 80000, 98000, 120000},
+						{"Canada", "CAD", 3, "6 to 10 years", 80, 96500, 121500, 160500},
+						{"Canada", "CAD", 4, "11 to 20 years", 185, 120000, 150000, 200000},
+						{"Canada", "CAD", 5, "21 years or more", 123, 117000, 150000, 197500},
+						{"France", "EUR", 1, "0 to 2 years", 28, 21900, 31600, 40000},
+						{"France", "EUR", 2, "3 to 5 years", 69, 36000, 40000, 50000},
+						{"France", "EUR", 3, "6 to 10 years", 118, 43000, 52000, 60000},
+						{"France", "EUR", 4, "11 to 20 years", 158, 49000, 62000, 80750},
+						{"France", "EUR", 5, "21 years or more", 87, 51000, 75000, 92850},
+						{"Germany", "EUR", 1, "0 to 2 years", 59, 32500, 53000, 60000},
+						{"Germany", "EUR", 2, "3 to 5 years", 146, 50000, 60000, 70000},
+						{"Germany", "EUR", 3, "6 to 10 years", 280, 58000, 70000, 85000},
+						{"Germany", "EUR", 4, "11 to 20 years", 396, 70000, 84771, 100000},
+						{"Germany", "EUR", 5, "21 years or more", 207, 70000, 85000, 100000},
+						{"India", "INR", 1, "0 to 2 years", 63, 361000, 700000, 1200000},
+						{"India", "INR", 2, "3 to 5 years", 101, 710000, 1242000, 2000000},
+						{"India", "INR", 3, "6 to 10 years", 93, 1540000, 2500000, 3500000},
+						{"India", "INR", 4, "11 to 20 years", 104, 2237500, 3500000, 4850000},
+						{"India", "INR", 5, "21 years or more", 15, 2150000, 4000000, 6450000},
+						{"Italy", "EUR", 2, "3 to 5 years", 39, 25000, 31200, 38000},
+						{"Italy", "EUR", 3, "6 to 10 years", 58, 32000, 39500, 50000},
+						{"Italy", "EUR", 4, "11 to 20 years", 83, 39300, 48000, 60000},
+						{"Italy", "EUR", 5, "21 years or more", 48, 40000, 53000, 70000},
+						{"Netherlands", "EUR", 1, "0 to 2 years", 19, 33400, 44800, 50250},
+						{"Netherlands", "EUR", 2, "3 to 5 years", 38, 42500, 50704, 58125},
+						{"Netherlands", "EUR", 3, "6 to 10 years", 86, 55000, 65000, 86750},
+						{"Netherlands", "EUR", 4, "11 to 20 years", 103, 67750, 85000, 100000},
+						{"Netherlands", "EUR", 5, "21 years or more", 71, 65000, 80325, 100000},
+						{"Spain", "EUR", 2, "3 to 5 years", 26, 30250, 37500, 46375},
+						{"Spain", "EUR", 3, "6 to 10 years", 59, 38750, 54000, 70000},
+						{"Spain", "EUR", 4, "11 to 20 years", 98, 52500, 65400, 88271},
+						{"Spain", "EUR", 5, "21 years or more", 75, 45000, 60000, 80000},
+						{"United Kingdom", "GBP", 1, "0 to 2 years", 40, 30000, 33628, 42440},
+						{"United Kingdom", "GBP", 2, "3 to 5 years", 76, 41500, 47000, 60000},
+						{"United Kingdom", "GBP", 3, "6 to 10 years", 134, 52310, 70000, 90000},
+						{"United Kingdom", "GBP", 4, "11 to 20 years", 275, 60000, 80000, 102500},
+						{"United Kingdom", "GBP", 5, "21 years or more", 238, 60000, 75000, 100000},
+						{"United States", "USD", 1, "0 to 2 years", 145, 65000, 90000, 125000},
+						{"United States", "USD", 2, "3 to 5 years", 238, 80000, 100000, 136750},
+						{"United States", "USD", 3, "6 to 10 years", 502, 110000, 145000, 190000},
+						{"United States", "USD", 4, "11 to 20 years", 915, 133462, 180000, 225500},
+						{"United States", "USD", 5, "21 years or more", 821, 135000, 175000, 215000}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

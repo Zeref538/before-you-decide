@@ -1,0 +1,54 @@
+table work_place
+	lineageTag: cadcc21d-c90e-5eea-b08a-ab33935b11d4
+
+	column country
+		dataType: string
+		lineageTag: 9d385d48-601a-5c80-9355-8d4b16e98073
+		summarizeBy: none
+		sourceColumn: country
+
+	column work_place
+		dataType: string
+		lineageTag: 479e32af-ee4d-5cb5-99de-8fa51af69f29
+		summarizeBy: none
+		sourceColumn: work_place
+
+	column people
+		dataType: int64
+		lineageTag: a87502bb-dbb0-525c-9eb7-1256bea31aa3
+		summarizeBy: sum
+		sourceColumn: people
+
+	column vs_same_years_pct
+		dataType: int64
+		formatString: +0;-0;0
+		lineageTag: a58987b3-9d80-59f5-8540-c05e06ac404b
+		summarizeBy: sum
+		sourceColumn: vs_same_years_pct
+
+	column vs_same_years_and_job_pct
+		dataType: int64
+		formatString: +0;-0;0
+		lineageTag: 1dbb541d-00c4-5c29-90f4-d1042ee21b41
+		summarizeBy: sum
+		sourceColumn: vs_same_years_and_job_pct
+
+	partition work_place = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [country = text, work_place = text, people = Int64.Type, vs_same_years_pct = Int64.Type, vs_same_years_and_job_pct = Int64.Type], {
+						{"Germany", "Remote", 235, 0, 2},
+						{"Germany", "Mix of both", 748, 0, 0},
+						{"Germany", "Fully in the office", 105, -10, -4},
+						{"United Kingdom", "Remote", 255, 1, 0},
+						{"United Kingdom", "Mix of both", 442, 0, 0},
+						{"United Kingdom", "Fully in the office", 66, -10, -4},
+						{"United States", "Remote", 1220, 3, 0},
+						{"United States", "Mix of both", 990, -2, -1},
+						{"United States", "Fully in the office", 410, -10, -3}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

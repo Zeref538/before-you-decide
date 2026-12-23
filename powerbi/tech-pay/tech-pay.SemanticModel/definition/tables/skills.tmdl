@@ -1,0 +1,71 @@
+table skills
+	lineageTag: 84c8dc6e-dd3c-57c4-8933-f0620d9a8f62
+
+	column country
+		dataType: string
+		lineageTag: 319f9179-7074-5c96-b88e-51f05774bfec
+		summarizeBy: none
+		sourceColumn: country
+
+	column skill
+		dataType: string
+		lineageTag: 27b388c0-d6f9-5945-9cdb-1568078d5e79
+		summarizeBy: none
+		sourceColumn: skill
+
+	column people
+		dataType: int64
+		lineageTag: fee9d5a5-3fb9-5d66-b1b4-7928a2fc2034
+		summarizeBy: sum
+		sourceColumn: people
+
+	column vs_same_years_pct
+		dataType: int64
+		formatString: +0;-0;0
+		lineageTag: 88451bb7-9da2-5186-8583-7fce3aab7972
+		summarizeBy: sum
+		sourceColumn: vs_same_years_pct
+
+	column vs_same_years_and_job_pct
+		dataType: int64
+		lineageTag: 80d152d6-db72-5a76-827f-7f3ec28c61ea
+		summarizeBy: sum
+		sourceColumn: vs_same_years_and_job_pct
+
+	partition skills = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [country = text, skill = text, people = Int64.Type, vs_same_years_pct = Int64.Type, vs_same_years_and_job_pct = Int64.Type], {
+						{"Germany", "Terraform", 133, 9, 5},
+						{"Germany", "AWS", 204, 9, 6},
+						{"Germany", "Go", 132, 3, 2},
+						{"Germany", "Kubernetes", 229, 3, 2},
+						{"Germany", "SQL Server", 154, -7, -3},
+						{"Germany", "C#", 200, -8, -4},
+						{"Germany", "jQuery", 84, -11, -5},
+						{"Germany", "WordPress", 59, -12, -11},
+						{"Germany", "PHP", 146, -12, -13},
+						{"United Kingdom", "Go", 82, 21, 11},
+						{"United Kingdom", "Terraform", 132, 17, 6},
+						{"United Kingdom", "Kubernetes", 117, 16, 4},
+						{"United Kingdom", "AWS", 229, 14, 9},
+						{"United Kingdom", "C#", 191, -6, -4},
+						{"United Kingdom", "jQuery", 84, -11, -11},
+						{"United Kingdom", "SQL Server", 172, -11, -10},
+						{"United Kingdom", "PHP", 88, -13, -10},
+						{"United Kingdom", "WordPress", 39, -19, -14},
+						{"United States", "Go", 367, 14, 12},
+						{"United States", "Terraform", 416, 14, 11},
+						{"United States", "Kubernetes", 475, 11, 8},
+						{"United States", "AWS", 940, 8, 7},
+						{"United States", "C#", 650, -11, -9},
+						{"United States", "SQL Server", 662, -14, -11},
+						{"United States", "jQuery", 342, -17, -11},
+						{"United States", "WordPress", 164, -21, -15},
+						{"United States", "PHP", 208, -22, -19}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

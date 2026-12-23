@@ -1,0 +1,13 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	maxParallelismPerRefresh: 1
+
+annotation PBI_QueryOrder = ["pay_by_years", "skills", "work_place", "jobs", "pick"]
+
+ref table pay_by_years
+ref table skills
+ref table work_place
+ref table jobs
+ref table pick

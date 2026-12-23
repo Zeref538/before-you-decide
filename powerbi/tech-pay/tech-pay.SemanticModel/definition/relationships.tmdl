@@ -1,0 +1,15 @@
+relationship 32e559c0-1cca-57b3-b090-414e8f8ca80b
+	fromColumn: pay_by_years.country
+	toColumn: pick.country
+
+relationship a2f29b15-c44d-52a3-a363-cbad39e5b173
+	fromColumn: skills.country
+	toColumn: pick.country
+
+relationship b62b55c0-b840-59e3-96c0-7136a0cc4c45
+	fromColumn: work_place.country
+	toColumn: pick.country
+
+relationship e84ee445-0143-5962-acc9-cc70eb7711aa
+	fromColumn: jobs.country
+	toColumn: pick.country
