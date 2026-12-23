@@ -1,0 +1,103 @@
+table bill_by_month
+	lineageTag: 07fc2c19-832e-5882-bcd9-6f0e6d937645
+
+	column month
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 5fce8c35-db07-55f7-8741-44fec5b28d69
+		summarizeBy: none
+		sourceColumn: month
+
+	column plan
+		dataType: string
+		lineageTag: 008d1b22-e4a6-58be-8b03-6586182a53bb
+		summarizeBy: none
+		sourceColumn: plan
+
+	column bill
+		dataType: double
+		formatString: 0
+		lineageTag: 40a2e906-e633-50a4-a0fc-908ee703b1fd
+		summarizeBy: sum
+		sourceColumn: bill
+
+	partition bill_by_month = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [month = date, plan = text, bill = number], {
+						{#date(2024, 1, 1), "Buy all 8 the same", 112.0},
+						{#date(2024, 2, 1), "Buy all 8 the same", 108.7},
+						{#date(2024, 3, 1), "Buy all 8 the same", 105.8},
+						{#date(2024, 4, 1), "Buy all 8 the same", 106.0},
+						{#date(2024, 5, 1), "Buy all 8 the same", 114.5},
+						{#date(2024, 6, 1), "Buy all 8 the same", 119.1},
+						{#date(2024, 7, 1), "Buy all 8 the same", 122.8},
+						{#date(2024, 8, 1), "Buy all 8 the same", 120.6},
+						{#date(2024, 9, 1), "Buy all 8 the same", 102.9},
+						{#date(2024, 10, 1), "Buy all 8 the same", 111.0},
+						{#date(2024, 11, 1), "Buy all 8 the same", 127.0},
+						{#date(2024, 12, 1), "Buy all 8 the same", 132.2},
+						{#date(2025, 1, 1), "Buy all 8 the same", 134.0},
+						{#date(2025, 2, 1), "Buy all 8 the same", 124.7},
+						{#date(2025, 3, 1), "Buy all 8 the same", 114.0},
+						{#date(2025, 4, 1), "Buy all 8 the same", 106.8},
+						{#date(2025, 5, 1), "Buy all 8 the same", 107.4},
+						{#date(2025, 6, 1), "Buy all 8 the same", 109.2},
+						{#date(2025, 7, 1), "Buy all 8 the same", 113.7},
+						{#date(2025, 8, 1), "Buy all 8 the same", 138.2},
+						{#date(2025, 9, 1), "Buy all 8 the same", 139.0},
+						{#date(2025, 10, 1), "Buy all 8 the same", 136.8},
+						{#date(2025, 11, 1), "Buy all 8 the same", 130.7},
+						{#date(2025, 12, 1), "Buy all 8 the same", 150.8},
+						{#date(2026, 1, 1), "Buy all 8 the same", 137.8},
+						{#date(2026, 2, 1), "Buy all 8 the same", 130.6},
+						{#date(2026, 3, 1), "Buy all 8 the same", 132.6},
+						{#date(2026, 4, 1), "Buy all 8 the same", 132.6},
+						{#date(2026, 5, 1), "Buy all 8 the same", 134.4},
+						{#date(2026, 6, 1), "Buy all 8 the same", 134.7},
+						{#date(2026, 7, 1), "Buy all 8 the same", 126.4},
+						{#date(2026, 8, 1), "Buy all 8 the same", 120.8},
+						{#date(2026, 9, 1), "Buy all 8 the same", 139.3},
+						{#date(2026, 10, 1), "Buy all 8 the same", 146.5},
+						{#date(2026, 11, 1), "Buy all 8 the same", 140.5},
+						{#date(2024, 1, 1), "Skip the 2 priciest", 105.2},
+						{#date(2024, 2, 1), "Skip the 2 priciest", 103.7},
+						{#date(2024, 3, 1), "Skip the 2 priciest", 101.1},
+						{#date(2024, 4, 1), "Skip the 2 priciest", 101.7},
+						{#date(2024, 5, 1), "Skip the 2 priciest", 107.6},
+						{#date(2024, 6, 1), "Skip the 2 priciest", 109.4},
+						{#date(2024, 7, 1), "Skip the 2 priciest", 114.7},
+						{#date(2024, 8, 1), "Skip the 2 priciest", 109.5},
+						{#date(2024, 9, 1), "Skip the 2 priciest", 96.9},
+						{#date(2024, 10, 1), "Skip the 2 priciest", 107.2},
+						{#date(2024, 11, 1), "Skip the 2 priciest", 118.9},
+						{#date(2024, 12, 1), "Skip the 2 priciest", 125.4},
+						{#date(2025, 1, 1), "Skip the 2 priciest", 128.4},
+						{#date(2025, 2, 1), "Skip the 2 priciest", 119.1},
+						{#date(2025, 3, 1), "Skip the 2 priciest", 108.9},
+						{#date(2025, 4, 1), "Skip the 2 priciest", 102.5},
+						{#date(2025, 5, 1), "Skip the 2 priciest", 103.0},
+						{#date(2025, 6, 1), "Skip the 2 priciest", 105.1},
+						{#date(2025, 7, 1), "Skip the 2 priciest", 109.3},
+						{#date(2025, 8, 1), "Skip the 2 priciest", 129.9},
+						{#date(2025, 9, 1), "Skip the 2 priciest", 126.2},
+						{#date(2025, 10, 1), "Skip the 2 priciest", 124.2},
+						{#date(2025, 11, 1), "Skip the 2 priciest", 122.9},
+						{#date(2025, 12, 1), "Skip the 2 priciest", 139.9},
+						{#date(2026, 1, 1), "Skip the 2 priciest", 128.9},
+						{#date(2026, 2, 1), "Skip the 2 priciest", 123.0},
+						{#date(2026, 3, 1), "Skip the 2 priciest", 123.7},
+						{#date(2026, 4, 1), "Skip the 2 priciest", 120.9},
+						{#date(2026, 5, 1), "Skip the 2 priciest", 122.3},
+						{#date(2026, 6, 1), "Skip the 2 priciest", 122.8},
+						{#date(2026, 7, 1), "Skip the 2 priciest", 119.4},
+						{#date(2026, 8, 1), "Skip the 2 priciest", 116.6},
+						{#date(2026, 9, 1), "Skip the 2 priciest", 130.4},
+						{#date(2026, 10, 1), "Skip the 2 priciest", 131.9},
+						{#date(2026, 11, 1), "Skip the 2 priciest", 128.4}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

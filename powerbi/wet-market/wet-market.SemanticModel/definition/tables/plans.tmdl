@@ -1,0 +1,64 @@
+table plans
+	lineageTag: 63001d3e-fa41-5e66-b1ae-ef9c39e751f4
+
+	column plan
+		dataType: string
+		lineageTag: e76f9166-7134-5913-85c0-67a01791f02a
+		summarizeBy: none
+		sourceColumn: plan
+
+	column kind
+		dataType: string
+		lineageTag: 2f325a70-fda5-5044-a80a-ef1cbd984158
+		summarizeBy: none
+		sourceColumn: kind
+
+	column saved_pct
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 4a574ef8-6274-5c22-b034-0aaf2f82588a
+		summarizeBy: sum
+		sourceColumn: saved_pct
+
+	column places_ahead
+		dataType: int64
+		lineageTag: 1ddebedb-f10a-50f8-9efc-285effb13b56
+		summarizeBy: sum
+		sourceColumn: places_ahead
+
+	column places
+		dataType: int64
+		lineageTag: 202d12ab-bb60-5d7c-95e5-e7d0848cd06d
+		summarizeBy: sum
+		sourceColumn: places
+
+	column worst_place_pct
+		dataType: double
+		lineageTag: 25076267-5b78-5c25-b4c8-d30d3291317e
+		summarizeBy: sum
+		sourceColumn: worst_place_pct
+
+	column color
+		dataType: string
+		lineageTag: 4244c2f4-1e6a-5bc5-b30c-55571930a698
+		summarizeBy: none
+		sourceColumn: color
+
+	partition plans = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [plan = text, kind = text, saved_pct = number, places_ahead = Int64.Type, places = Int64.Type, worst_place_pct = number, color = text], {
+						{"Skip 2 of 8 vegetables", "Swap", 6.3, 29, 29, 2.8, "#b906d4"},
+						{"Skip 1 of 5 meats and fish", "Swap", 1.7, 62, 62, 0.7, "#b906d4"},
+						{"Plan from last year's prices", "Simple rival", 2.0, null, null, null, "#dd8bea"},
+						{"Stock up on regular rice", "Stock up", -0.8, 4, 81, null, "#808080"},
+						{"Stock up on well-milled rice", "Stock up", -0.7, 1, 78, null, "#808080"},
+						{"Stock up on mung beans", "Stock up", 0.2, 21, 52, null, "#808080"},
+						{"Stock up on red onions", "Stock up", -1.0, 2, 60, null, "#808080"},
+						{"Stock up on garlic", "Stock up", 0.0, 1, 35, null, "#808080"}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

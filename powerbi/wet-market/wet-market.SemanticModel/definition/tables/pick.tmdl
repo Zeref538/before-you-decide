@@ -1,0 +1,55 @@
+table pick
+	lineageTag: bd51cd74-ce62-56e9-bb26-171e6bf7ea39
+
+	column province
+		dataType: string
+		lineageTag: 0b403467-2d3c-51c8-812f-13e68ae529f2
+		summarizeBy: none
+		sourceColumn: province
+		sortByColumn: position
+
+	column position
+		dataType: int64
+		lineageTag: c3e07033-e8d0-56e3-891a-dcc5901a3f2e
+		summarizeBy: sum
+		sourceColumn: position
+
+	partition pick = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [province = text, position = Int64.Type], {
+						{"Agusan del Norte", 0},
+						{"Agusan del Sur", 1},
+						{"Albay", 2},
+						{"Aurora", 3},
+						{"Benguet", 4},
+						{"Bohol", 5},
+						{"Bukidnon", 6},
+						{"Camarines Norte", 7},
+						{"Catanduanes", 8},
+						{"Cavite", 9},
+						{"Cebu", 10},
+						{"Davao del Sur", 11},
+						{"Dinagat Islands", 12},
+						{"Eastern Samar", 13},
+						{"Kalinga", 14},
+						{"Lanao del Norte", 15},
+						{"Masbate", 16},
+						{"Misamis Occidental", 17},
+						{"Northern Samar", 18},
+						{"Nueva Vizcaya", 19},
+						{"Oriental Mindoro", 20},
+						{"Pangasinan", 21},
+						{"Samar", 22},
+						{"Sarangani", 23},
+						{"South Cotabato", 24},
+						{"Sultan Kudarat", 25},
+						{"Surigao del Norte", 26},
+						{"Zamboanga Sibugay", 27},
+						{"Zamboanga del Sur", 28}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

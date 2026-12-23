@@ -1,0 +1,275 @@
+table this_month
+	lineageTag: a2aab49c-4d37-5d59-8fa8-0ea592d469a2
+
+	column province
+		dataType: string
+		lineageTag: 6a4ea23e-e9c6-57dc-85fe-b0daf0068093
+		summarizeBy: none
+		sourceColumn: province
+
+	column vegetable
+		dataType: string
+		lineageTag: 3d29129a-9c29-5931-b76c-d88e11d55920
+		summarizeBy: none
+		sourceColumn: vegetable
+
+	column full_name
+		dataType: string
+		lineageTag: 79150314-b9ef-5d34-9531-36d521f2fe7e
+		summarizeBy: none
+		sourceColumn: full_name
+
+	column price
+		dataType: double
+		formatString: 0.00
+		lineageTag: 88fa739c-3025-5731-af6e-6a4a148d906a
+		summarizeBy: sum
+		sourceColumn: price
+
+	column usual_price
+		dataType: double
+		formatString: 0.00
+		lineageTag: 82a60613-8acf-5cea-980c-b9fd8f305135
+		summarizeBy: sum
+		sourceColumn: usual_price
+
+	column above_usual_pct
+		dataType: double
+		formatString: +0;-0;0
+		lineageTag: 8e3ed26f-faf6-57c2-959e-a4aeb44b3880
+		summarizeBy: sum
+		sourceColumn: above_usual_pct
+
+	column place
+		dataType: int64
+		lineageTag: 9842755f-b4fe-5fb0-82b4-e266dba7d29b
+		summarizeBy: sum
+		sourceColumn: place
+
+	column advice
+		dataType: string
+		lineageTag: 9675f158-991d-5309-a385-292630af6ef2
+		summarizeBy: none
+		sourceColumn: advice
+
+	column color
+		dataType: string
+		lineageTag: 8b6f0c93-182f-5c97-ad17-b8fd845fe0e8
+		summarizeBy: none
+		sourceColumn: color
+
+	partition this_month = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [province = text, vegetable = text, full_name = text, price = number, usual_price = number, above_usual_pct = number, place = Int64.Type, advice = text, color = text], {
+						{"Agusan del Norte", "Cabbage", "Cabbage (repolyo)", 151.25, 90.62, 66.9, 1, "Skip", "#b906d4"},
+						{"Agusan del Norte", "Chayote", "Chayote (sayote)", 51.25, 40.62, 26.2, 2, "Skip", "#b906d4"},
+						{"Agusan del Norte", "Carrots", "Carrots", 136.25, 115.86, 17.6, 3, "Buy", "#808080"},
+						{"Agusan del Norte", "Bitter melon", "Bitter melon (ampalaya)", 123.75, 112.5, 10.0, 4, "Buy", "#808080"},
+						{"Agusan del Norte", "Squash", "Squash (kalabasa)", 50.63, 48.44, 4.5, 5, "Buy", "#808080"},
+						{"Agusan del Norte", "String beans", "String beans (sitaw)", 107.5, 105.0, 2.4, 6, "Buy", "#808080"},
+						{"Agusan del Norte", "Eggplant", "Eggplant (talong)", 81.25, 83.75, -3.0, 7, "Buy", "#808080"},
+						{"Agusan del Sur", "Chayote", "Chayote (sayote)", 40.0, 33.94, 17.9, 1, "Skip", "#b906d4"},
+						{"Agusan del Sur", "Bitter melon", "Bitter melon (ampalaya)", 92.5, 84.06, 10.0, 2, "Skip", "#b906d4"},
+						{"Agusan del Sur", "String beans", "String beans (sitaw)", 68.75, 65.31, 5.3, 3, "Buy", "#808080"},
+						{"Agusan del Sur", "Carrots", "Carrots", 128.75, 124.38, 3.5, 4, "Buy", "#808080"},
+						{"Agusan del Sur", "Squash", "Squash (kalabasa)", 40.63, 40.94, -0.8, 5, "Buy", "#808080"},
+						{"Agusan del Sur", "Bottle gourd", "Bottle gourd (upo)", 48.44, 50.08, -3.3, 6, "Buy", "#808080"},
+						{"Agusan del Sur", "Eggplant", "Eggplant (talong)", 65.0, 67.81, -4.2, 7, "Buy", "#808080"},
+						{"Albay", "Cabbage", "Cabbage (repolyo)", 186.63, 99.0, 88.5, 1, "Skip", "#b906d4"},
+						{"Albay", "Carrots", "Carrots", 167.38, 137.25, 22.0, 2, "Skip", "#b906d4"},
+						{"Albay", "Bitter melon", "Bitter melon (ampalaya)", 115.0, 122.31, -6.0, 3, "Buy", "#808080"},
+						{"Albay", "Eggplant", "Eggplant (talong)", 98.63, 105.44, -6.5, 4, "Buy", "#808080"},
+						{"Albay", "Squash", "Squash (kalabasa)", 51.63, 55.38, -6.8, 5, "Buy", "#808080"},
+						{"Albay", "String beans", "String beans (sitaw)", 89.75, 113.0, -20.6, 6, "Buy", "#808080"},
+						{"Albay", "Chayote", "Chayote (sayote)", 61.25, 79.44, -22.9, 7, "Buy", "#808080"},
+						{"Aurora", "Cabbage", "Cabbage (repolyo)", 138.75, 75.0, 85.0, 1, "Skip", "#b906d4"},
+						{"Aurora", "Carrots", "Carrots", 166.25, 138.12, 20.4, 2, "Skip", "#b906d4"},
+						{"Aurora", "Bottle gourd", "Bottle gourd (upo)", 48.75, 43.75, 11.4, 3, "Buy", "#808080"},
+						{"Aurora", "Chayote", "Chayote (sayote)", 75.0, 74.38, 0.8, 4, "Buy", "#808080"},
+						{"Aurora", "Squash", "Squash (kalabasa)", 56.25, 56.88, -1.1, 5, "Buy", "#808080"},
+						{"Aurora", "Bitter melon", "Bitter melon (ampalaya)", 102.5, 107.5, -4.7, 6, "Buy", "#808080"},
+						{"Aurora", "Eggplant", "Eggplant (talong)", 76.25, 85.0, -10.3, 7, "Buy", "#808080"},
+						{"Benguet", "Cabbage", "Cabbage (repolyo)", 90.13, 52.63, 71.3, 1, "Skip", "#b906d4"},
+						{"Benguet", "Bitter melon", "Bitter melon (ampalaya)", 118.0, 106.12, 11.2, 2, "Skip", "#b906d4"},
+						{"Benguet", "Carrots", "Carrots", 87.63, 83.31, 5.2, 3, "Buy", "#808080"},
+						{"Benguet", "Squash", "Squash (kalabasa)", 64.38, 66.62, -3.4, 4, "Buy", "#808080"},
+						{"Benguet", "Bottle gourd", "Bottle gourd (upo)", 60.63, 62.94, -3.7, 5, "Buy", "#808080"},
+						{"Benguet", "Eggplant", "Eggplant (talong)", 83.75, 95.44, -12.2, 6, "Buy", "#808080"},
+						{"Benguet", "String beans", "String beans (sitaw)", 107.5, 122.69, -12.4, 7, "Buy", "#808080"},
+						{"Benguet", "Chayote", "Chayote (sayote)", 37.5, 54.62, -31.4, 8, "Buy", "#808080"},
+						{"Bohol", "Cabbage", "Cabbage (repolyo)", 158.75, 107.19, 48.1, 1, "Skip", "#b906d4"},
+						{"Bohol", "Chayote", "Chayote (sayote)", 50.63, 47.51, 6.6, 2, "Skip", "#b906d4"},
+						{"Bohol", "Bitter melon", "Bitter melon (ampalaya)", 104.38, 105.62, -1.2, 3, "Buy", "#808080"},
+						{"Bohol", "String beans", "String beans (sitaw)", 81.25, 83.38, -2.5, 4, "Buy", "#808080"},
+						{"Bohol", "Squash", "Squash (kalabasa)", 46.25, 47.5, -2.6, 5, "Buy", "#808080"},
+						{"Bohol", "Carrots", "Carrots", 137.5, 141.25, -2.7, 6, "Buy", "#808080"},
+						{"Bohol", "Eggplant", "Eggplant (talong)", 85.0, 90.63, -6.2, 7, "Buy", "#808080"},
+						{"Bukidnon", "Cabbage", "Cabbage (repolyo)", 96.25, 61.88, 55.5, 1, "Skip", "#b906d4"},
+						{"Bukidnon", "Bitter melon", "Bitter melon (ampalaya)", 80.0, 76.56, 4.5, 2, "Skip", "#b906d4"},
+						{"Bukidnon", "Chayote", "Chayote (sayote)", 25.75, 25.56, 0.7, 3, "Buy", "#808080"},
+						{"Bukidnon", "Squash", "Squash (kalabasa)", 31.88, 32.25, -1.1, 4, "Buy", "#808080"},
+						{"Bukidnon", "String beans", "String beans (sitaw)", 62.75, 64.12, -2.1, 5, "Buy", "#808080"},
+						{"Bukidnon", "Carrots", "Carrots", 73.75, 78.94, -6.6, 6, "Buy", "#808080"},
+						{"Bukidnon", "Eggplant", "Eggplant (talong)", 56.25, 60.89, -7.6, 7, "Buy", "#808080"},
+						{"Camarines Norte", "Cabbage", "Cabbage (repolyo)", 210.0, 106.0, 98.1, 1, "Skip", "#b906d4"},
+						{"Camarines Norte", "Chayote", "Chayote (sayote)", 108.75, 77.56, 40.2, 2, "Skip", "#b906d4"},
+						{"Camarines Norte", "Bottle gourd", "Bottle gourd (upo)", 39.38, 37.62, 4.7, 3, "Buy", "#808080"},
+						{"Camarines Norte", "Bitter melon", "Bitter melon (ampalaya)", 129.0, 124.56, 3.6, 4, "Buy", "#808080"},
+						{"Camarines Norte", "Eggplant", "Eggplant (talong)", 98.5, 109.12, -9.7, 5, "Buy", "#808080"},
+						{"Camarines Norte", "String beans", "String beans (sitaw)", 99.5, 112.25, -11.4, 6, "Buy", "#808080"},
+						{"Camarines Norte", "Squash", "Squash (kalabasa)", 51.75, 63.44, -18.4, 7, "Buy", "#808080"},
+						{"Catanduanes", "Cabbage", "Cabbage (repolyo)", 178.5, 104.56, 70.7, 1, "Skip", "#b906d4"},
+						{"Catanduanes", "Carrots", "Carrots", 178.75, 143.38, 24.7, 2, "Skip", "#b906d4"},
+						{"Catanduanes", "Bitter melon", "Bitter melon (ampalaya)", 130.63, 126.44, 3.3, 3, "Buy", "#808080"},
+						{"Catanduanes", "Squash", "Squash (kalabasa)", 53.75, 54.62, -1.6, 4, "Buy", "#808080"},
+						{"Catanduanes", "Eggplant", "Eggplant (talong)", 92.5, 98.75, -6.3, 5, "Buy", "#808080"},
+						{"Catanduanes", "Bottle gourd", "Bottle gourd (upo)", 50.0, 53.66, -6.8, 6, "Buy", "#808080"},
+						{"Catanduanes", "Chayote", "Chayote (sayote)", 70.13, 76.81, -8.7, 7, "Buy", "#808080"},
+						{"Cavite", "Cabbage", "Cabbage (repolyo)", 153.13, 89.88, 70.4, 1, "Skip", "#b906d4"},
+						{"Cavite", "Carrots", "Carrots", 165.13, 127.44, 29.6, 2, "Skip", "#b906d4"},
+						{"Cavite", "Eggplant", "Eggplant (talong)", 109.75, 103.31, 6.2, 3, "Buy", "#808080"},
+						{"Cavite", "Bottle gourd", "Bottle gourd (upo)", 46.88, 45.0, 4.2, 4, "Buy", "#808080"},
+						{"Cavite", "Squash", "Squash (kalabasa)", 54.17, 60.41, -10.3, 5, "Buy", "#808080"},
+						{"Cavite", "Bitter melon", "Bitter melon (ampalaya)", 101.25, 131.56, -23.0, 6, "Buy", "#808080"},
+						{"Cavite", "Chayote", "Chayote (sayote)", 53.5, 70.81, -24.5, 7, "Buy", "#808080"},
+						{"Cebu", "Cabbage", "Cabbage (repolyo)", 143.0, 103.0, 38.8, 1, "Skip", "#b906d4"},
+						{"Cebu", "Bitter melon", "Bitter melon (ampalaya)", 159.5, 128.75, 23.9, 2, "Skip", "#b906d4"},
+						{"Cebu", "Chayote", "Chayote (sayote)", 57.0, 50.62, 12.6, 3, "Buy", "#808080"},
+						{"Cebu", "String beans", "String beans (sitaw)", 132.25, 119.12, 11.0, 4, "Buy", "#808080"},
+						{"Cebu", "Squash", "Squash (kalabasa)", 47.63, 48.31, -1.4, 5, "Buy", "#808080"},
+						{"Cebu", "Carrots", "Carrots", 130.75, 148.94, -12.2, 6, "Buy", "#808080"},
+						{"Cebu", "Eggplant", "Eggplant (talong)", 98.63, 119.47, -17.4, 7, "Buy", "#808080"},
+						{"Davao del Sur", "Cabbage", "Cabbage (repolyo)", 144.38, 76.13, 89.6, 1, "Skip", "#b906d4"},
+						{"Davao del Sur", "String beans", "String beans (sitaw)", 85.0, 76.88, 10.6, 2, "Skip", "#b906d4"},
+						{"Davao del Sur", "Bottle gourd", "Bottle gourd (upo)", 47.5, 43.75, 8.6, 3, "Buy", "#808080"},
+						{"Davao del Sur", "Bitter melon", "Bitter melon (ampalaya)", 91.25, 86.56, 5.4, 4, "Buy", "#808080"},
+						{"Davao del Sur", "Carrots", "Carrots", 110.0, 107.19, 2.6, 5, "Buy", "#808080"},
+						{"Davao del Sur", "Eggplant", "Eggplant (talong)", 70.0, 73.44, -4.7, 6, "Buy", "#808080"},
+						{"Davao del Sur", "Squash", "Squash (kalabasa)", 37.0, 41.31, -10.4, 7, "Buy", "#808080"},
+						{"Dinagat Islands", "Cabbage", "Cabbage (repolyo)", 181.67, 116.66, 55.7, 1, "Skip", "#b906d4"},
+						{"Dinagat Islands", "String beans", "String beans (sitaw)", 124.44, 108.12, 15.1, 2, "Skip", "#b906d4"},
+						{"Dinagat Islands", "Bitter melon", "Bitter melon (ampalaya)", 140.0, 123.33, 13.5, 3, "Buy", "#808080"},
+						{"Dinagat Islands", "Chayote", "Chayote (sayote)", 50.83, 48.75, 4.3, 4, "Buy", "#808080"},
+						{"Dinagat Islands", "Squash", "Squash (kalabasa)", 56.67, 54.59, 3.8, 5, "Buy", "#808080"},
+						{"Dinagat Islands", "Carrots", "Carrots", 141.67, 140.83, 0.6, 6, "Buy", "#808080"},
+						{"Dinagat Islands", "Eggplant", "Eggplant (talong)", 104.17, 110.0, -5.3, 7, "Buy", "#808080"},
+						{"Eastern Samar", "Chayote", "Chayote (sayote)", 70.5, 50.81, 38.7, 1, "Skip", "#b906d4"},
+						{"Eastern Samar", "Cabbage", "Cabbage (repolyo)", 164.0, 121.25, 35.3, 2, "Skip", "#b906d4"},
+						{"Eastern Samar", "String beans", "String beans (sitaw)", 137.0, 123.69, 10.8, 3, "Buy", "#808080"},
+						{"Eastern Samar", "Bitter melon", "Bitter melon (ampalaya)", 158.75, 146.25, 8.5, 4, "Buy", "#808080"},
+						{"Eastern Samar", "Carrots", "Carrots", 184.75, 178.94, 3.2, 5, "Buy", "#808080"},
+						{"Eastern Samar", "Squash", "Squash (kalabasa)", 48.88, 48.81, 0.1, 6, "Buy", "#808080"},
+						{"Eastern Samar", "Eggplant", "Eggplant (talong)", 96.25, 117.88, -18.3, 7, "Buy", "#808080"},
+						{"Kalinga", "Cabbage", "Cabbage (repolyo)", 76.25, 45.62, 67.1, 1, "Skip", "#b906d4"},
+						{"Kalinga", "Eggplant", "Eggplant (talong)", 54.38, 52.5, 3.6, 2, "Skip", "#b906d4"},
+						{"Kalinga", "Bitter melon", "Bitter melon (ampalaya)", 73.75, 72.19, 2.2, 3, "Buy", "#808080"},
+						{"Kalinga", "Squash", "Squash (kalabasa)", 44.38, 44.38, 0.0, 4, "Buy", "#808080"},
+						{"Kalinga", "Carrots", "Carrots", 86.25, 90.0, -4.2, 5, "Buy", "#808080"},
+						{"Kalinga", "Chayote", "Chayote (sayote)", 34.38, 39.38, -12.7, 6, "Buy", "#808080"},
+						{"Kalinga", "String beans", "String beans (sitaw)", 66.0, 80.5, -18.0, 7, "Buy", "#808080"},
+						{"Lanao del Norte", "Cabbage", "Cabbage (repolyo)", 111.25, 74.06, 50.2, 1, "Skip", "#b906d4"},
+						{"Lanao del Norte", "Chayote", "Chayote (sayote)", 58.25, 45.38, 28.4, 2, "Skip", "#b906d4"},
+						{"Lanao del Norte", "Bitter melon", "Bitter melon (ampalaya)", 93.63, 73.13, 28.0, 3, "Buy", "#808080"},
+						{"Lanao del Norte", "String beans", "String beans (sitaw)", 59.5, 52.81, 12.7, 4, "Buy", "#808080"},
+						{"Lanao del Norte", "Eggplant", "Eggplant (talong)", 63.5, 57.81, 9.8, 5, "Buy", "#808080"},
+						{"Lanao del Norte", "Bottle gourd", "Bottle gourd (upo)", 53.57, 52.5, 2.0, 6, "Buy", "#808080"},
+						{"Lanao del Norte", "Squash", "Squash (kalabasa)", 36.75, 39.06, -5.9, 7, "Buy", "#808080"},
+						{"Masbate", "Cabbage", "Cabbage (repolyo)", 183.75, 132.5, 38.7, 1, "Skip", "#b906d4"},
+						{"Masbate", "Squash", "Squash (kalabasa)", 55.63, 51.25, 8.5, 2, "Skip", "#b906d4"},
+						{"Masbate", "Chayote", "Chayote (sayote)", 88.75, 85.62, 3.6, 3, "Buy", "#808080"},
+						{"Masbate", "Carrots", "Carrots", 173.75, 173.75, 0.0, 4, "Buy", "#808080"},
+						{"Masbate", "String beans", "String beans (sitaw)", 107.5, 109.38, -1.7, 5, "Buy", "#808080"},
+						{"Masbate", "Bitter melon", "Bitter melon (ampalaya)", 110.0, 115.62, -4.9, 6, "Buy", "#808080"},
+						{"Masbate", "Eggplant", "Eggplant (talong)", 97.5, 106.25, -8.2, 7, "Buy", "#808080"},
+						{"Misamis Occidental", "Cabbage", "Cabbage (repolyo)", 161.5, 97.69, 65.3, 1, "Skip", "#b906d4"},
+						{"Misamis Occidental", "Chayote", "Chayote (sayote)", 50.13, 43.5, 15.2, 2, "Skip", "#b906d4"},
+						{"Misamis Occidental", "Carrots", "Carrots", 137.13, 131.81, 4.0, 3, "Buy", "#808080"},
+						{"Misamis Occidental", "Bitter melon", "Bitter melon (ampalaya)", 100.0, 103.12, -3.0, 4, "Buy", "#808080"},
+						{"Misamis Occidental", "Squash", "Squash (kalabasa)", 55.0, 56.88, -3.3, 5, "Buy", "#808080"},
+						{"Misamis Occidental", "String beans", "String beans (sitaw)", 77.5, 81.25, -4.6, 6, "Buy", "#808080"},
+						{"Misamis Occidental", "Eggplant", "Eggplant (talong)", 82.5, 88.75, -7.0, 7, "Buy", "#808080"},
+						{"Northern Samar", "Cabbage", "Cabbage (repolyo)", 168.75, 138.12, 22.2, 1, "Skip", "#b906d4"},
+						{"Northern Samar", "Eggplant", "Eggplant (talong)", 111.25, 112.19, -0.8, 2, "Skip", "#b906d4"},
+						{"Northern Samar", "Chayote", "Chayote (sayote)", 64.38, 65.94, -2.4, 3, "Buy", "#808080"},
+						{"Northern Samar", "Bitter melon", "Bitter melon (ampalaya)", 133.75, 147.5, -9.3, 4, "Buy", "#808080"},
+						{"Northern Samar", "String beans", "String beans (sitaw)", 113.13, 130.62, -13.4, 5, "Buy", "#808080"},
+						{"Northern Samar", "Squash", "Squash (kalabasa)", 51.63, 61.31, -15.8, 6, "Buy", "#808080"},
+						{"Northern Samar", "Carrots", "Carrots", 157.5, 189.69, -17.0, 7, "Buy", "#808080"},
+						{"Nueva Vizcaya", "Cabbage", "Cabbage (repolyo)", 122.5, 50.94, 140.5, 1, "Skip", "#b906d4"},
+						{"Nueva Vizcaya", "Carrots", "Carrots", 126.25, 99.38, 27.0, 2, "Skip", "#b906d4"},
+						{"Nueva Vizcaya", "Eggplant", "Eggplant (talong)", 100.0, 81.25, 23.1, 3, "Buy", "#808080"},
+						{"Nueva Vizcaya", "Bottle gourd", "Bottle gourd (upo)", 45.0, 42.81, 5.1, 4, "Buy", "#808080"},
+						{"Nueva Vizcaya", "Bitter melon", "Bitter melon (ampalaya)", 102.5, 106.25, -3.5, 5, "Buy", "#808080"},
+						{"Nueva Vizcaya", "Squash", "Squash (kalabasa)", 46.25, 49.38, -6.3, 6, "Buy", "#808080"},
+						{"Nueva Vizcaya", "Chayote", "Chayote (sayote)", 41.25, 49.38, -16.5, 7, "Buy", "#808080"},
+						{"Oriental Mindoro", "Cabbage", "Cabbage (repolyo)", 197.0, 135.12, 45.8, 1, "Skip", "#b906d4"},
+						{"Oriental Mindoro", "Carrots", "Carrots", 195.0, 182.5, 6.8, 2, "Skip", "#b906d4"},
+						{"Oriental Mindoro", "Chayote", "Chayote (sayote)", 95.0, 89.69, 5.9, 3, "Buy", "#808080"},
+						{"Oriental Mindoro", "Bitter melon", "Bitter melon (ampalaya)", 143.75, 140.0, 2.7, 4, "Buy", "#808080"},
+						{"Oriental Mindoro", "Eggplant", "Eggplant (talong)", 140.63, 137.5, 2.3, 5, "Buy", "#808080"},
+						{"Oriental Mindoro", "Squash", "Squash (kalabasa)", 78.13, 80.94, -3.5, 6, "Buy", "#808080"},
+						{"Oriental Mindoro", "Bottle gourd", "Bottle gourd (upo)", 35.13, 40.76, -13.8, 7, "Buy", "#808080"},
+						{"Pangasinan", "Cabbage", "Cabbage (repolyo)", 140.0, 65.19, 114.8, 1, "Skip", "#b906d4"},
+						{"Pangasinan", "Eggplant", "Eggplant (talong)", 101.75, 73.19, 39.0, 2, "Skip", "#b906d4"},
+						{"Pangasinan", "Carrots", "Carrots", 156.25, 112.69, 38.7, 3, "Buy", "#808080"},
+						{"Pangasinan", "Squash", "Squash (kalabasa)", 47.5, 53.44, -11.1, 4, "Buy", "#808080"},
+						{"Pangasinan", "Bitter melon", "Bitter melon (ampalaya)", 73.13, 108.19, -32.4, 5, "Buy", "#808080"},
+						{"Pangasinan", "Chayote", "Chayote (sayote)", 35.25, 57.63, -38.8, 6, "Buy", "#808080"},
+						{"Pangasinan", "String beans", "String beans (sitaw)", 58.13, 97.12, -40.1, 7, "Buy", "#808080"},
+						{"Samar", "Cabbage", "Cabbage (repolyo)", 148.75, 114.38, 30.1, 1, "Skip", "#b906d4"},
+						{"Samar", "Carrots", "Carrots", 153.75, 145.62, 5.6, 2, "Skip", "#b906d4"},
+						{"Samar", "Squash", "Squash (kalabasa)", 50.63, 50.31, 0.6, 3, "Buy", "#808080"},
+						{"Samar", "Chayote", "Chayote (sayote)", 46.88, 47.51, -1.3, 4, "Buy", "#808080"},
+						{"Samar", "String beans", "String beans (sitaw)", 77.5, 94.38, -17.9, 5, "Buy", "#808080"},
+						{"Samar", "Bitter melon", "Bitter melon (ampalaya)", 96.25, 127.5, -24.5, 6, "Buy", "#808080"},
+						{"Samar", "Eggplant", "Eggplant (talong)", 60.0, 90.0, -33.3, 7, "Buy", "#808080"},
+						{"Sarangani", "Cabbage", "Cabbage (repolyo)", 135.63, 88.13, 53.9, 1, "Skip", "#b906d4"},
+						{"Sarangani", "Chayote", "Chayote (sayote)", 43.75, 38.12, 14.8, 2, "Skip", "#b906d4"},
+						{"Sarangani", "Bitter melon", "Bitter melon (ampalaya)", 93.13, 86.88, 7.2, 3, "Buy", "#808080"},
+						{"Sarangani", "Carrots", "Carrots", 161.25, 153.75, 4.9, 4, "Buy", "#808080"},
+						{"Sarangani", "Eggplant", "Eggplant (talong)", 68.75, 66.88, 2.8, 5, "Buy", "#808080"},
+						{"Sarangani", "Bottle gourd", "Bottle gourd (upo)", 46.88, 45.94, 2.0, 6, "Buy", "#808080"},
+						{"Sarangani", "Squash", "Squash (kalabasa)", 33.13, 33.75, -1.8, 7, "Buy", "#808080"},
+						{"South Cotabato", "Cabbage", "Cabbage (repolyo)", 116.13, 78.88, 47.2, 1, "Skip", "#b906d4"},
+						{"South Cotabato", "Carrots", "Carrots", 130.38, 122.38, 6.5, 2, "Skip", "#b906d4"},
+						{"South Cotabato", "Chayote", "Chayote (sayote)", 32.0, 30.44, 5.1, 3, "Buy", "#808080"},
+						{"South Cotabato", "Eggplant", "Eggplant (talong)", 60.13, 59.94, 0.3, 4, "Buy", "#808080"},
+						{"South Cotabato", "Bitter melon", "Bitter melon (ampalaya)", 74.25, 74.25, 0.0, 5, "Buy", "#808080"},
+						{"South Cotabato", "Squash", "Squash (kalabasa)", 25.75, 26.19, -1.7, 6, "Buy", "#808080"},
+						{"South Cotabato", "String beans", "String beans (sitaw)", 58.9, 63.89, -7.8, 7, "Buy", "#808080"},
+						{"South Cotabato", "Bottle gourd", "Bottle gourd (upo)", 30.25, 36.94, -18.1, 8, "Buy", "#808080"},
+						{"Sultan Kudarat", "Cabbage", "Cabbage (repolyo)", 123.13, 75.94, 62.1, 1, "Skip", "#b906d4"},
+						{"Sultan Kudarat", "Chayote", "Chayote (sayote)", 40.0, 34.38, 16.4, 2, "Skip", "#b906d4"},
+						{"Sultan Kudarat", "Bitter melon", "Bitter melon (ampalaya)", 77.5, 73.12, 6.0, 3, "Buy", "#808080"},
+						{"Sultan Kudarat", "Bottle gourd", "Bottle gourd (upo)", 43.75, 42.5, 2.9, 4, "Buy", "#808080"},
+						{"Sultan Kudarat", "Carrots", "Carrots", 122.5, 127.19, -3.7, 5, "Buy", "#808080"},
+						{"Sultan Kudarat", "Squash", "Squash (kalabasa)", 30.0, 32.51, -7.7, 6, "Buy", "#808080"},
+						{"Sultan Kudarat", "Eggplant", "Eggplant (talong)", 58.75, 65.94, -10.9, 7, "Buy", "#808080"},
+						{"Surigao del Norte", "Cabbage", "Cabbage (repolyo)", 141.88, 93.12, 52.4, 1, "Skip", "#b906d4"},
+						{"Surigao del Norte", "String beans", "String beans (sitaw)", 116.25, 110.0, 5.7, 2, "Skip", "#b906d4"},
+						{"Surigao del Norte", "Bitter melon", "Bitter melon (ampalaya)", 120.0, 116.25, 3.2, 3, "Buy", "#808080"},
+						{"Surigao del Norte", "Squash", "Squash (kalabasa)", 46.25, 45.94, 0.7, 4, "Buy", "#808080"},
+						{"Surigao del Norte", "Eggplant", "Eggplant (talong)", 100.0, 101.56, -1.5, 5, "Buy", "#808080"},
+						{"Surigao del Norte", "Chayote", "Chayote (sayote)", 38.13, 39.19, -2.7, 6, "Buy", "#808080"},
+						{"Surigao del Norte", "Carrots", "Carrots", 126.25, 134.38, -6.0, 7, "Buy", "#808080"},
+						{"Zamboanga Sibugay", "Cabbage", "Cabbage (repolyo)", 142.5, 95.63, 49.0, 1, "Skip", "#b906d4"},
+						{"Zamboanga Sibugay", "Chayote", "Chayote (sayote)", 42.88, 37.31, 14.9, 2, "Skip", "#b906d4"},
+						{"Zamboanga Sibugay", "Carrots", "Carrots", 140.0, 130.62, 7.2, 3, "Buy", "#808080"},
+						{"Zamboanga Sibugay", "Bitter melon", "Bitter melon (ampalaya)", 95.63, 90.0, 6.3, 4, "Buy", "#808080"},
+						{"Zamboanga Sibugay", "String beans", "String beans (sitaw)", 67.5, 63.75, 5.9, 5, "Buy", "#808080"},
+						{"Zamboanga Sibugay", "Squash", "Squash (kalabasa)", 52.25, 49.44, 5.7, 6, "Buy", "#808080"},
+						{"Zamboanga Sibugay", "Eggplant", "Eggplant (talong)", 67.25, 69.79, -3.6, 7, "Buy", "#808080"},
+						{"Zamboanga del Sur", "Cabbage", "Cabbage (repolyo)", 143.75, 84.38, 70.4, 1, "Skip", "#b906d4"},
+						{"Zamboanga del Sur", "Chayote", "Chayote (sayote)", 41.38, 34.62, 19.5, 2, "Skip", "#b906d4"},
+						{"Zamboanga del Sur", "String beans", "String beans (sitaw)", 73.75, 64.38, 14.6, 3, "Buy", "#808080"},
+						{"Zamboanga del Sur", "Bitter melon", "Bitter melon (ampalaya)", 94.38, 87.5, 7.9, 4, "Buy", "#808080"},
+						{"Zamboanga del Sur", "Squash", "Squash (kalabasa)", 35.0, 35.63, -1.8, 5, "Buy", "#808080"},
+						{"Zamboanga del Sur", "Carrots", "Carrots", 118.13, 121.56, -2.8, 6, "Buy", "#808080"},
+						{"Zamboanga del Sur", "Eggplant", "Eggplant (talong)", 60.0, 70.31, -14.7, 7, "Buy", "#808080"}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table
