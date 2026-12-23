@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What happens after a strong quake? | Before you decide</title>
+<meta name="description" content="Expect another one. Stay ready for a month, and be most careful on the first day.">
+<meta property="og:title" content="What happens after a strong quake? | Before you decide">
+<meta property="og:description" content="Expect another one. Stay ready for a month, and be most careful on the first day.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/earthquakes/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<main id="main" class="board">
+<header class="console ask">
+<div class="ask-text"><h1>What happens after a strong quake?</h1><p class="answer">Expect another one. Stay ready for a month, and be most careful on the first day.</p><p class="cases">Counted from 143,585 earthquakes near the surface, all over the world, from 2000 to 2025.</p></div>
+<div class="play" id="tool">
+<label>How strong was the first quake?<select name="size"></select></label>
+<fieldset class="opts"><legend>Another strong one within</legend><label><input type="radio" name="days" value="1" checked><span>1 day</span></label><label><input type="radio" name="days" value="3"><span>3 days</span></label><label><input type="radio" name="days" value="7"><span>7 days</span></label><label><input type="radio" name="days" value="30"><span>30 days</span></label></fieldset>
+<div class="out" aria-live="polite"></div>
+</div>
+
+</header>
+<div class="tiles">
+<section class="tile do w7"><h2>Do this</h2><ul><li><b>Get ready for the next shake right away.</b> After a quake of 7 or more, 83% had another quake of 5 or more close by within one day.</li>
+<li><b>Keep shoes, water and a torch by the door for 30 days.</b> Even after a quake of 6.0 to 6.4, 50% had another strong one within the month.</li>
+<li><b>Stay out of cracked buildings until someone has checked them.</b> The next quake hits a building that is already weak.</li></ul></section>
+<section class="tile avoid w5"><h2>Avoid this</h2><ul><li><b>Do not think the worst is over.</b> 10% of strong quakes were followed by one as big or bigger within 30 days. On a random date in the same places it was 3%.</li>
+<li><b>Do not go back inside for your things on the first day.</b> After a quake of 7 or more, 49% of the month's later quakes came in the first 24 hours.</li>
+<li><b>Do not believe anyone who names a date.</b> Nobody can say when a quake will come. These numbers are chances, not a forecast.</li></ul></section>
+<article class="tile w12"><h2>How often does it shake hard near you?</h2><p class="sub">Every dot is a quake of 6 or more since 2000. The big dots are 7 or more. Type a city, or tap the map.</p><div class="pick"><label>City<input type="text" name="city" list="cities" value="Manila, Philippines" autocomplete="off" spellcheck="false"></label><datalist id="cities"></datalist><label>Show quakes up to <output>2025</output><input type="range" name="until" min="2000" max="2025" value="2025"></label></div><div class="near" aria-live="polite"></div><div id="c-map" class="chart"></div></article>
+<article class="tile w7"><h2>The bigger the first quake, the surer the next one</h2><p class="sub">How often another quake of 5 or more came within 100 km</p><div id="c-next" class="chart"></div></article>
+<article class="tile w5"><h2>Many come on the first day</h2><p class="sub">When the later quakes of the first 30 days came</p><div class="pick"><label>First quake<select name="size"></select></label></div><div id="c-when" class="chart"></div></article>
+<article class="tile w7"><h2>Sometimes the first one is only the warning</h2><p class="sub">After a quake of 5.5 or more, how often one as big or bigger came within 100 km. The grey bars are random dates in the same places.</p><div id="c-bigger" class="chart"></div></article>
+<article class="tile w5"><h2>Cities with the most strong quakes nearby</h2><p class="sub">Quakes of 6 or more within 200 km, 2000 to 2025</p><div id="c-cities" class="chart"></div></article>
+</div>
+<div class="under"><h2>How sure is this?</h2><ul><li><b>These are averages for the whole world.</b> Your area can shake more or less often than this. Follow your local earthquake office first.</li>
+<li><b>Strong is not the same as harmful.</b> Damage also depends on how deep the quake is, the ground and the buildings.</li>
+<li><b>Only quakes less than 70 km deep are counted.</b> Deeper ones shake a wide area but have fewer strong quakes after them.</li>
+<li><b>26 years is short for the Earth.</b> A city with no strong quake since 2000 can still have one.</li></ul></div>
+<div class="under"><h2>The same thing in Tableau</h2><div><p>The same charts are in a Tableau workbook you can open, change and take apart. Tableau Public is free.</p><p class="links"><a href="https://github.com/Zeref538/before-you-decide/raw/main/tableau/workbooks/earthquakes.twbx">Download the Tableau file</a><a href="case-study.html">Read how it was made</a></p></div></div>
+<div class="under"><h2>Seven more questions</h2><ul class="more"><li><a href="../chess/"><span>How do I lose fewer games?</span><small>Chess</small></a></li><li><a href="../scam-emails/"><span>Is this email a scam?</span><small>Scam emails</small></a></li><li><a href="../ai-prices/"><span>Which AI is worth paying for?</span><small>AI prices</small></a></li><li><a href="../tech-jobs/"><span>What gets people hired in tech?</span><small>Tech jobs</small></a></li><li><a href="../music/"><span>What makes a song last on Spotify?</span><small>Music</small></a></li><li><a href="../tech-pay/"><span>What pay should I ask for?</span><small>Tech pay</small></a></li><li><a href="../wet-market/"><span>Which vegetables should I skip this month?</span><small>Wet market prices</small></a></li></ul></div>
+<div class="under"><h2>Where the data is from</h2><p>Earthquakes come from the <a href="https://earthquake.usgs.gov/fdsnws/event/1/">US Geological Survey</a> and the map from <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Both are free for anyone to use.</p></div>
+</main><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Studies computer science and builds small data projects.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="case-study.html">Case study</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/earthquakes">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Earthquakes</span><span>Made with Tableau</span><span>Advice first, charts second</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../land.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>
