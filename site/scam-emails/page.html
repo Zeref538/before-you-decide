@@ -1,0 +1,28 @@
+question: Is this email a scam?
+topic: Scam emails
+app: Power BI
+answer: Read the part after the @. If it is not the company's own address, delete the email.
+cases: Counted from {{emails}} real scam emails caught by trap inboxes. {{emails_2026}} of them came in 2026.
+tables: brands | checks_by_year | sender_types | themes[year=2026]
+== do
+<li><b>Read what comes after the @.</b> When a scam used the name of a company you know, {{brand_fake:0}} did not come from that company's address.</li>
+<li><b>Open the app or type the website yourself.</b> {{link_2026:0}} of the 2026 scams had a link for you to click. If the message is real, you will see it in your account too.</li>
+<li><b>Look at where your reply would go.</b> Of {{reply_elsewhere_2026.n}} scams that named a reply address, {{reply_elsewhere_2026:0}} sent your answer to a different address from the one that wrote to you.</li>
+== avoid
+<li><b>Do not trust the name you see.</b> Anyone can type "PayPal" as their name. The address is harder to fake.</li>
+<li><b>Do not trust "passed the security checks".</b> {{one_pass_2026:0}} of the 2026 scams passed at least one. A check shows which address sent the email. It does not show that the sender is honest.</li>
+<li><b>Do not let it rush you.</b> A prize was in {{theme_prize_2026:0}} of the 2026 scams, and "act now" words in {{theme_urgent_2026:0}}.</li>
+== charts
+<article class="tile w7"><h2>The name says PayPal. The address does not.</h2><p class="sub">Scam emails that used a company's name, and how many came from an address that is not the company's</p><div id="c-brands" class="chart"></div></article>
+<article class="tile w5"><h2>Two in three scams pass a security check</h2><p class="sub">Share of scam emails that passed the checks mail services run (named SPF, DKIM and DMARC)</p><div id="c-checks" class="chart"></div></article>
+<article class="tile w5"><h2>A new trick: free addresses from Microsoft</h2><p class="sub">Share of scams sent from an address ending in onmicrosoft.com, which comes with every new Microsoft business account</p><div id="c-starter" class="chart"></div></article>
+<article class="tile w7"><h2>Prizes and panic do most of the work</h2><p class="sub">Share of 2026 scam emails with words like these. One email can use several.</p><div id="c-themes" class="chart"></div></article>
+== sure
+<li><b>These emails were caught by trap inboxes.</b> A careful scam written for one person is probably missing here.</li>
+<li><b>I had no pile of ordinary emails to compare with.</b> Real companies also send links, and some use a second address for replies. Treat one sign as a reason to check, not as proof.</li>
+<li><b>A matching address is not proof.</b> {{brand_real_all_pass.n}} scams showed the company's real address, and only {{brand_real_all_pass:0}} of those passed all three checks. Someone had forged the address.</li>
+<li><b>The Microsoft jump may be one big campaign.</b> It went from {{starter_2025:0}} to {{starter_2026:0}} in a year, so it can drop just as fast.</li>
+== file
+The same charts are in a Power BI report you can open, change and take apart. Power BI Desktop is free on Windows.
+== credit
+Emails come from <a href="https://github.com/rf-peixoto/phishing_pot">Phishing Pot</a>, shared under CC BY-NC 4.0. I read only the technical top part of each email. No message text and no personal address is kept here, and no live scam address is shown.
