@@ -1,0 +1,28 @@
+question: Which vegetables should I skip this month?
+topic: Wet market prices
+app: Power BI
+answer: Skip the two that are furthest above their own usual price, and buy the rest.
+cases: Counted from {{prices_used}} market prices in the Philippines, up to {{newest_month}}.
+tables: this_month | plans | onion_trap | bill_by_month
+== do
+<li><b>Skip the two vegetables that jumped the most.</b> Buying the other six cut the bill by {{veg_saved}}, and it came out cheaper in {{veg_ahead}} of {{veg_ahead.n}} places.</li>
+<li><b>Do the same with meat and fish, but expect less.</b> Skipping one of five saved {{meat_saved}}. It was small, but it worked in {{meat_ahead}} of {{meat_ahead.n}} places.</li>
+<li><b>Check again every month.</b> A plan made from last year's prices saved only {{last_year_saved}}.</li>
+== avoid
+<li><b>Do not stock up on onions because they look cheap.</b> That rule saved {{onion_before}} on old prices, then lost {{stock_red_onions:1a}} on prices it had never seen.</li>
+<li><b>Do not fill the store room with rice.</b> Buying regular rice early cost {{stock_regular_rice:1a}} more than buying it each month.</li>
+<li><b>Do not judge by the price tag alone.</b> Compare a vegetable with its own usual price. Cheap squash can be a bad deal, and pricey carrots can be a good one.</li>
+== charts
+<article class="tile w7"><h2>Skipping beats stocking up</h2><p class="sub">How much each plan saved from January 2024 to {{newest_month}}, compared with buying the same things every month</p><div id="c-plans" class="chart"></div></article>
+<article class="tile w5"><h2>The onion plan only worked on old prices</h2><p class="sub">Saved by buying red onions early when they look cheap</p><div id="c-onion" class="chart"></div><p class="after">I tried 18 versions of the onion rule and kept the best one. On prices it had never seen, it came out cheaper in only {{ahead_red_onions}} of {{ahead_red_onions.n}} places. When you test many plans on the same old prices, one of them will look good by luck.</p></article>
+<article class="tile w7"><h2>The smaller bill, month by month</h2><p class="sub">What the vegetables cost. 100 is the usual price.</p><div id="c-bill" class="chart"></div></article>
+<article class="tile w5"><h2>What to skip across the country</h2><p class="sub">Number of provinces where each vegetable is one of the two to skip, {{newest_month}}</p><div id="c-skip" class="chart"></div></article>
+== sure
+<li><b>The rule was tested on prices it had never seen.</b> I picked it on 2021 to 2023 and scored it once on 2024 to 2026.</li>
+<li><b>These are shop prices per kilo.</b> A market seller who knows you may give a better price, and quality is not in the numbers.</li>
+<li><b>Not every market lists every vegetable.</b> Most provinces list seven of the eight this month, so the two to skip come from those seven.</li>
+<li><b>About 1% of the prices are filled gaps.</b> Where a month was missing, I used the last known price.</li>
+== file
+The same charts are in a Power BI report you can open, change and take apart. Power BI Desktop is free on Windows. The skip list on <a href="https://zeref538.github.io/ph-data-analysis/">the first version of this project</a> updates itself every month.
+== credit
+Prices come from the World Food Programme's <a href="https://data.humdata.org/dataset/wfp-food-prices-for-philippines">food prices for the Philippines</a>, shared under CC BY 3.0 IGO. I turned them into averages and savings.

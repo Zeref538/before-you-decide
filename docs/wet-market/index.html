@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which vegetables should I skip this month? | Before you decide</title>
+<meta name="description" content="Skip the two that are furthest above their own usual price, and buy the rest.">
+<meta property="og:title" content="Which vegetables should I skip this month? | Before you decide">
+<meta property="og:description" content="Skip the two that are furthest above their own usual price, and buy the rest.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/wet-market/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<main id="main" class="board">
+<header class="console ask">
+<div class="ask-text"><h1>Which vegetables should I skip this month?</h1><p class="answer">Skip the two that are furthest above their own usual price, and buy the rest.</p><p class="cases">Counted from 86,251 market prices in the Philippines, up to November 2026.</p></div>
+<div class="play" id="tool">
+<label>Where do you buy?<select name="province"></select></label>
+<div class="out" aria-live="polite"></div>
+</div>
+
+</header>
+<div class="tiles">
+<section class="tile do w7"><h2>Do this</h2><ul><li><b>Skip the two vegetables that jumped the most.</b> Buying the other six cut the bill by 6.3%, and it came out cheaper in 29 of 29 places.</li>
+<li><b>Do the same with meat and fish, but expect less.</b> Skipping one of five saved 1.7%. It was small, but it worked in 62 of 62 places.</li>
+<li><b>Check again every month.</b> A plan made from last year's prices saved only 2%.</li></ul></section>
+<section class="tile avoid w5"><h2>Avoid this</h2><ul><li><b>Do not stock up on onions because they look cheap.</b> That rule saved 2.6% on old prices, then lost 1.0% on prices it had never seen.</li>
+<li><b>Do not fill the store room with rice.</b> Buying regular rice early cost 0.8% more than buying it each month.</li>
+<li><b>Do not judge by the price tag alone.</b> Compare a vegetable with its own usual price. Cheap squash can be a bad deal, and pricey carrots can be a good one.</li></ul></section>
+<article class="tile w7"><h2>Skipping beats stocking up</h2><p class="sub">How much each plan saved from January 2024 to November 2026, compared with buying the same things every month</p><div id="c-plans" class="chart"></div></article>
+<article class="tile w5"><h2>The onion plan only worked on old prices</h2><p class="sub">Saved by buying red onions early when they look cheap</p><div id="c-onion" class="chart"></div><p class="after">I tried 18 versions of the onion rule and kept the best one. On prices it had never seen, it came out cheaper in only 2 of 60 places. When you test many plans on the same old prices, one of them will look good by luck.</p></article>
+<article class="tile w7"><h2>The smaller bill, month by month</h2><p class="sub">What the vegetables cost. 100 is the usual price.</p><div id="c-bill" class="chart"></div></article>
+<article class="tile w5"><h2>What to skip across the country</h2><p class="sub">Number of provinces where each vegetable is one of the two to skip, November 2026</p><div id="c-skip" class="chart"></div></article>
+</div>
+<div class="under"><h2>How sure is this?</h2><ul><li><b>The rule was tested on prices it had never seen.</b> I picked it on 2021 to 2023 and scored it once on 2024 to 2026.</li>
+<li><b>These are shop prices per kilo.</b> A market seller who knows you may give a better price, and quality is not in the numbers.</li>
+<li><b>Not every market lists every vegetable.</b> Most provinces list seven of the eight this month, so the two to skip come from those seven.</li>
+<li><b>About 1% of the prices are filled gaps.</b> Where a month was missing, I used the last known price.</li></ul></div>
+<div class="under"><h2>The same thing in Power BI</h2><div><p>The same charts are in a Power BI report you can open, change and take apart. Power BI Desktop is free on Windows. The skip list on <a href="https://zeref538.github.io/ph-data-analysis/">the first version of this project</a> updates itself every month.</p><p class="links"><a href="wet-market-powerbi.zip">Download the Power BI file</a><a href="case-study.html">Read how it was made</a></p></div></div>
+<div class="under"><h2>Seven more questions</h2><ul class="more"><li><a href="../chess/"><span>How do I lose fewer games?</span><small>Chess</small></a></li><li><a href="../scam-emails/"><span>Is this email a scam?</span><small>Scam emails</small></a></li><li><a href="../ai-prices/"><span>Which AI is worth paying for?</span><small>AI prices</small></a></li><li><a href="../tech-jobs/"><span>What gets people hired in tech?</span><small>Tech jobs</small></a></li><li><a href="../music/"><span>What makes a song last on Spotify?</span><small>Music</small></a></li><li><a href="../earthquakes/"><span>What happens after a strong quake?</span><small>Earthquakes</small></a></li><li><a href="../tech-pay/"><span>What pay should I ask for?</span><small>Tech pay</small></a></li></ul></div>
+<div class="under"><h2>Where the data is from</h2><p>Prices come from the World Food Programme's <a href="https://data.humdata.org/dataset/wfp-food-prices-for-philippines">food prices for the Philippines</a>, shared under CC BY 3.0 IGO. I turned them into averages and savings.</p></div>
+</main><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Studies computer science and builds small data projects.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="case-study.html">Case study</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/wet-market">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Wet market prices</span><span>Made with Power BI</span><span>Advice first, charts second</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>
