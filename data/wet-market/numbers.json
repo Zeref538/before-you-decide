@@ -1,0 +1,105 @@
+{
+ "ahead_garlic": {
+  "n": 35,
+  "value": 1
+ },
+ "ahead_mung_beans": {
+  "n": 52,
+  "value": 21
+ },
+ "ahead_red_onions": {
+  "n": 60,
+  "value": 2
+ },
+ "ahead_regular_rice": {
+  "n": 81,
+  "value": 4
+ },
+ "ahead_well_milled_rice": {
+  "n": 78,
+  "value": 1
+ },
+ "last_year_saved": {
+  "unit": "%",
+  "value": 2.0
+ },
+ "meat_ahead": {
+  "n": 62,
+  "value": 62
+ },
+ "meat_saved": {
+  "n": 62,
+  "unit": "%",
+  "value": 1.7
+ },
+ "meat_worst": {
+  "n": 62,
+  "unit": "%",
+  "value": 0.7
+ },
+ "newest_month": {
+  "value": "2026-11"
+ },
+ "onion_before": {
+  "n": 60,
+  "unit": "%",
+  "value": 2.6
+ },
+ "prices_used": {
+  "value": 86251
+ },
+ "stock_garlic": {
+  "n": 35,
+  "unit": "%",
+  "value": 0.0
+ },
+ "stock_mung_beans": {
+  "n": 52,
+  "unit": "%",
+  "value": 0.2
+ },
+ "stock_red_onions": {
+  "n": 60,
+  "unit": "%",
+  "value": -1.0
+ },
+ "stock_regular_rice": {
+  "n": 81,
+  "unit": "%",
+  "value": -0.8
+ },
+ "stock_well_milled_rice": {
+  "n": 78,
+  "unit": "%",
+  "value": -0.7
+ },
+ "veg_ahead": {
+  "n": 29,
+  "value": 29
+ },
+ "veg_saved": {
+  "n": 29,
+  "unit": "%",
+  "value": 6.3
+ },
+ "veg_saved_2024": {
+  "n": 29,
+  "unit": "%",
+  "value": 5.9
+ },
+ "veg_saved_2025": {
+  "n": 29,
+  "unit": "%",
+  "value": 5.7
+ },
+ "veg_saved_2026": {
+  "n": 29,
+  "unit": "%",
+  "value": 7.3
+ },
+ "veg_worst": {
+  "n": 29,
+  "unit": "%",
+  "value": 2.8
+ }
+}

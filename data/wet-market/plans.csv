@@ -1,0 +1,9 @@
+plan,kind,saved_pct,places_ahead,places,worst_place_pct
+Skip 2 of 8 vegetables,Swap,6.3,29,29,2.8
+Skip 1 of 5 meats and fish,Swap,1.7,62,62,0.7
+Plan from last year's prices,Simple rival,2.0,,,
+Stock up on regular rice,Stock up,-0.8,4,81,
+Stock up on well-milled rice,Stock up,-0.7,1,78,
+Stock up on mung beans,Stock up,0.2,21,52,
+Stock up on red onions,Stock up,-1.0,2,60,
+Stock up on garlic,Stock up,0.0,1,35,
