@@ -1,0 +1,105 @@
+{
+ "beaten_by_cheaper": {
+  "n": 234,
+  "unit": "%",
+  "value": 94.0
+ },
+ "beats_claudefable5": {
+  "n": 44974,
+  "value": 57.9
+ },
+ "beats_claudefable5.1": {
+  "n": 27422,
+  "value": 55.2
+ },
+ "beats_claudeopus4.6": {
+  "n": 83673,
+  "value": 56.6
+ },
+ "beats_claudeopus5": {
+  "n": 35301,
+  "value": 55.9
+ },
+ "beats_claudeopus5.5": {
+  "n": 24612,
+  "value": 55.3
+ },
+ "beats_gemini3.8flash": {
+  "n": 116289,
+  "value": 56.8
+ },
+ "beats_gemini4argon": {
+  "n": 44426,
+  "value": 52.3
+ },
+ "beats_gemini4carbon": {
+  "n": 12857,
+  "value": 51.3
+ },
+ "beats_gemini4hydrogen": {
+  "n": 13898,
+  "value": 55.9
+ },
+ "beats_gemini4neon": {
+  "n": 14782,
+  "value": 53.4
+ },
+ "beats_geminihelium": {
+  "n": 5576,
+  "value": 56.2
+ },
+ "beats_gpt6.3astra": {
+  "n": 5008,
+  "value": 50.0
+ },
+ "beats_mimov2.6pro": {
+  "n": 4024,
+  "value": 57.9
+ },
+ "beats_musespark1.3": {
+  "n": 39576,
+  "value": 57.8
+ },
+ "beats_musewonder": {
+  "n": 25614,
+  "value": 56.0
+ },
+ "cheaper_max": {
+  "value": 91.4
+ },
+ "cheaper_min": {
+  "value": 5.3
+ },
+ "glm_price": {
+  "unit": "$",
+  "value": 0.237
+ },
+ "glm_votes": {
+  "value": 75222
+ },
+ "models_matched": {
+  "value": 234
+ },
+ "top_beats_glm": {
+  "value": 61.0
+ },
+ "top_name": {
+  "value": "GPT-6.3 Astra"
+ },
+ "top_price": {
+  "unit": "$",
+  "value": 16.0
+ },
+ "top_score_high": {
+  "value": 1558
+ },
+ "top_score_low": {
+  "value": 1537
+ },
+ "top_votes": {
+  "value": 5008
+ },
+ "votes_date": {
+  "value": "2026-12-20"
+ }
+}

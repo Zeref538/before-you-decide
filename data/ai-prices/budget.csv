@@ -1,0 +1,73 @@
+task,task_order,budget,budget_order,model,maker,price,wins_vs_top
+Everything,1,Under $0.25,1,GLM-5.3-Flash,Z.ai,0.237,39.0
+Everything,1,Under $0.50,2,GLM-5.3-Flash,Z.ai,0.237,39.0
+Everything,1,Under $1,3,MiMo-V2.6-Pro,Xiaomi,0.544,42.1
+Everything,1,Under $2,4,Gemini 3.8 Flash,Google,1.5,43.2
+Everything,1,Under $5,5,Gemini 4 Hydrogen,Google,3.0,44.1
+Everything,1,Any price,6,GPT-6.3 Astra,OpenAI,16.0,50.0
+Coding,2,Under $0.25,1,GLM-5.3-Flash,Z.ai,0.237,41.8
+Coding,2,Under $0.50,2,GLM-5.3-Flash,Z.ai,0.237,41.8
+Coding,2,Under $1,3,MiMo-V2.6-Pro,Xiaomi,0.544,45.3
+Coding,2,Under $2,4,MiMo-V2.6-Pro,Xiaomi,0.544,45.3
+Coding,2,Under $5,5,Gemini Helium,Google,3.0,46.1
+Coding,2,Any price,6,GPT-6.3 Astra,OpenAI,16.0,50.0
+Creative writing,3,Under $0.25,1,GLM-5.3-Flash,Z.ai,0.237,33.7
+Creative writing,3,Under $0.50,2,GLM-5.3-Flash,Z.ai,0.237,33.7
+Creative writing,3,Under $1,3,MiMo-V2.6-Pro,Xiaomi,0.544,37.4
+Creative writing,3,Under $2,4,Gemini 3.8 Flash,Google,1.5,41.0
+Creative writing,3,Under $5,5,Gemini 4 Hydrogen,Google,3.0,44.0
+Creative writing,3,Any price,6,Gemini 4 Carbon,Google,8.0,50.0
+Maths,4,Under $0.25,1,GLM-5.3-Flash,Z.ai,0.237,45.5
+Maths,4,Under $0.50,2,GLM-5.3-Flash,Z.ai,0.237,45.5
+Maths,4,Under $1,3,GLM-5.3-Flash,Z.ai,0.237,45.5
+Maths,4,Under $2,4,Gemini 3.8 Flash,Google,1.5,47.3
+Maths,4,Under $5,5,Gemini 4 Hydrogen,Google,3.0,48.8
+Maths,4,Any price,6,Gemini 4 Argon,Google,8.0,50.0
+Following instructions,5,Under $0.25,1,GLM-5.3-Flash,Z.ai,0.237,40.0
+Following instructions,5,Under $0.50,2,GLM-5.3-Flash,Z.ai,0.237,40.0
+Following instructions,5,Under $1,3,MiMo-V2.6-Pro,Xiaomi,0.544,42.3
+Following instructions,5,Under $2,4,Gemini 3.8 Flash,Google,1.5,42.5
+Following instructions,5,Under $5,5,Gemini 4 Hydrogen,Google,3.0,44.8
+Following instructions,5,Any price,6,Gemini 4 Carbon,Google,8.0,50.0
+Hard questions,6,Under $0.25,1,GLM-5.3-Flash,Z.ai,0.237,38.6
+Hard questions,6,Under $0.50,2,GLM-5.3-Flash,Z.ai,0.237,38.6
+Hard questions,6,Under $1,3,MiMo-V2.6-Pro,Xiaomi,0.544,41.8
+Hard questions,6,Under $2,4,MiMo-V2.6-Pro,Xiaomi,0.544,41.8
+Hard questions,6,Under $5,5,Gemini 4 Hydrogen,Google,3.0,42.9
+Hard questions,6,Any price,6,GPT-6.3 Astra,OpenAI,16.0,50.0
+Long chats,7,Under $0.25,1,GLM-5.3-Flash,Z.ai,0.237,37.3
+Long chats,7,Under $0.50,2,GLM-5.3-Flash,Z.ai,0.237,37.3
+Long chats,7,Under $1,3,MiMo-V2.5-Pro,Xiaomi,0.653,37.6
+Long chats,7,Under $2,4,Gemini 3.8 Flash,Google,1.5,41.4
+Long chats,7,Under $5,5,Gemini Helium,Google,3.0,42.9
+Long chats,7,Any price,6,GPT-6.3 Astra,OpenAI,16.0,50.0
+Long questions,8,Under $0.25,1,GLM-5.3-Flash,Z.ai,0.237,38.8
+Long questions,8,Under $0.50,2,GLM-5.3-Flash,Z.ai,0.237,38.8
+Long questions,8,Under $1,3,MiMo-V2.6-Pro,Xiaomi,0.544,42.0
+Long questions,8,Under $2,4,Gemini 3.8 Flash,Google,1.5,42.9
+Long questions,8,Under $5,5,Gemini 4 Hydrogen,Google,3.0,44.9
+Long questions,8,Any price,6,Gemini 4 Carbon,Google,8.0,50.0
+Not in English,9,Under $0.25,1,GLM-5.3-Flash,Z.ai,0.237,39.3
+Not in English,9,Under $0.50,2,GLM-5.3-Flash,Z.ai,0.237,39.3
+Not in English,9,Under $1,3,MiMo-V2.6-Pro,Xiaomi,0.544,41.5
+Not in English,9,Under $2,4,Gemini 3.8 Flash,Google,1.5,44.0
+Not in English,9,Under $5,5,Gemini Helium,Google,3.0,45.4
+Not in English,9,Any price,6,GPT-6.3 Astra,OpenAI,16.0,50.0
+Business and money,10,Under $0.25,1,Muse Ember 1.0,Meta,0.2,39.9
+Business and money,10,Under $0.50,2,Muse Ember 1.0,Meta,0.2,39.9
+Business and money,10,Under $1,3,MiMo-V2.5-Pro,Xiaomi,0.653,40.2
+Business and money,10,Under $2,4,Gemini 3.8 Flash,Google,1.5,42.9
+Business and money,10,Under $5,5,Gemini 4 Hydrogen,Google,3.0,43.8
+Business and money,10,Any price,6,GPT-6.3 Astra,OpenAI,16.0,50.0
+Law and government,11,Under $0.25,1,GLM-5.3-Flash,Z.ai,0.237,38.9
+Law and government,11,Under $0.50,2,GLM-5.3-Flash,Z.ai,0.237,38.9
+Law and government,11,Under $1,3,GLM-5.3-Flash,Z.ai,0.237,38.9
+Law and government,11,Under $2,4,Gemini 3.8 Flash,Google,1.5,43.5
+Law and government,11,Under $5,5,Gemini 4 Hydrogen,Google,3.0,45.8
+Law and government,11,Any price,6,Gemini 4 Carbon,Google,8.0,50.0
+Health,12,Under $0.25,1,GLM-5.3-Flash,Z.ai,0.237,40.9
+Health,12,Under $0.50,2,GLM-5.3-Flash,Z.ai,0.237,40.9
+Health,12,Under $1,3,GLM-5.3-Flash,Z.ai,0.237,40.9
+Health,12,Under $2,4,Gemini 3.8 Flash,Google,1.5,45.1
+Health,12,Under $5,5,Qwen3.8-Max,Alibaba,3.0,45.7
+Health,12,Any price,6,Gemini 4 Argon,Google,8.0,50.0
