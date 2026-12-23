@@ -1,0 +1,13 @@
+first_quake,when_felt,when_order,later_quakes,pct
+5.5 to 5.9,First day,1,2106,35.4
+5.5 to 5.9,Days 2 to 7,2,1566,26.4
+5.5 to 5.9,Days 8 to 30,3,2270,38.2
+6.0 to 6.4,First day,1,1820,38.3
+6.0 to 6.4,Days 2 to 7,2,1498,31.5
+6.0 to 6.4,Days 8 to 30,3,1438,30.2
+6.5 to 6.9,First day,1,1174,45.6
+6.5 to 6.9,Days 2 to 7,2,721,28.0
+6.5 to 6.9,Days 8 to 30,3,682,26.5
+7 and up,First day,1,2473,48.6
+7 and up,Days 2 to 7,2,1566,30.8
+7 and up,Days 8 to 30,3,1049,20.6

@@ -1,0 +1,9 @@
+within_days,situation,quakes,pct
+1,After a strong quake,7498,4.8
+1,"Same place, random date",37490,0.13
+3,After a strong quake,7498,5.85
+3,"Same place, random date",37490,0.36
+7,After a strong quake,7498,6.94
+7,"Same place, random date",37490,0.76
+30,After a strong quake,7498,9.92
+30,"Same place, random date",37490,2.97

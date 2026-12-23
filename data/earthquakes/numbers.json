@@ -1,0 +1,212 @@
+{
+ "another5_55_1d": {
+  "n": 5029,
+  "unit": "%",
+  "value": 18.7
+ },
+ "another5_55_30d": {
+  "n": 5029,
+  "unit": "%",
+  "value": 35.1
+ },
+ "another5_55_3d": {
+  "n": 5029,
+  "unit": "%",
+  "value": 21.6
+ },
+ "another5_55_7d": {
+  "n": 5029,
+  "unit": "%",
+  "value": 25.4
+ },
+ "another5_60_1d": {
+  "n": 1681,
+  "unit": "%",
+  "value": 30.7
+ },
+ "another5_60_30d": {
+  "n": 1681,
+  "unit": "%",
+  "value": 49.5
+ },
+ "another5_60_3d": {
+  "n": 1681,
+  "unit": "%",
+  "value": 35.4
+ },
+ "another5_60_7d": {
+  "n": 1681,
+  "unit": "%",
+  "value": 39.4
+ },
+ "another5_65_1d": {
+  "n": 512,
+  "unit": "%",
+  "value": 56.1
+ },
+ "another5_65_30d": {
+  "n": 512,
+  "unit": "%",
+  "value": 70.3
+ },
+ "another5_65_3d": {
+  "n": 512,
+  "unit": "%",
+  "value": 60.5
+ },
+ "another5_65_7d": {
+  "n": 512,
+  "unit": "%",
+  "value": 65.4
+ },
+ "another5_70_1d": {
+  "n": 276,
+  "unit": "%",
+  "value": 83.0
+ },
+ "another5_70_30d": {
+  "n": 276,
+  "unit": "%",
+  "value": 91.7
+ },
+ "another5_70_3d": {
+  "n": 276,
+  "unit": "%",
+  "value": 85.5
+ },
+ "another5_70_7d": {
+  "n": 276,
+  "unit": "%",
+  "value": 88.4
+ },
+ "bigger_1d": {
+  "n": 7498,
+  "unit": "%",
+  "value": 4.8
+ },
+ "bigger_30d": {
+  "n": 7498,
+  "unit": "%",
+  "value": 9.92
+ },
+ "bigger_3d": {
+  "n": 7498,
+  "unit": "%",
+  "value": 5.85
+ },
+ "bigger_7d": {
+  "n": 7498,
+  "unit": "%",
+  "value": 6.94
+ },
+ "bigger_random_1d": {
+  "n": 37490,
+  "unit": "%",
+  "value": 0.13
+ },
+ "bigger_random_30d": {
+  "n": 37490,
+  "unit": "%",
+  "value": 2.97
+ },
+ "bigger_random_3d": {
+  "n": 37490,
+  "unit": "%",
+  "value": 0.36
+ },
+ "bigger_random_7d": {
+  "n": 37490,
+  "unit": "%",
+  "value": 0.76
+ },
+ "cities": {
+  "value": 1251
+ },
+ "cities_with_one": {
+  "value": 281
+ },
+ "near_davao": {
+  "value": 36
+ },
+ "near_manila": {
+  "value": 5
+ },
+ "near_tokyo": {
+  "value": 31
+ },
+ "quakes": {
+  "value": 143585
+ },
+ "strong_quakes": {
+  "value": 3065
+ },
+ "when_55_1": {
+  "n": 5942,
+  "unit": "%",
+  "value": 35.4
+ },
+ "when_55_2": {
+  "n": 5942,
+  "unit": "%",
+  "value": 26.4
+ },
+ "when_55_3": {
+  "n": 5942,
+  "unit": "%",
+  "value": 38.2
+ },
+ "when_60_1": {
+  "n": 4756,
+  "unit": "%",
+  "value": 38.3
+ },
+ "when_60_2": {
+  "n": 4756,
+  "unit": "%",
+  "value": 31.5
+ },
+ "when_60_3": {
+  "n": 4756,
+  "unit": "%",
+  "value": 30.2
+ },
+ "when_65_1": {
+  "n": 2577,
+  "unit": "%",
+  "value": 45.6
+ },
+ "when_65_2": {
+  "n": 2577,
+  "unit": "%",
+  "value": 28.0
+ },
+ "when_65_3": {
+  "n": 2577,
+  "unit": "%",
+  "value": 26.5
+ },
+ "when_70_1": {
+  "n": 5088,
+  "unit": "%",
+  "value": 48.6
+ },
+ "when_70_2": {
+  "n": 5088,
+  "unit": "%",
+  "value": 30.8
+ },
+ "when_70_3": {
+  "n": 5088,
+  "unit": "%",
+  "value": 20.6
+ },
+ "years_davao": {
+  "value": 17
+ },
+ "years_manila": {
+  "value": 4
+ },
+ "years_tokyo": {
+  "value": 9
+ }
+}
