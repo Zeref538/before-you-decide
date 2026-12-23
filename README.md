@@ -2,7 +2,7 @@
 
 Eight questions people really ask, answered with real data. Each page says what to do and what to avoid first, and shows the proof underneath, for someone with no data background.
 
-**[Open the website](https://zeref538.github.io/before-you-decide/)** · every page has a dashboard, a case study, and a Tableau or Power BI file to download
+**[Open the website](https://zeref538.github.io/before-you-decide/)** · every page has a dashboard, a case study, and a Tableau or Power BI file to download. The four Tableau dashboards also open live on [Tableau Public](https://public.tableau.com/app/profile/john.andrei.martinez5114).
 
 ![The home page: a map of strong earthquakes, and what three AI models cost](docs/img/home.png)
 
