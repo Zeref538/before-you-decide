@@ -1,0 +1,3 @@
+relationship d66a30e8-e044-5af6-960c-9cb17e366ec0
+	fromColumn: adverts_by_month.field
+	toColumn: pick.field

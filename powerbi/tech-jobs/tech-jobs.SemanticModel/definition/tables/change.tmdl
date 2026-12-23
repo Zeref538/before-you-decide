@@ -1,0 +1,66 @@
+table change
+	lineageTag: 33e58c55-ee24-5118-ae31-7a2e51a4ca79
+
+	column country
+		dataType: string
+		lineageTag: 637a2695-37c2-5c4d-a6d9-4052276f5126
+		summarizeBy: none
+		sourceColumn: country
+
+	column field
+		dataType: string
+		lineageTag: 77f8958f-83a7-5967-a19a-4e16b8f6ce38
+		summarizeBy: none
+		sourceColumn: field
+
+	column adverts_now
+		dataType: double
+		formatString: 0
+		lineageTag: 6f52974a-e2d8-5a77-a0d1-1645f1cbd935
+		summarizeBy: sum
+		sourceColumn: adverts_now
+
+	column change_1y
+		dataType: double
+		formatString: +0;-0;0
+		lineageTag: 1ac2b261-ff8b-5c32-ab95-1d4f82e366e7
+		summarizeBy: sum
+		sourceColumn: change_1y
+
+	column change_3y
+		dataType: double
+		formatString: +0;-0;0
+		lineageTag: acd39cc1-c0fd-548b-9db2-5fb673295be0
+		summarizeBy: sum
+		sourceColumn: change_3y
+
+	partition change = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [country = text, field = text, adverts_now = number, change_1y = number, change_3y = number], {
+						{"United Kingdom", "Electrical engineering", 121.8, 4.7, -32.4},
+						{"United Kingdom", "Mechanical engineering", 127.3, 0.9, -14.2},
+						{"United Kingdom", "Nursing", 31.9, -1.2, -65.9},
+						{"United Kingdom", "Software", 61.4, -2.9, -15.4},
+						{"United Kingdom", "Project management", 76.0, -5.6, -28.3},
+						{"United Kingdom", "IT systems", 60.6, -9.1, -28.1},
+						{"United Kingdom", "Data", 48.3, -12.9, -32.4},
+						{"United Kingdom", "IT support and servers", 48.6, -14.4, -45.1},
+						{"United Kingdom", "Accounting", 64.0, -17.1, -52.2},
+						{"United Kingdom", "Marketing", 49.0, -17.4, -45.3},
+						{"United States", "Mechanical engineering", 178.2, 45.5, 22.4},
+						{"United States", "Electrical engineering", 163.2, 37.4, 10.4},
+						{"United States", "Software", 82.0, 23.2, 13.4},
+						{"United States", "Project management", 121.8, 18.5, 2.4},
+						{"United States", "IT systems", 79.0, 15.0, -3.7},
+						{"United States", "IT support and servers", 72.7, 13.3, -15.4},
+						{"United States", "Data", 62.3, 3.0, -15.4},
+						{"United States", "Nursing", 112.4, 1.7, -23.0},
+						{"United States", "Marketing", 79.8, 0.0, -5.4},
+						{"United States", "Accounting", 107.5, -2.1, -25.4}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,50 @@
+table words_in_posts
+	lineageTag: 9b18e079-0e69-5ced-a31d-550582219986
+
+	column year
+		dataType: int64
+		lineageTag: 3c2ca320-ce81-500d-9a10-133ee1a5dc62
+		summarizeBy: sum
+		sourceColumn: year
+
+	column word
+		dataType: string
+		lineageTag: b777792f-38a1-5707-a896-110a52db011e
+		summarizeBy: none
+		sourceColumn: word
+
+	column posts
+		dataType: int64
+		lineageTag: 275d6f58-02e0-5d31-ba76-994cd1334507
+		summarizeBy: sum
+		sourceColumn: posts
+
+	column pct
+		dataType: double
+		formatString: 0
+		lineageTag: a4cef4ef-d14f-571a-9d45-8ae22b738ac0
+		summarizeBy: sum
+		sourceColumn: pct
+
+	partition words_in_posts = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [year = Int64.Type, word = text, posts = Int64.Type, pct = number], {
+						{2023, "AI", 4137, 18.4},
+						{2023, "On site", 4137, 25.8},
+						{2023, "Remote", 4137, 69.3},
+						{2024, "AI", 3879, 31.0},
+						{2024, "On site", 3879, 28.7},
+						{2024, "Remote", 3879, 60.3},
+						{2025, "AI", 3991, 47.2},
+						{2025, "On site", 3991, 30.0},
+						{2025, "Remote", 3991, 56.8},
+						{2026, "AI", 3306, 58.6},
+						{2026, "On site", 3306, 31.5},
+						{2026, "Remote", 3306, 54.6}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,49 @@
+table words_now
+	lineageTag: 53f348b7-de1f-5f31-98bf-08d5b153a1d9
+
+	column year
+		dataType: int64
+		lineageTag: f910a397-aae3-5ac0-be66-26a2eb21a906
+		summarizeBy: sum
+		sourceColumn: year
+
+	column word
+		dataType: string
+		lineageTag: b4d29da2-1787-5621-a57a-58a6d8e90403
+		summarizeBy: none
+		sourceColumn: word
+
+	column posts
+		dataType: int64
+		lineageTag: 2706812b-eb9c-5123-8825-3398a3c6d4b9
+		summarizeBy: sum
+		sourceColumn: posts
+
+	column pct
+		dataType: double
+		formatString: 0
+		lineageTag: b2ca262f-04d8-5b0f-8e19-f380fa2927dc
+		summarizeBy: sum
+		sourceColumn: pct
+
+	partition words_now = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [year = Int64.Type, word = text, posts = Int64.Type, pct = number], {
+						{2026, "AWS", 3306, 15.5},
+						{2026, "Go", 3306, 6.7},
+						{2026, "Java", 3306, 3.4},
+						{2026, "Junior", 3306, 5.3},
+						{2026, "Kubernetes", 3306, 9.4},
+						{2026, "Python", 3306, 25.3},
+						{2026, "React", 3306, 23.5},
+						{2026, "Rust", 3306, 8.7},
+						{2026, "SQL", 3306, 21.2},
+						{2026, "Senior", 3306, 53.5},
+						{2026, "TypeScript", 3306, 23.6}
+					})
+				in
+					Source
+
+	annotation PBI_ResultType = Table
