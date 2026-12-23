@@ -15,8 +15,8 @@ wb.sheet("Stayed 30 days", late, "bar", rows=["group_name"], cols=["sum:stayed_3
          title="Stayed 30 days or more, by when the song first charted", axis={"sum:stayed_30_days_pct": "Out of 100 songs"}, fixed={"sum:stayed_30_days_pct": (0, 70)},
          tooltip="<group_name>\n<sum:stayed_30_days_pct> stayed 30 days or more (<sum:songs> songs)", detail=["sum:songs"])
 wb.sheet("How fast songs drop out", life, "line", rows=["sum:still_charting_pct"], cols=["day~"], color="group_name", follow="chart",
-         title="How many songs are still on the chart, day by day", axis={"sum:still_charting_pct": "Still charting, out of 100", "day~": "Days on the chart"},
-         tooltip="Day <day~>: <sum:still_charting_pct> of songs still charting\n<group_name>")
+         title="How many songs reach each number of days on the chart", axis={"sum:still_charting_pct": "Got that far, out of 100", "day~": "Days on the chart"},
+         tooltip="<sum:still_charting_pct> of songs got <day~> days or more\n<group_name>")
 wb.sheet("Songs released together", many, "bar", rows=["same_day_songs"], cols=["sum:stayed_30_days_pct"], label="sum:stayed_30_days_pct", follow="chart", solid=COLOR,
          title="Does dropping many songs on one day help?", axis={"sum:stayed_30_days_pct": "Stayed 30 days, out of 100"}, fixed={"sum:stayed_30_days_pct": (0, 70)},
          tooltip="<same_day_songs> from the same artist on one day\n<sum:stayed_30_days_pct> stayed 30 days (<sum:songs> songs)", detail=["sum:songs"])
@@ -26,7 +26,7 @@ wb.sheet("How old the songs are", age, "area", rows=["sum:share_of_streams_pct"]
 n = lambda k: N[k]["value"]
 page(wb, "What makes a song last", "How to keep a song on the Spotify chart", CHART,
      do=f"Keep promoting after release week. Songs that reached the world chart later stayed 30 days {n('world_late_stay30')}% of the time ({n_of(N, 'world_late_stay30')} songs).",
-     avoid=f"Do not call it a hit on day one. {n('world_early_gone_week')}% of songs that charted in the first 2 days were gone within a week ({n_of(N, 'world_early_gone_week')} songs).",
+     avoid=f"Do not call it a hit on day one. {n('world_early_gone_week')}% of songs that charted in the first 2 days got a week on it or less ({n_of(N, 'world_early_gone_week')} songs).",
      sheets=["Stayed 30 days", "How fast songs drop out", "Songs released together", "How old the songs are"],
      legends=[("How fast songs drop out", "group_name"), ("How old the songs are", "song_age")],
      note="Spotify daily top 200, December 2024 to December 2026. It only holds songs that already reached the top 200. A song that arrives late may simply be a better song.")
