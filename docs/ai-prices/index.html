@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which AI is worth paying for? | Before you decide</title>
+<meta name="description" content="Start with a cheap one. For most jobs, a model that costs far less does nearly as well as the best.">
+<meta property="og:title" content="Which AI is worth paying for? | Before you decide">
+<meta property="og:description" content="Start with a cheap one. For most jobs, a model that costs far less does nearly as well as the best.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/ai-prices/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<main id="main" class="board">
+<header class="console ask">
+<div class="ask-text"><h1>Which AI is worth paying for?</h1><p class="answer">Start with a cheap one. For most jobs, a model that costs far less does nearly as well as the best.</p><p class="cases">Counted from 234 AI models with a public price and at least 500 votes, on the list of 20 December 2026.</p></div>
+<div class="play" id="tool">
+<div class="two">
+<label>What do you need it for?<select name="task"></select></label>
+<label>Most you would pay<select name="budget"></select></label>
+</div>
+<div class="out" aria-live="polite"></div>
+<p class="small muted">Prices are for a million tokens, about 750,000 words of reading and writing together.</p>
+</div>
+
+</header>
+<div class="tiles">
+<section class="tile do w7"><h2>Do this</h2><ul><li><b>Start cheap, and pay more only when it fails you.</b> GLM-5.3-Flash costs $0.24 for a million tokens, which is about 750,000 words. The top model, GPT-6.3 Astra, costs $16 and is preferred in only 61 of 100 votes against it.</li>
+<li><b>Pick by the job, not by the name.</b> Gemini 4 Carbon came first in creative writing and Gemini 4 Argon in maths. Choose your job in the box above.</li>
+<li><b>Look again every few months.</b> This list is from 20 December 2026. New models and new prices keep coming, so check before you commit to one.</li></ul></section>
+<section class="tile avoid w5"><h2>Avoid this</h2><ul><li><b>Do not take a high price as a sign of quality.</b> 94% of these 234 models are beaten by a cheaper one.</li>
+<li><b>Do not pay for a tiny lead.</b> The top model beats Gemini 4 Carbon in 51 of 100 votes. A coin toss gives 50.</li>
+<li><b>Do not read the score as a truth score.</b> People voted for the answer they liked more. Nobody checked that it was right, so check facts yourself.</li></ul></section>
+<article class="tile w7"><h2>Paying more stops helping quite early</h2><p class="sub">Each dot is one AI model. Further right costs more, further up is liked more.</p><div class="pick"><label>What is it for?<select name="task"></select></label></div><div id="c-map" class="chart"></div></article>
+<article class="tile w5"><h2>The cheap one that keeps up, job by job</h2><p class="sub">How many times cheaper than the top model, among those that still win at least 40 of 100 votes against it</p><div id="c-close" class="chart"></div></article>
+<article class="tile w7"><h2>What each budget buys</h2><p class="sub">Votes won out of 100 against the top model, by the best model under each price for a million tokens. 50 means equal.</p><div id="c-budget" class="chart"></div></article>
+<article class="tile w5"><h2>The best ten are close to a tie</h2><p class="sub">Votes won out of 100 against the top model, all jobs together</p><div id="c-top" class="chart"></div></article>
+</div>
+<div class="under"><h2>How sure is this?</h2><ul><li><b>Votes won is worked out, not counted one by one.</b> It comes from each model's score, with the same formula chess ratings use.</li>
+<li><b>A vote is a taste, not an exam.</b> Two answers are shown side by side with no names, and a person picks one.</li>
+<li><b>Prices are list prices.</b> I mixed three parts reading with one part writing. If you write long texts, your bill leans toward the higher writing price.</li>
+<li><b>Real bills can be higher.</b> Models that think before they answer use extra tokens, and you pay for those too.</li>
+<li><b>Some models are missing.</b> I joined two public lists by name. A model with no public price, or with fewer than 500 votes, is left out.</li></ul></div>
+<div class="under"><h2>The same thing in Tableau</h2><div><p>The same charts are in a Tableau workbook you can open, change and take apart. Tableau Public is free.</p><p class="links"><a href="https://github.com/Zeref538/before-you-decide/raw/main/tableau/workbooks/ai-prices.twbx">Download the Tableau file</a><a href="case-study.html">Read how it was made</a></p></div></div>
+<div class="under"><h2>Seven more questions</h2><ul class="more"><li><a href="../chess/"><span>How do I lose fewer games?</span><small>Chess</small></a></li><li><a href="../scam-emails/"><span>Is this email a scam?</span><small>Scam emails</small></a></li><li><a href="../tech-jobs/"><span>What gets people hired in tech?</span><small>Tech jobs</small></a></li><li><a href="../music/"><span>What makes a song last on Spotify?</span><small>Music</small></a></li><li><a href="../earthquakes/"><span>What happens after a strong quake?</span><small>Earthquakes</small></a></li><li><a href="../tech-pay/"><span>What pay should I ask for?</span><small>Tech pay</small></a></li><li><a href="../wet-market/"><span>Which vegetables should I skip this month?</span><small>Wet market prices</small></a></li></ul></div>
+<div class="under"><h2>Where the data is from</h2><p>Votes come from the <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena leaderboard data</a>, shared under CC BY 4.0. Prices come from the <a href="https://github.com/BerriAI/litellm">LiteLLM price list</a>, MIT licence, Copyright (c) 2023 Berri AI. I joined the two and worked out the mixed price.</p></div>
+</main><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Studies computer science and builds small data projects.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="case-study.html">Case study</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/ai-prices">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>AI prices</span><span>Made with Tableau</span><span>Advice first, charts second</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>

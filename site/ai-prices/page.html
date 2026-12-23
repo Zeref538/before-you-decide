@@ -1,0 +1,29 @@
+question: Which AI is worth paying for?
+topic: AI prices
+app: Tableau
+answer: Start with a cheap one. For most jobs, a model that costs far less does nearly as well as the best.
+cases: Counted from {{models_matched}} AI models with a public price and at least 500 votes, on the list of {{votes_date}}.
+tables: models | budget | cheapest_close
+== do
+<li><b>Start cheap, and pay more only when it fails you.</b> GLM-5.3-Flash costs {{glm_price:2}} for a million tokens, which is about 750,000 words. The top model, {{top_name}}, costs {{top_price:0}} and is preferred in only {{top_beats_glm:0r}} of 100 votes against it.</li>
+<li><b>Pick by the job, not by the name.</b> {{cheapest_close[task=Creative writing].top_model}} came first in creative writing and {{cheapest_close[task=Maths].top_model}} in maths. Choose your job in the box above.</li>
+<li><b>Look again every few months.</b> This list is from {{votes_date}}. New models and new prices keep coming, so check before you commit to one.</li>
+== avoid
+<li><b>Do not take a high price as a sign of quality.</b> {{beaten_by_cheaper:0}} of these {{models_matched}} models are beaten by a cheaper one.</li>
+<li><b>Do not pay for a tiny lead.</b> The top model beats Gemini 4 Carbon in {{beats_gemini4carbon:0r}} of 100 votes. A coin toss gives 50.</li>
+<li><b>Do not read the score as a truth score.</b> People voted for the answer they liked more. Nobody checked that it was right, so check facts yourself.</li>
+== charts
+<article class="tile w7"><h2>Paying more stops helping quite early</h2><p class="sub">Each dot is one AI model. Further right costs more, further up is liked more.</p><div class="pick"><label>What is it for?<select name="task"></select></label></div><div id="c-map" class="chart"></div></article>
+<article class="tile w5"><h2>The cheap one that keeps up, job by job</h2><p class="sub">How many times cheaper than the top model, among those that still win at least 40 of 100 votes against it</p><div id="c-close" class="chart"></div></article>
+<article class="tile w7"><h2>What each budget buys</h2><p class="sub">Votes won out of 100 against the top model, by the best model under each price for a million tokens. 50 means equal.</p><div id="c-budget" class="chart"></div></article>
+<article class="tile w5"><h2>The best ten are close to a tie</h2><p class="sub">Votes won out of 100 against the top model, all jobs together</p><div id="c-top" class="chart"></div></article>
+== sure
+<li><b>Votes won is worked out, not counted one by one.</b> It comes from each model's score, with the same formula chess ratings use.</li>
+<li><b>A vote is a taste, not an exam.</b> Two answers are shown side by side with no names, and a person picks one.</li>
+<li><b>Prices are list prices.</b> I mixed three parts reading with one part writing. If you write long texts, your bill leans toward the higher writing price.</li>
+<li><b>Real bills can be higher.</b> Models that think before they answer use extra tokens, and you pay for those too.</li>
+<li><b>Some models are missing.</b> I joined two public lists by name. A model with no public price, or with fewer than 500 votes, is left out.</li>
+== file
+The same charts are in a Tableau workbook you can open, change and take apart. Tableau Public is free.
+== credit
+Votes come from the <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena leaderboard data</a>, shared under CC BY 4.0. Prices come from the <a href="https://github.com/BerriAI/litellm">LiteLLM price list</a>, MIT licence, Copyright (c) 2023 Berri AI. I joined the two and worked out the mixed price.
