@@ -1,0 +1,37 @@
+question: How do I lose fewer games?
+topic: Chess
+app: Tableau
+answer: Keep more time on your clock, do not resign early, and stop after two losses in a row.
+cases: Counted from {{games_2025}} rated games on Lichess, one full day: {{first_day}}.
+tables: time_losses | clock_lead | comebacks | after_losses
+
+== do
+<li><b>Pick a clock that adds seconds.</b> In 3-minute games, {{tc_180_0:0r}} of 100 end because someone ran out of time. With 2 extra seconds per move it is {{tc_180_2:0r}} of 100.</li>
+<li><b>Play on when you are losing.</b> Players rated under 1200 who were 5 to 9 points behind at move 20 still won {{back_m20_r1_b2:0r}} of 100 games.</li>
+<li><b>Be ahead on the clock by move 20.</b> In 3-minute games, a big time lead goes with {{clock_3_all_l4:0}} of 100 possible points.</li>
+
+== avoid
+<li><b>Resigning because you lost a piece.</b> Players rated 1200 to 1599 who were 3 to 5 points behind still won {{back_m20_r2_b1:0r}} of 100 games.</li>
+<li><b>Thinking long in calm positions.</b> You will need that time when it gets messy.</li>
+<li><b>Starting the next game straight after two losses.</b> It costs a little: {{tilt_blitz}} to {{tilt_rapid}} points per 100 games.</li>
+
+== charts
+<article class="tile w7"><h2>Two extra seconds per move save many games</h2><p class="sub">Games that ended because a player ran out of time, out of 100.</p><div id="c-time" class="chart"></div></article>
+<article class="tile w5"><h2>The player with more time scores more</h2><p class="sub">Points out of 100 for the player ahead on the clock after move 20. 50 is an even match.</p>
+<div class="pick"><fieldset class="opts"><legend>Starting time</legend><label><input type="radio" name="base" value="3 min" checked><span>3 min</span></label><label><input type="radio" name="base" value="5 min"><span>5 min</span></label><label><input type="radio" name="base" value="10 min"><span>10 min</span></label></fieldset></div>
+<div id="c-clock" class="chart"></div>
+<p class="after"><label class="tick"><input type="checkbox" id="even"> Only games where the board was still even</label></p></article>
+<article class="tile w7"><h2>Losing at move 20 is not lost yet</h2><p class="sub">How often the player who was behind still won, out of 100 games.</p><div id="c-back" class="chart"></div></article>
+<article class="tile w5"><h2>After two losses, the next game goes a bit worse</h2><p class="sub">Points per 100 games, compared with what the ratings predict. The next game started within 15 minutes.</p><div id="c-tilt" class="chart"></div></article>
+
+== sure
+<li><b>It is one day of games.</b> A second look at {{games_2026}} games from 2026 gave almost the same clock results.</li>
+<li><b>The comeback table is not every game.</b> It only covers games where someone asked the computer to check the moves. The smallest box has {{comebacks[move_number=20;rating=2000 and up;behind=9 points or more].games}} games in it.</li>
+<li><b>More time can also be a sign of an easier position.</b> When only even boards are counted, the lead still helps, but less.</li>
+<li><b>These things happen together.</b> That does not prove one causes the other. Tired players may lose more with or without a break.</li>
+
+== file
+The same charts are in a Tableau workbook you can open, change and take apart. Tableau Public is free.
+
+== credit
+Games come from the <a href="https://database.lichess.org/">Lichess open database</a>, free for any use (CC0). No player names are kept.
