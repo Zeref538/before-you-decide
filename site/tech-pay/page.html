@@ -1,0 +1,28 @@
+question: What pay should I ask for?
+topic: Tech pay
+app: Power BI
+answer: Look up your own country and years of work, then ask inside the upper half of the usual range.
+cases: Counted from {{used}} employed developers who shared their pay in the 2026 Stack Overflow survey.
+tables: pay_by_years | skill_verdict | jobs | work_place
+== do
+<li><b>Open above the middle, not at it.</b> In the United States with 6 to 10 years of work, the middle is {{united_states_band3}} and the top quarter starts at {{united_states_band3_high}}. Ask for something between the two.</li>
+<li><b>Put cloud skills high on your CV if you have them.</b> People who use Terraform earned {{skill_verdict[skill=Terraform].lowest_pct:0r}} to {{skill_verdict[skill=Terraform].highest_pct:0}} more than others with the same years of work, in all three countries I compared.</li>
+<li><b>Compare yourself with people at your own stage.</b> In the United States the middle goes from {{united_states_band1}} in the first 2 years to {{united_states_band3}} after 6 to 10.</li>
+== avoid
+<li><b>Do not use a number from another country.</b> With 6 to 10 years, the middle is {{united_kingdom_band3}} in the United Kingdom and {{germany_band3}} in Germany.</li>
+<li><b>Do not learn a language only for the money.</b> Python users earned {{skill_verdict[skill=Python].lowest_pct:0r}} to {{skill_verdict[skill=Python].highest_pct:0}} more, and TypeScript users {{skill_verdict[skill=TypeScript].lowest_pct:0r}} to {{skill_verdict[skill=TypeScript].highest_pct:0}} more. Learn them for the jobs they open.</li>
+<li><b>Do not say yes to five office days without talking about pay.</b> People fully in the office earned {{us_office:0a}} less than others with the same years. With the same job title too, the gap is still {{work_place[country=United States;work_place=Fully in the office].vs_same_years_and_job_pct:0ar}} to {{work_place[country=Germany;work_place=Fully in the office].vs_same_years_and_job_pct:0a}}.</li>
+== charts
+<article class="tile w7"><h2>The best paid job titles beat any single skill</h2><p class="sub">Compared with people in that country who have the same years of work</p><div class="pick" id="where"><fieldset class="opts"><legend>Country</legend><label><input type="radio" name="country" value="United States" checked><span>United States</span></label><label><input type="radio" name="country" value="Germany"><span>Germany</span></label><label><input type="radio" name="country" value="United Kingdom"><span>United Kingdom</span></label></fieldset></div><div id="c-jobs" class="chart"></div></article>
+<article class="tile w5"><h2>Cloud skills come with better pay</h2><p class="sub">Compared with people who have the same years of work. The bar shows the weakest of three countries: United States, Germany and United Kingdom.</p><div id="c-skills" class="chart"></div></article>
+<article class="tile w7"><h2>In most countries pay goes flat after 20 years</h2><p class="sub">Yearly pay before tax. The bar is the middle half of people, the line is the middle person.</p><div class="pick"><label>Country<select name="land"></select></label></div><div id="c-years" class="chart"></div></article>
+<article class="tile w5"><h2>Fully in the office pays less</h2><p class="sub">Compared with people in the same country who have the same years of work</p><div id="c-place" class="chart"></div></article>
+== sure
+<li><b>People typed in their own pay.</b> Some round up and some make mistakes. I removed answers that were far too high or too low to be a yearly wage.</li>
+<li><b>Only {{ph_gave_pay}} people from the Philippines shared their pay.</b> That is too few for a fair answer, so the Philippines is not in the list.</li>
+<li><b>A skill does not raise pay by itself.</b> Cloud skills go with certain kinds of jobs, and those jobs pay more.</li>
+<li><b>Small groups are left out.</b> A row needs at least 15 people, and a skill or job needs 25 to 30. That is why some countries miss a row.</li>
+== file
+The same charts are in a Power BI report you can open, change and take apart. Power BI Desktop is free on Windows.
+== credit
+Pay comes from the <a href="https://survey.stackoverflow.co/2026/">Stack Overflow Developer Survey 2026</a>, shared under ODbL, so the tables made from it carry the same licence.
