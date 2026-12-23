@@ -1,0 +1,25 @@
+base,tc_order,board,clock_lead,lead_order,games,points_per_100
+3 min,3,All games,Under 5%,1,37997,51.4
+3 min,3,All games,5 to 10%,2,36270,54.4
+3 min,3,All games,10 to 20%,3,44905,58.6
+3 min,3,All games,20% or more,4,29612,70.1
+3 min,3,Even board,Under 5%,1,657,51.2
+3 min,3,Even board,5 to 10%,2,575,54.8
+3 min,3,Even board,10 to 20%,3,765,56.6
+3 min,3,Even board,20% or more,4,483,66.8
+5 min,5,All games,Under 5%,1,29400,51.7
+5 min,5,All games,5 to 10%,2,26253,53.1
+5 min,5,All games,10 to 20%,3,31529,57.1
+5 min,5,All games,20% or more,4,20134,67.3
+5 min,5,Even board,Under 5%,1,404,51.2
+5 min,5,Even board,5 to 10%,2,380,50.9
+5 min,5,Even board,10 to 20%,3,407,56.8
+5 min,5,Even board,20% or more,4,332,60.8
+10 min,7,All games,Under 5%,1,22605,50.4
+10 min,7,All games,5 to 10%,2,18176,51.9
+10 min,7,All games,10 to 20%,3,19913,53.6
+10 min,7,All games,20% or more,4,11724,61.5
+10 min,7,Even board,Under 5%,1,682,50.1
+10 min,7,Even board,5 to 10%,2,581,48.5
+10 min,7,Even board,10 to 20%,3,716,51.5
+10 min,7,Even board,20% or more,4,434,56.7

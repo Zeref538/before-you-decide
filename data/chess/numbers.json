@@ -1,0 +1,554 @@
+{
+ "back_2026_over2000": {
+  "n": 606,
+  "unit": "%",
+  "value": 15.5
+ },
+ "back_2026_under1200": {
+  "n": 1151,
+  "unit": "%",
+  "value": 26.8
+ },
+ "back_m20_r1_b1": {
+  "n": 4140,
+  "unit": "%",
+  "value": 34.3
+ },
+ "back_m20_r1_b2": {
+  "n": 6120,
+  "unit": "%",
+  "value": 22.3
+ },
+ "back_m20_r1_b3": {
+  "n": 1069,
+  "unit": "%",
+  "value": 12.3
+ },
+ "back_m20_r1_b4": {
+  "n": 1493,
+  "unit": "%",
+  "value": 10.0
+ },
+ "back_m20_r2_b1": {
+  "n": 8585,
+  "unit": "%",
+  "value": 29.7
+ },
+ "back_m20_r2_b2": {
+  "n": 8362,
+  "unit": "%",
+  "value": 17.5
+ },
+ "back_m20_r2_b3": {
+  "n": 895,
+  "unit": "%",
+  "value": 10.3
+ },
+ "back_m20_r2_b4": {
+  "n": 1503,
+  "unit": "%",
+  "value": 7.6
+ },
+ "back_m20_r3_b1": {
+  "n": 8897,
+  "unit": "%",
+  "value": 25.4
+ },
+ "back_m20_r3_b2": {
+  "n": 6608,
+  "unit": "%",
+  "value": 13.9
+ },
+ "back_m20_r3_b3": {
+  "n": 488,
+  "unit": "%",
+  "value": 7.0
+ },
+ "back_m20_r3_b4": {
+  "n": 1090,
+  "unit": "%",
+  "value": 5.8
+ },
+ "back_m20_r4_b1": {
+  "n": 4355,
+  "unit": "%",
+  "value": 21.4
+ },
+ "back_m20_r4_b2": {
+  "n": 2274,
+  "unit": "%",
+  "value": 10.6
+ },
+ "back_m20_r4_b3": {
+  "n": 141,
+  "unit": "%",
+  "value": 7.8
+ },
+ "back_m20_r4_b4": {
+  "n": 405,
+  "unit": "%",
+  "value": 1.7
+ },
+ "back_m30_r1_b1": {
+  "n": 1443,
+  "unit": "%",
+  "value": 34.1
+ },
+ "back_m30_r1_b2": {
+  "n": 3155,
+  "unit": "%",
+  "value": 20.8
+ },
+ "back_m30_r1_b3": {
+  "n": 589,
+  "unit": "%",
+  "value": 15.3
+ },
+ "back_m30_r1_b4": {
+  "n": 1830,
+  "unit": "%",
+  "value": 9.9
+ },
+ "back_m30_r2_b1": {
+  "n": 4169,
+  "unit": "%",
+  "value": 28.7
+ },
+ "back_m30_r2_b2": {
+  "n": 6469,
+  "unit": "%",
+  "value": 17.2
+ },
+ "back_m30_r2_b3": {
+  "n": 686,
+  "unit": "%",
+  "value": 10.5
+ },
+ "back_m30_r2_b4": {
+  "n": 2406,
+  "unit": "%",
+  "value": 9.2
+ },
+ "back_m30_r3_b1": {
+  "n": 5382,
+  "unit": "%",
+  "value": 25.4
+ },
+ "back_m30_r3_b2": {
+  "n": 6712,
+  "unit": "%",
+  "value": 14.1
+ },
+ "back_m30_r3_b3": {
+  "n": 551,
+  "unit": "%",
+  "value": 11.3
+ },
+ "back_m30_r3_b4": {
+  "n": 2048,
+  "unit": "%",
+  "value": 7.9
+ },
+ "back_m30_r4_b1": {
+  "n": 3531,
+  "unit": "%",
+  "value": 21.9
+ },
+ "back_m30_r4_b2": {
+  "n": 3199,
+  "unit": "%",
+  "value": 12.1
+ },
+ "back_m30_r4_b3": {
+  "n": 196,
+  "unit": "%",
+  "value": 8.7
+ },
+ "back_m30_r4_b4": {
+  "n": 861,
+  "unit": "%",
+  "value": 5.0
+ },
+ "back_or_draw_m20_r1_b1": {
+  "n": 4140,
+  "unit": "%",
+  "value": 36.7
+ },
+ "back_or_draw_m20_r1_b2": {
+  "n": 6120,
+  "unit": "%",
+  "value": 24.0
+ },
+ "back_or_draw_m20_r1_b3": {
+  "n": 1069,
+  "unit": "%",
+  "value": 13.6
+ },
+ "back_or_draw_m20_r1_b4": {
+  "n": 1493,
+  "unit": "%",
+  "value": 10.9
+ },
+ "back_or_draw_m20_r2_b1": {
+  "n": 8585,
+  "unit": "%",
+  "value": 32.2
+ },
+ "back_or_draw_m20_r2_b2": {
+  "n": 8362,
+  "unit": "%",
+  "value": 18.9
+ },
+ "back_or_draw_m20_r2_b3": {
+  "n": 895,
+  "unit": "%",
+  "value": 10.6
+ },
+ "back_or_draw_m20_r2_b4": {
+  "n": 1503,
+  "unit": "%",
+  "value": 8.0
+ },
+ "back_or_draw_m20_r3_b1": {
+  "n": 8897,
+  "unit": "%",
+  "value": 27.9
+ },
+ "back_or_draw_m20_r3_b2": {
+  "n": 6608,
+  "unit": "%",
+  "value": 15.2
+ },
+ "back_or_draw_m20_r3_b3": {
+  "n": 488,
+  "unit": "%",
+  "value": 7.6
+ },
+ "back_or_draw_m20_r3_b4": {
+  "n": 1090,
+  "unit": "%",
+  "value": 6.7
+ },
+ "back_or_draw_m20_r4_b1": {
+  "n": 4355,
+  "unit": "%",
+  "value": 24.6
+ },
+ "back_or_draw_m20_r4_b2": {
+  "n": 2274,
+  "unit": "%",
+  "value": 12.0
+ },
+ "back_or_draw_m20_r4_b3": {
+  "n": 141,
+  "unit": "%",
+  "value": 7.8
+ },
+ "back_or_draw_m20_r4_b4": {
+  "n": 405,
+  "unit": "%",
+  "value": 2.2
+ },
+ "back_or_draw_m30_r1_b1": {
+  "n": 1443,
+  "unit": "%",
+  "value": 39.4
+ },
+ "back_or_draw_m30_r1_b2": {
+  "n": 3155,
+  "unit": "%",
+  "value": 23.7
+ },
+ "back_or_draw_m30_r1_b3": {
+  "n": 589,
+  "unit": "%",
+  "value": 18.0
+ },
+ "back_or_draw_m30_r1_b4": {
+  "n": 1830,
+  "unit": "%",
+  "value": 12.1
+ },
+ "back_or_draw_m30_r2_b1": {
+  "n": 4169,
+  "unit": "%",
+  "value": 33.5
+ },
+ "back_or_draw_m30_r2_b2": {
+  "n": 6469,
+  "unit": "%",
+  "value": 19.8
+ },
+ "back_or_draw_m30_r2_b3": {
+  "n": 686,
+  "unit": "%",
+  "value": 13.0
+ },
+ "back_or_draw_m30_r2_b4": {
+  "n": 2406,
+  "unit": "%",
+  "value": 10.2
+ },
+ "back_or_draw_m30_r3_b1": {
+  "n": 5382,
+  "unit": "%",
+  "value": 30.5
+ },
+ "back_or_draw_m30_r3_b2": {
+  "n": 6712,
+  "unit": "%",
+  "value": 16.2
+ },
+ "back_or_draw_m30_r3_b3": {
+  "n": 551,
+  "unit": "%",
+  "value": 13.3
+ },
+ "back_or_draw_m30_r3_b4": {
+  "n": 2048,
+  "unit": "%",
+  "value": 8.8
+ },
+ "back_or_draw_m30_r4_b1": {
+  "n": 3531,
+  "unit": "%",
+  "value": 26.7
+ },
+ "back_or_draw_m30_r4_b2": {
+  "n": 3199,
+  "unit": "%",
+  "value": 14.4
+ },
+ "back_or_draw_m30_r4_b3": {
+  "n": 196,
+  "unit": "%",
+  "value": 10.2
+ },
+ "back_or_draw_m30_r4_b4": {
+  "n": 861,
+  "unit": "%",
+  "value": 6.4
+ },
+ "clock_10_all_l1": {
+  "n": 22605,
+  "unit": "of 100 points",
+  "value": 50.4
+ },
+ "clock_10_all_l2": {
+  "n": 18176,
+  "unit": "of 100 points",
+  "value": 51.9
+ },
+ "clock_10_all_l3": {
+  "n": 19913,
+  "unit": "of 100 points",
+  "value": 53.6
+ },
+ "clock_10_all_l4": {
+  "n": 11724,
+  "unit": "of 100 points",
+  "value": 61.5
+ },
+ "clock_10_even_l1": {
+  "n": 682,
+  "unit": "of 100 points",
+  "value": 50.1
+ },
+ "clock_10_even_l2": {
+  "n": 581,
+  "unit": "of 100 points",
+  "value": 48.5
+ },
+ "clock_10_even_l3": {
+  "n": 716,
+  "unit": "of 100 points",
+  "value": 51.5
+ },
+ "clock_10_even_l4": {
+  "n": 434,
+  "unit": "of 100 points",
+  "value": 56.7
+ },
+ "clock_3_all_l1": {
+  "n": 37997,
+  "unit": "of 100 points",
+  "value": 51.4
+ },
+ "clock_3_all_l2": {
+  "n": 36270,
+  "unit": "of 100 points",
+  "value": 54.4
+ },
+ "clock_3_all_l3": {
+  "n": 44905,
+  "unit": "of 100 points",
+  "value": 58.6
+ },
+ "clock_3_all_l4": {
+  "n": 29612,
+  "unit": "of 100 points",
+  "value": 70.1
+ },
+ "clock_3_even_l1": {
+  "n": 657,
+  "unit": "of 100 points",
+  "value": 51.2
+ },
+ "clock_3_even_l2": {
+  "n": 575,
+  "unit": "of 100 points",
+  "value": 54.8
+ },
+ "clock_3_even_l3": {
+  "n": 765,
+  "unit": "of 100 points",
+  "value": 56.6
+ },
+ "clock_3_even_l4": {
+  "n": 483,
+  "unit": "of 100 points",
+  "value": 66.8
+ },
+ "clock_5_all_l1": {
+  "n": 29400,
+  "unit": "of 100 points",
+  "value": 51.7
+ },
+ "clock_5_all_l2": {
+  "n": 26253,
+  "unit": "of 100 points",
+  "value": 53.1
+ },
+ "clock_5_all_l3": {
+  "n": 31529,
+  "unit": "of 100 points",
+  "value": 57.1
+ },
+ "clock_5_all_l4": {
+  "n": 20134,
+  "unit": "of 100 points",
+  "value": 67.3
+ },
+ "clock_5_even_l1": {
+  "n": 404,
+  "unit": "of 100 points",
+  "value": 51.2
+ },
+ "clock_5_even_l2": {
+  "n": 380,
+  "unit": "of 100 points",
+  "value": 50.9
+ },
+ "clock_5_even_l3": {
+  "n": 407,
+  "unit": "of 100 points",
+  "value": 56.8
+ },
+ "clock_5_even_l4": {
+  "n": 332,
+  "unit": "of 100 points",
+  "value": 60.8
+ },
+ "first_day": {
+  "value": "2025-09-15"
+ },
+ "games_2025": {
+  "value": 1403604
+ },
+ "games_2026": {
+  "value": 176841
+ },
+ "last_day": {
+  "value": "2025-09-15"
+ },
+ "tc_120_1": {
+  "n": 98610,
+  "unit": "%",
+  "value": 36.5
+ },
+ "tc_120_1_2026": {
+  "n": 10045,
+  "unit": "%",
+  "value": 39.0
+ },
+ "tc_180_0": {
+  "n": 265958,
+  "unit": "%",
+  "value": 28.0
+ },
+ "tc_180_0_2026": {
+  "n": 34547,
+  "unit": "%",
+  "value": 28.5
+ },
+ "tc_180_2": {
+  "n": 123235,
+  "unit": "%",
+  "value": 21.3
+ },
+ "tc_180_2_2026": {
+  "n": 14713,
+  "unit": "%",
+  "value": 23.2
+ },
+ "tc_300_0": {
+  "n": 187919,
+  "unit": "%",
+  "value": 21.7
+ },
+ "tc_300_0_2026": {
+  "n": 21289,
+  "unit": "%",
+  "value": 21.6
+ },
+ "tc_300_3": {
+  "n": 70922,
+  "unit": "%",
+  "value": 17.8
+ },
+ "tc_300_3_2026": {
+  "n": 7873,
+  "unit": "%",
+  "value": 18.9
+ },
+ "tc_600_0": {
+  "n": 150260,
+  "unit": "%",
+  "value": 11.9
+ },
+ "tc_600_0_2026": {
+  "n": 23206,
+  "unit": "%",
+  "value": 10.9
+ },
+ "tc_600_5": {
+  "n": 33641,
+  "unit": "%",
+  "value": 11.7
+ },
+ "tc_600_5_2026": {
+  "n": 3621,
+  "unit": "%",
+  "value": 9.8
+ },
+ "tc_60_0": {
+  "n": 396551,
+  "unit": "%",
+  "value": 56.6
+ },
+ "tc_60_0_2026": {
+  "n": 48765,
+  "unit": "%",
+  "value": 56.5
+ },
+ "tilt_blitz": {
+  "n": 145284,
+  "unit": "points per 100 games",
+  "value": 1.1
+ },
+ "tilt_rapid": {
+  "n": 30002,
+  "unit": "points per 100 games",
+  "value": 2.5
+ }
+}
