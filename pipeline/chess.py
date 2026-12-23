@@ -29,6 +29,8 @@ o.number("games_2025", games)
 o.number("first_day", str(first))
 o.number("last_day", str(last))
 o.number("games_2026", c.execute("select count(*) from g26").fetchall()[0][0])
+o.number("hours_2025", c.execute("select round(date_diff('second', min(ts), max(ts)) / 3600.0, 1) from g").fetchall()[0][0])
+o.number("hours_2026", c.execute(f"select round(date_diff('second', min(t), max(t)) / 3600.0, 1) from read_csv('{P / 'n26.csv'}', header=true)").fetchall()[0][0])
 
 rows = o.query(c, "time_losses", """with a as (select code, count(*) games, round(100 * avg(late::int), 1) pct from g group by 1), b as (select code, count(*) games, round(100 * avg(late::int), 1) pct from g26 group by 1)
     select tc.base, tc.label, tc_order, a.games, a.pct lost_on_time_pct, b.games games_2026, b.pct lost_on_time_pct_2026 from tc join a using (code) join b using (code) order by tc_order""")
