@@ -1,0 +1,22 @@
+title: Before you decide
+statement: Eight questions people really ask, answered with real data. Each page tells you what to do and what to avoid, then shows the proof.
+about: Eight everyday questions answered with real data: scam emails, pay, AI prices, tech jobs, music, chess, earthquakes and vegetables. Advice first, charts second.
+how: How each page works
+tables: earthquakes/strong_quakes | ai-prices/cheapest_close[task=Everything] | tech-pay/pay_by_years[country=United States] | wet-market/this_month[province=Cebu] | music/by_gap[chart=Whole world] | chess/time_losses | tech-jobs/words_in_posts[word=AI]
+== tiles
+<a class="tile map w7" href="earthquakes/"><h2>What happens after a strong quake?</h2><p class="sub">Expect another one, and stay ready for a month.</p><div class="chart" id="h-quakes"></div><p class="after">Every quake of 6 or more since 2000: {{earthquakes/strong_quakes}} of them.</p><span class="go">See your city %ARROW%</span></a>
+<a class="tile do w5" href="ai-prices/"><h2>Which AI is worth paying for?</h2><p class="sub">Start with a cheap one. For most jobs it does nearly as well as the best.</p><div class="chart" id="h-ai"></div><p class="after">Price for a million tokens, the word pieces an AI reads and writes. People pick the dearest one over the cheapest here only {{ai-prices/top_beats_glm:0}} times in 100.</p><span class="go">Pick one for your job %ARROW%</span></a>
+<a class="tile w5" href="scam-emails/"><h2>Is this email a scam?</h2><p class="sub">Read the part after the @. That is where scams give themselves away.</p><div class="chart" id="h-scam"></div><p class="after">{{scam-emails/brand_fake:0r}} of 100 scams that used a famous company's name came from an address that is not the company's.</p><span class="go">Check an address %ARROW%</span></a>
+<a class="tile w7" href="tech-pay/"><h2>What pay should I ask for?</h2><p class="sub">Look up your own country and years of work, then ask above the middle.</p><div class="chart" id="h-pay"></div><p class="after">Yearly pay in the United States. The bar holds the middle half of people and the line marks the middle person.</p><span class="go">Find your range %ARROW%</span></a>
+<a class="tile w7" href="wet-market/"><h2>Which vegetables should I skip this month?</h2><p class="sub">Skip the two that are furthest above their own usual price.</p><div class="chart" id="h-veg"></div><p class="after">Cebu, {{wet-market/newest_month}}, against the usual price of the past 12 months.</p><span class="go">See your province %ARROW%</span></a>
+<a class="tile w5" href="music/"><h2>What makes a song last on Spotify?</h2><p class="sub">A slow climb beats a big first day.</p><div class="chart" id="h-music"></div><p class="after">Songs still on the world chart 30 days later, by how long after release they first got there.</p><span class="go">See your country's chart %ARROW%</span></a>
+<a class="tile w5" href="chess/"><h2>How do I lose fewer games?</h2><p class="sub">Keep more time on your clock, and do not resign early.</p><div class="chart" id="h-chess"></div><p class="after">Games that ended because a clock ran out, by minutes each player starts with.</p><span class="go">See your time setting %ARROW%</span></a>
+<a class="tile w7" href="tech-jobs/"><h2>What gets people hired in tech?</h2><p class="sub">Show that you can build with AI, and stay open to office days.</p><div class="chart" id="h-jobs"></div><p class="after">Job posts that mention AI, from {{tech-jobs/posts}} posts in a monthly hiring thread for tech workers.</p><span class="go">Check your field %ARROW%</span></a>
+== how
+<ul>
+<li><b>Advice sits at the top.</b> You can stop reading there and still know what to do.</li>
+<li><b>A small tool answers for your own case:</b> your country, your chess clock, your province.</li>
+<li><b>The charts under it are the proof,</b> and each one says how many cases it was counted from.</li>
+<li><b>Weak spots are on the page too.</b> When a pattern did not hold up in a second check, it says so.</li>
+</ul>
+<p>Four of the dashboards were also built in Tableau and four in Power BI. You can download those files from each page.</p>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before you decide</title>
+<meta name="description" content="Eight everyday questions answered with real data: scam emails, pay, AI prices, tech jobs, music, chess, earthquakes and vegetables. Advice first, charts second.">
+<meta property="og:title" content="Before you decide">
+<meta property="og:description" content="Eight everyday questions answered with real data: scam emails, pay, AI prices, tech jobs, music, chess, earthquakes and vegetables. Advice first, charts second.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span>Before you decide</div>
+
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<main id="main" class="board">
+<header class="home-top"><h1>Before you decide</h1><p>Eight questions people really ask, answered with real data. Each page tells you what to do and what to avoid, then shows the proof.</p></header>
+<div class="tiles"><a class="tile map w7" href="earthquakes/"><h2>What happens after a strong quake?</h2><p class="sub">Expect another one, and stay ready for a month.</p><div class="chart" id="h-quakes"></div><p class="after">Every quake of 6 or more since 2000: 3,065 of them.</p><span class="go">See your city <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile do w5" href="ai-prices/"><h2>Which AI is worth paying for?</h2><p class="sub">Start with a cheap one. For most jobs it does nearly as well as the best.</p><div class="chart" id="h-ai"></div><p class="after">Price for a million tokens, the word pieces an AI reads and writes. People pick the dearest one over the cheapest here only 61 times in 100.</p><span class="go">Pick one for your job <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w5" href="scam-emails/"><h2>Is this email a scam?</h2><p class="sub">Read the part after the @. That is where scams give themselves away.</p><div class="chart" id="h-scam"></div><p class="after">91 of 100 scams that used a famous company's name came from an address that is not the company's.</p><span class="go">Check an address <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w7" href="tech-pay/"><h2>What pay should I ask for?</h2><p class="sub">Look up your own country and years of work, then ask above the middle.</p><div class="chart" id="h-pay"></div><p class="after">Yearly pay in the United States. The bar holds the middle half of people and the line marks the middle person.</p><span class="go">Find your range <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w7" href="wet-market/"><h2>Which vegetables should I skip this month?</h2><p class="sub">Skip the two that are furthest above their own usual price.</p><div class="chart" id="h-veg"></div><p class="after">Cebu, November 2026, against the usual price of the past 12 months.</p><span class="go">See your province <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w5" href="music/"><h2>What makes a song last on Spotify?</h2><p class="sub">A slow climb beats a big first day.</p><div class="chart" id="h-music"></div><p class="after">Songs still on the world chart 30 days later, by how long after release they first got there.</p><span class="go">See your country's chart <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w5" href="chess/"><h2>How do I lose fewer games?</h2><p class="sub">Keep more time on your clock, and do not resign early.</p><div class="chart" id="h-chess"></div><p class="after">Games that ended because a clock ran out, by minutes each player starts with.</p><span class="go">See your time setting <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w7" href="tech-jobs/"><h2>What gets people hired in tech?</h2><p class="sub">Show that you can build with AI, and stay open to office days.</p><div class="chart" id="h-jobs"></div><p class="after">Job posts that mention AI, from 15,313 posts in a monthly hiring thread for tech workers.</p><span class="go">Check your field <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+<div class="under"><h2>How each page works</h2><div><ul>
+<li><b>Advice sits at the top.</b> You can stop reading there and still know what to do.</li>
+<li><b>A small tool answers for your own case:</b> your country, your chess clock, your province.</li>
+<li><b>The charts under it are the proof,</b> and each one says how many cases it was counted from.</li>
+<li><b>Weak spots are on the page too.</b> When a pattern did not hold up in a second check, it says so.</li>
+</ul>
+<p>Four of the dashboards were also built in Tableau and four in Power BI. You can download those files from each page.</p></div></div>
+</main><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Studies computer science and builds small data projects.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data">Data as CSV</a><a href="https://github.com/Zeref538/before-you-decide/blob/main/DATA-LICENCES.md">Data licences</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Eight questions</span><span>Tableau and Power BI</span><span>Advice first, charts second</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="land.js"></script><script src="charts.js"></script><script src="page.js"></script><script src="site.js"></script>
+</body>
+</html>
