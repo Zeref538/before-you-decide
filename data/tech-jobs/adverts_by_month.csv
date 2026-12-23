@@ -1,0 +1,1661 @@
+country,field,month,adverts
+United Kingdom,Accounting,2020-02-01,102.8
+United Kingdom,Accounting,2020-03-01,97.9
+United Kingdom,Accounting,2020-04-01,46.9
+United Kingdom,Accounting,2020-05-01,37.2
+United Kingdom,Accounting,2020-06-01,37.4
+United Kingdom,Accounting,2020-07-01,41.0
+United Kingdom,Accounting,2020-08-01,47.0
+United Kingdom,Accounting,2020-09-01,52.7
+United Kingdom,Accounting,2020-10-01,58.4
+United Kingdom,Accounting,2020-11-01,63.1
+United Kingdom,Accounting,2020-12-01,70.9
+United Kingdom,Accounting,2021-01-01,70.0
+United Kingdom,Accounting,2021-02-01,71.1
+United Kingdom,Accounting,2021-03-01,90.9
+United Kingdom,Accounting,2021-04-01,95.4
+United Kingdom,Accounting,2021-05-01,104.8
+United Kingdom,Accounting,2021-06-01,113.0
+United Kingdom,Accounting,2021-07-01,122.5
+United Kingdom,Accounting,2021-08-01,129.0
+United Kingdom,Accounting,2021-09-01,138.1
+United Kingdom,Accounting,2021-10-01,145.0
+United Kingdom,Accounting,2021-11-01,152.0
+United Kingdom,Accounting,2021-12-01,159.4
+United Kingdom,Accounting,2022-01-01,162.7
+United Kingdom,Accounting,2022-02-01,171.3
+United Kingdom,Accounting,2022-03-01,182.6
+United Kingdom,Accounting,2022-04-01,178.7
+United Kingdom,Accounting,2022-05-01,178.0
+United Kingdom,Accounting,2022-06-01,180.2
+United Kingdom,Accounting,2022-07-01,179.5
+United Kingdom,Accounting,2022-08-01,179.3
+United Kingdom,Accounting,2022-09-01,180.2
+United Kingdom,Accounting,2022-10-01,179.1
+United Kingdom,Accounting,2022-11-01,179.6
+United Kingdom,Accounting,2022-12-01,173.9
+United Kingdom,Accounting,2023-01-01,168.7
+United Kingdom,Accounting,2023-02-01,161.5
+United Kingdom,Accounting,2023-03-01,157.1
+United Kingdom,Accounting,2023-04-01,153.4
+United Kingdom,Accounting,2023-05-01,151.1
+United Kingdom,Accounting,2023-06-01,146.4
+United Kingdom,Accounting,2023-07-01,144.5
+United Kingdom,Accounting,2023-08-01,146.7
+United Kingdom,Accounting,2023-09-01,142.9
+United Kingdom,Accounting,2023-10-01,139.3
+United Kingdom,Accounting,2023-11-01,135.3
+United Kingdom,Accounting,2023-12-01,130.6
+United Kingdom,Accounting,2024-01-01,127.0
+United Kingdom,Accounting,2024-02-01,121.6
+United Kingdom,Accounting,2024-03-01,123.0
+United Kingdom,Accounting,2024-04-01,117.4
+United Kingdom,Accounting,2024-05-01,114.3
+United Kingdom,Accounting,2024-06-01,110.2
+United Kingdom,Accounting,2024-07-01,103.7
+United Kingdom,Accounting,2024-08-01,96.2
+United Kingdom,Accounting,2024-09-01,97.4
+United Kingdom,Accounting,2024-10-01,97.4
+United Kingdom,Accounting,2024-11-01,94.7
+United Kingdom,Accounting,2024-12-01,94.5
+United Kingdom,Accounting,2025-01-01,93.5
+United Kingdom,Accounting,2025-02-01,87.5
+United Kingdom,Accounting,2025-03-01,84.7
+United Kingdom,Accounting,2025-04-01,82.4
+United Kingdom,Accounting,2025-05-01,79.9
+United Kingdom,Accounting,2025-06-01,80.6
+United Kingdom,Accounting,2025-07-01,80.0
+United Kingdom,Accounting,2025-08-01,79.1
+United Kingdom,Accounting,2025-09-01,78.8
+United Kingdom,Accounting,2025-10-01,79.7
+United Kingdom,Accounting,2025-11-01,77.5
+United Kingdom,Accounting,2025-12-01,76.5
+United Kingdom,Accounting,2026-01-01,75.7
+United Kingdom,Accounting,2026-02-01,75.3
+United Kingdom,Accounting,2026-03-01,75.1
+United Kingdom,Accounting,2026-04-01,72.9
+United Kingdom,Accounting,2026-05-01,72.3
+United Kingdom,Accounting,2026-06-01,68.6
+United Kingdom,Accounting,2026-07-01,67.9
+United Kingdom,Accounting,2026-08-01,68.0
+United Kingdom,Accounting,2026-09-01,67.1
+United Kingdom,Accounting,2026-10-01,67.2
+United Kingdom,Accounting,2026-11-01,64.5
+United Kingdom,Accounting,2026-12-01,63.9
+United Kingdom,Data,2020-02-01,101.3
+United Kingdom,Data,2020-03-01,95.0
+United Kingdom,Data,2020-04-01,52.5
+United Kingdom,Data,2020-05-01,43.3
+United Kingdom,Data,2020-06-01,44.1
+United Kingdom,Data,2020-07-01,45.1
+United Kingdom,Data,2020-08-01,47.2
+United Kingdom,Data,2020-09-01,50.2
+United Kingdom,Data,2020-10-01,56.2
+United Kingdom,Data,2020-11-01,61.7
+United Kingdom,Data,2020-12-01,71.7
+United Kingdom,Data,2021-01-01,75.9
+United Kingdom,Data,2021-02-01,84.2
+United Kingdom,Data,2021-03-01,95.8
+United Kingdom,Data,2021-04-01,106.2
+United Kingdom,Data,2021-05-01,115.8
+United Kingdom,Data,2021-06-01,125.4
+United Kingdom,Data,2021-07-01,138.1
+United Kingdom,Data,2021-08-01,147.1
+United Kingdom,Data,2021-09-01,154.5
+United Kingdom,Data,2021-10-01,163.7
+United Kingdom,Data,2021-11-01,167.4
+United Kingdom,Data,2021-12-01,172.2
+United Kingdom,Data,2022-01-01,170.8
+United Kingdom,Data,2022-02-01,180.4
+United Kingdom,Data,2022-03-01,187.4
+United Kingdom,Data,2022-04-01,186.0
+United Kingdom,Data,2022-05-01,181.9
+United Kingdom,Data,2022-06-01,177.7
+United Kingdom,Data,2022-07-01,167.8
+United Kingdom,Data,2022-08-01,163.2
+United Kingdom,Data,2022-09-01,158.8
+United Kingdom,Data,2022-10-01,152.8
+United Kingdom,Data,2022-11-01,140.3
+United Kingdom,Data,2022-12-01,128.4
+United Kingdom,Data,2023-01-01,122.1
+United Kingdom,Data,2023-02-01,113.0
+United Kingdom,Data,2023-03-01,107.5
+United Kingdom,Data,2023-04-01,102.9
+United Kingdom,Data,2023-05-01,97.2
+United Kingdom,Data,2023-06-01,92.4
+United Kingdom,Data,2023-07-01,87.5
+United Kingdom,Data,2023-08-01,81.4
+United Kingdom,Data,2023-09-01,80.5
+United Kingdom,Data,2023-10-01,75.8
+United Kingdom,Data,2023-11-01,73.1
+United Kingdom,Data,2023-12-01,72.6
+United Kingdom,Data,2024-01-01,70.9
+United Kingdom,Data,2024-02-01,66.9
+United Kingdom,Data,2024-03-01,65.5
+United Kingdom,Data,2024-04-01,64.6
+United Kingdom,Data,2024-05-01,63.3
+United Kingdom,Data,2024-06-01,62.3
+United Kingdom,Data,2024-07-01,61.2
+United Kingdom,Data,2024-08-01,60.5
+United Kingdom,Data,2024-09-01,59.8
+United Kingdom,Data,2024-10-01,57.6
+United Kingdom,Data,2024-11-01,57.1
+United Kingdom,Data,2024-12-01,57.3
+United Kingdom,Data,2025-01-01,56.7
+United Kingdom,Data,2025-02-01,54.4
+United Kingdom,Data,2025-03-01,53.3
+United Kingdom,Data,2025-04-01,54.6
+United Kingdom,Data,2025-05-01,53.6
+United Kingdom,Data,2025-06-01,54.4
+United Kingdom,Data,2025-07-01,53.5
+United Kingdom,Data,2025-08-01,54.1
+United Kingdom,Data,2025-09-01,52.3
+United Kingdom,Data,2025-10-01,53.1
+United Kingdom,Data,2025-11-01,54.3
+United Kingdom,Data,2025-12-01,54.7
+United Kingdom,Data,2026-01-01,55.2
+United Kingdom,Data,2026-02-01,57.1
+United Kingdom,Data,2026-03-01,58.0
+United Kingdom,Data,2026-04-01,56.0
+United Kingdom,Data,2026-05-01,56.6
+United Kingdom,Data,2026-06-01,54.3
+United Kingdom,Data,2026-07-01,53.5
+United Kingdom,Data,2026-08-01,51.5
+United Kingdom,Data,2026-09-01,51.3
+United Kingdom,Data,2026-10-01,50.9
+United Kingdom,Data,2026-11-01,49.3
+United Kingdom,Data,2026-12-01,48.4
+United Kingdom,Electrical engineering,2020-02-01,99.6
+United Kingdom,Electrical engineering,2020-03-01,96.3
+United Kingdom,Electrical engineering,2020-04-01,60.8
+United Kingdom,Electrical engineering,2020-05-01,50.8
+United Kingdom,Electrical engineering,2020-06-01,50.5
+United Kingdom,Electrical engineering,2020-07-01,50.1
+United Kingdom,Electrical engineering,2020-08-01,56.5
+United Kingdom,Electrical engineering,2020-09-01,61.6
+United Kingdom,Electrical engineering,2020-10-01,63.4
+United Kingdom,Electrical engineering,2020-11-01,71.3
+United Kingdom,Electrical engineering,2020-12-01,79.1
+United Kingdom,Electrical engineering,2021-01-01,78.4
+United Kingdom,Electrical engineering,2021-02-01,78.6
+United Kingdom,Electrical engineering,2021-03-01,89.3
+United Kingdom,Electrical engineering,2021-04-01,98.2
+United Kingdom,Electrical engineering,2021-05-01,102.3
+United Kingdom,Electrical engineering,2021-06-01,114.7
+United Kingdom,Electrical engineering,2021-07-01,116.3
+United Kingdom,Electrical engineering,2021-08-01,120.4
+United Kingdom,Electrical engineering,2021-09-01,121.3
+United Kingdom,Electrical engineering,2021-10-01,128.9
+United Kingdom,Electrical engineering,2021-11-01,132.8
+United Kingdom,Electrical engineering,2021-12-01,141.3
+United Kingdom,Electrical engineering,2022-01-01,153.0
+United Kingdom,Electrical engineering,2022-02-01,166.7
+United Kingdom,Electrical engineering,2022-03-01,180.5
+United Kingdom,Electrical engineering,2022-04-01,174.7
+United Kingdom,Electrical engineering,2022-05-01,177.5
+United Kingdom,Electrical engineering,2022-06-01,183.0
+United Kingdom,Electrical engineering,2022-07-01,189.0
+United Kingdom,Electrical engineering,2022-08-01,198.7
+United Kingdom,Electrical engineering,2022-09-01,211.1
+United Kingdom,Electrical engineering,2022-10-01,208.9
+United Kingdom,Electrical engineering,2022-11-01,213.4
+United Kingdom,Electrical engineering,2022-12-01,213.9
+United Kingdom,Electrical engineering,2023-01-01,215.9
+United Kingdom,Electrical engineering,2023-02-01,215.5
+United Kingdom,Electrical engineering,2023-03-01,212.9
+United Kingdom,Electrical engineering,2023-04-01,205.4
+United Kingdom,Electrical engineering,2023-05-01,196.5
+United Kingdom,Electrical engineering,2023-06-01,191.0
+United Kingdom,Electrical engineering,2023-07-01,189.8
+United Kingdom,Electrical engineering,2023-08-01,185.3
+United Kingdom,Electrical engineering,2023-09-01,185.1
+United Kingdom,Electrical engineering,2023-10-01,185.0
+United Kingdom,Electrical engineering,2023-11-01,181.9
+United Kingdom,Electrical engineering,2023-12-01,180.6
+United Kingdom,Electrical engineering,2024-01-01,176.4
+United Kingdom,Electrical engineering,2024-02-01,164.4
+United Kingdom,Electrical engineering,2024-03-01,156.7
+United Kingdom,Electrical engineering,2024-04-01,153.4
+United Kingdom,Electrical engineering,2024-05-01,150.3
+United Kingdom,Electrical engineering,2024-06-01,141.8
+United Kingdom,Electrical engineering,2024-07-01,136.7
+United Kingdom,Electrical engineering,2024-08-01,132.1
+United Kingdom,Electrical engineering,2024-09-01,132.1
+United Kingdom,Electrical engineering,2024-10-01,128.1
+United Kingdom,Electrical engineering,2024-11-01,125.9
+United Kingdom,Electrical engineering,2024-12-01,121.7
+United Kingdom,Electrical engineering,2025-01-01,121.3
+United Kingdom,Electrical engineering,2025-02-01,116.2
+United Kingdom,Electrical engineering,2025-03-01,114.5
+United Kingdom,Electrical engineering,2025-04-01,110.8
+United Kingdom,Electrical engineering,2025-05-01,111.9
+United Kingdom,Electrical engineering,2025-06-01,117.0
+United Kingdom,Electrical engineering,2025-07-01,114.7
+United Kingdom,Electrical engineering,2025-08-01,115.1
+United Kingdom,Electrical engineering,2025-09-01,114.6
+United Kingdom,Electrical engineering,2025-10-01,117.0
+United Kingdom,Electrical engineering,2025-11-01,120.0
+United Kingdom,Electrical engineering,2025-12-01,116.8
+United Kingdom,Electrical engineering,2026-01-01,115.3
+United Kingdom,Electrical engineering,2026-02-01,109.4
+United Kingdom,Electrical engineering,2026-03-01,113.1
+United Kingdom,Electrical engineering,2026-04-01,114.4
+United Kingdom,Electrical engineering,2026-05-01,116.2
+United Kingdom,Electrical engineering,2026-06-01,116.5
+United Kingdom,Electrical engineering,2026-07-01,116.2
+United Kingdom,Electrical engineering,2026-08-01,113.9
+United Kingdom,Electrical engineering,2026-09-01,120.1
+United Kingdom,Electrical engineering,2026-10-01,121.9
+United Kingdom,Electrical engineering,2026-11-01,127.2
+United Kingdom,Electrical engineering,2026-12-01,122.9
+United Kingdom,IT support and servers,2020-02-01,101.4
+United Kingdom,IT support and servers,2020-03-01,95.8
+United Kingdom,IT support and servers,2020-04-01,54.1
+United Kingdom,IT support and servers,2020-05-01,41.6
+United Kingdom,IT support and servers,2020-06-01,41.4
+United Kingdom,IT support and servers,2020-07-01,43.1
+United Kingdom,IT support and servers,2020-08-01,45.9
+United Kingdom,IT support and servers,2020-09-01,48.1
+United Kingdom,IT support and servers,2020-10-01,54.6
+United Kingdom,IT support and servers,2020-11-01,57.1
+United Kingdom,IT support and servers,2020-12-01,63.0
+United Kingdom,IT support and servers,2021-01-01,65.3
+United Kingdom,IT support and servers,2021-02-01,69.6
+United Kingdom,IT support and servers,2021-03-01,81.5
+United Kingdom,IT support and servers,2021-04-01,93.0
+United Kingdom,IT support and servers,2021-05-01,101.9
+United Kingdom,IT support and servers,2021-06-01,109.3
+United Kingdom,IT support and servers,2021-07-01,123.6
+United Kingdom,IT support and servers,2021-08-01,128.8
+United Kingdom,IT support and servers,2021-09-01,131.3
+United Kingdom,IT support and servers,2021-10-01,144.6
+United Kingdom,IT support and servers,2021-11-01,145.5
+United Kingdom,IT support and servers,2021-12-01,150.2
+United Kingdom,IT support and servers,2022-01-01,147.3
+United Kingdom,IT support and servers,2022-02-01,159.2
+United Kingdom,IT support and servers,2022-03-01,162.2
+United Kingdom,IT support and servers,2022-04-01,162.4
+United Kingdom,IT support and servers,2022-05-01,163.4
+United Kingdom,IT support and servers,2022-06-01,163.9
+United Kingdom,IT support and servers,2022-07-01,162.9
+United Kingdom,IT support and servers,2022-08-01,161.1
+United Kingdom,IT support and servers,2022-09-01,155.2
+United Kingdom,IT support and servers,2022-10-01,152.7
+United Kingdom,IT support and servers,2022-11-01,147.4
+United Kingdom,IT support and servers,2022-12-01,140.9
+United Kingdom,IT support and servers,2023-01-01,137.9
+United Kingdom,IT support and servers,2023-02-01,129.9
+United Kingdom,IT support and servers,2023-03-01,124.5
+United Kingdom,IT support and servers,2023-04-01,118.5
+United Kingdom,IT support and servers,2023-05-01,114.9
+United Kingdom,IT support and servers,2023-06-01,110.2
+United Kingdom,IT support and servers,2023-07-01,106.5
+United Kingdom,IT support and servers,2023-08-01,100.9
+United Kingdom,IT support and servers,2023-09-01,96.5
+United Kingdom,IT support and servers,2023-10-01,95.1
+United Kingdom,IT support and servers,2023-11-01,90.8
+United Kingdom,IT support and servers,2023-12-01,87.1
+United Kingdom,IT support and servers,2024-01-01,83.2
+United Kingdom,IT support and servers,2024-02-01,80.5
+United Kingdom,IT support and servers,2024-03-01,79.8
+United Kingdom,IT support and servers,2024-04-01,77.8
+United Kingdom,IT support and servers,2024-05-01,72.7
+United Kingdom,IT support and servers,2024-06-01,70.0
+United Kingdom,IT support and servers,2024-07-01,67.7
+United Kingdom,IT support and servers,2024-08-01,66.5
+United Kingdom,IT support and servers,2024-09-01,67.5
+United Kingdom,IT support and servers,2024-10-01,63.7
+United Kingdom,IT support and servers,2024-11-01,62.5
+United Kingdom,IT support and servers,2024-12-01,62.8
+United Kingdom,IT support and servers,2025-01-01,62.1
+United Kingdom,IT support and servers,2025-02-01,59.3
+United Kingdom,IT support and servers,2025-03-01,61.4
+United Kingdom,IT support and servers,2025-04-01,59.7
+United Kingdom,IT support and servers,2025-05-01,59.5
+United Kingdom,IT support and servers,2025-06-01,60.6
+United Kingdom,IT support and servers,2025-07-01,60.5
+United Kingdom,IT support and servers,2025-08-01,59.6
+United Kingdom,IT support and servers,2025-09-01,56.6
+United Kingdom,IT support and servers,2025-10-01,55.1
+United Kingdom,IT support and servers,2025-11-01,56.2
+United Kingdom,IT support and servers,2025-12-01,55.8
+United Kingdom,IT support and servers,2026-01-01,55.1
+United Kingdom,IT support and servers,2026-02-01,55.8
+United Kingdom,IT support and servers,2026-03-01,57.0
+United Kingdom,IT support and servers,2026-04-01,54.7
+United Kingdom,IT support and servers,2026-05-01,52.6
+United Kingdom,IT support and servers,2026-06-01,50.2
+United Kingdom,IT support and servers,2026-07-01,50.0
+United Kingdom,IT support and servers,2026-08-01,48.8
+United Kingdom,IT support and servers,2026-09-01,47.9
+United Kingdom,IT support and servers,2026-10-01,48.2
+United Kingdom,IT support and servers,2026-11-01,49.0
+United Kingdom,IT support and servers,2026-12-01,48.4
+United Kingdom,IT systems,2020-02-01,100.9
+United Kingdom,IT systems,2020-03-01,96.0
+United Kingdom,IT systems,2020-04-01,57.5
+United Kingdom,IT systems,2020-05-01,45.3
+United Kingdom,IT systems,2020-06-01,46.4
+United Kingdom,IT systems,2020-07-01,50.5
+United Kingdom,IT systems,2020-08-01,53.8
+United Kingdom,IT systems,2020-09-01,53.9
+United Kingdom,IT systems,2020-10-01,57.7
+United Kingdom,IT systems,2020-11-01,62.5
+United Kingdom,IT systems,2020-12-01,70.5
+United Kingdom,IT systems,2021-01-01,72.1
+United Kingdom,IT systems,2021-02-01,78.2
+United Kingdom,IT systems,2021-03-01,89.9
+United Kingdom,IT systems,2021-04-01,103.5
+United Kingdom,IT systems,2021-05-01,113.2
+United Kingdom,IT systems,2021-06-01,123.6
+United Kingdom,IT systems,2021-07-01,134.4
+United Kingdom,IT systems,2021-08-01,140.2
+United Kingdom,IT systems,2021-09-01,147.3
+United Kingdom,IT systems,2021-10-01,154.5
+United Kingdom,IT systems,2021-11-01,158.0
+United Kingdom,IT systems,2021-12-01,163.0
+United Kingdom,IT systems,2022-01-01,164.0
+United Kingdom,IT systems,2022-02-01,174.6
+United Kingdom,IT systems,2022-03-01,180.1
+United Kingdom,IT systems,2022-04-01,183.5
+United Kingdom,IT systems,2022-05-01,182.2
+United Kingdom,IT systems,2022-06-01,175.3
+United Kingdom,IT systems,2022-07-01,172.9
+United Kingdom,IT systems,2022-08-01,167.8
+United Kingdom,IT systems,2022-09-01,159.8
+United Kingdom,IT systems,2022-10-01,149.9
+United Kingdom,IT systems,2022-11-01,143.2
+United Kingdom,IT systems,2022-12-01,132.6
+United Kingdom,IT systems,2023-01-01,127.6
+United Kingdom,IT systems,2023-02-01,120.8
+United Kingdom,IT systems,2023-03-01,116.1
+United Kingdom,IT systems,2023-04-01,110.6
+United Kingdom,IT systems,2023-05-01,107.9
+United Kingdom,IT systems,2023-06-01,101.3
+United Kingdom,IT systems,2023-07-01,96.7
+United Kingdom,IT systems,2023-08-01,94.6
+United Kingdom,IT systems,2023-09-01,90.9
+United Kingdom,IT systems,2023-10-01,87.0
+United Kingdom,IT systems,2023-11-01,85.5
+United Kingdom,IT systems,2023-12-01,84.1
+United Kingdom,IT systems,2024-01-01,81.5
+United Kingdom,IT systems,2024-02-01,77.8
+United Kingdom,IT systems,2024-03-01,76.1
+United Kingdom,IT systems,2024-04-01,73.5
+United Kingdom,IT systems,2024-05-01,70.7
+United Kingdom,IT systems,2024-06-01,70.2
+United Kingdom,IT systems,2024-07-01,69.5
+United Kingdom,IT systems,2024-08-01,66.3
+United Kingdom,IT systems,2024-09-01,65.4
+United Kingdom,IT systems,2024-10-01,62.5
+United Kingdom,IT systems,2024-11-01,61.8
+United Kingdom,IT systems,2024-12-01,61.8
+United Kingdom,IT systems,2025-01-01,61.4
+United Kingdom,IT systems,2025-02-01,58.4
+United Kingdom,IT systems,2025-03-01,58.7
+United Kingdom,IT systems,2025-04-01,60.4
+United Kingdom,IT systems,2025-05-01,60.0
+United Kingdom,IT systems,2025-06-01,60.9
+United Kingdom,IT systems,2025-07-01,61.4
+United Kingdom,IT systems,2025-08-01,62.4
+United Kingdom,IT systems,2025-09-01,61.9
+United Kingdom,IT systems,2025-10-01,63.5
+United Kingdom,IT systems,2025-11-01,65.3
+United Kingdom,IT systems,2025-12-01,65.8
+United Kingdom,IT systems,2026-01-01,63.3
+United Kingdom,IT systems,2026-02-01,64.7
+United Kingdom,IT systems,2026-03-01,65.7
+United Kingdom,IT systems,2026-04-01,66.1
+United Kingdom,IT systems,2026-05-01,66.5
+United Kingdom,IT systems,2026-06-01,62.9
+United Kingdom,IT systems,2026-07-01,63.6
+United Kingdom,IT systems,2026-08-01,62.2
+United Kingdom,IT systems,2026-09-01,62.3
+United Kingdom,IT systems,2026-10-01,63.0
+United Kingdom,IT systems,2026-11-01,61.6
+United Kingdom,IT systems,2026-12-01,60.6
+United Kingdom,Marketing,2020-02-01,100.4
+United Kingdom,Marketing,2020-03-01,89.0
+United Kingdom,Marketing,2020-04-01,39.5
+United Kingdom,Marketing,2020-05-01,31.0
+United Kingdom,Marketing,2020-06-01,32.3
+United Kingdom,Marketing,2020-07-01,33.7
+United Kingdom,Marketing,2020-08-01,39.8
+United Kingdom,Marketing,2020-09-01,50.2
+United Kingdom,Marketing,2020-10-01,56.2
+United Kingdom,Marketing,2020-11-01,60.0
+United Kingdom,Marketing,2020-12-01,70.3
+United Kingdom,Marketing,2021-01-01,73.6
+United Kingdom,Marketing,2021-02-01,80.7
+United Kingdom,Marketing,2021-03-01,93.7
+United Kingdom,Marketing,2021-04-01,105.6
+United Kingdom,Marketing,2021-05-01,117.7
+United Kingdom,Marketing,2021-06-01,127.0
+United Kingdom,Marketing,2021-07-01,135.4
+United Kingdom,Marketing,2021-08-01,142.2
+United Kingdom,Marketing,2021-09-01,150.6
+United Kingdom,Marketing,2021-10-01,155.5
+United Kingdom,Marketing,2021-11-01,160.6
+United Kingdom,Marketing,2021-12-01,158.3
+United Kingdom,Marketing,2022-01-01,161.1
+United Kingdom,Marketing,2022-02-01,179.2
+United Kingdom,Marketing,2022-03-01,181.0
+United Kingdom,Marketing,2022-04-01,177.4
+United Kingdom,Marketing,2022-05-01,171.6
+United Kingdom,Marketing,2022-06-01,165.6
+United Kingdom,Marketing,2022-07-01,155.3
+United Kingdom,Marketing,2022-08-01,147.9
+United Kingdom,Marketing,2022-09-01,143.9
+United Kingdom,Marketing,2022-10-01,136.2
+United Kingdom,Marketing,2022-11-01,130.9
+United Kingdom,Marketing,2022-12-01,122.5
+United Kingdom,Marketing,2023-01-01,121.7
+United Kingdom,Marketing,2023-02-01,116.8
+United Kingdom,Marketing,2023-03-01,111.7
+United Kingdom,Marketing,2023-04-01,108.3
+United Kingdom,Marketing,2023-05-01,105.0
+United Kingdom,Marketing,2023-06-01,101.9
+United Kingdom,Marketing,2023-07-01,97.2
+United Kingdom,Marketing,2023-08-01,97.3
+United Kingdom,Marketing,2023-09-01,94.1
+United Kingdom,Marketing,2023-10-01,92.9
+United Kingdom,Marketing,2023-11-01,89.8
+United Kingdom,Marketing,2023-12-01,88.4
+United Kingdom,Marketing,2024-01-01,87.5
+United Kingdom,Marketing,2024-02-01,81.9
+United Kingdom,Marketing,2024-03-01,79.6
+United Kingdom,Marketing,2024-04-01,78.1
+United Kingdom,Marketing,2024-05-01,76.4
+United Kingdom,Marketing,2024-06-01,74.9
+United Kingdom,Marketing,2024-07-01,72.5
+United Kingdom,Marketing,2024-08-01,69.3
+United Kingdom,Marketing,2024-09-01,69.9
+United Kingdom,Marketing,2024-10-01,69.2
+United Kingdom,Marketing,2024-11-01,67.7
+United Kingdom,Marketing,2024-12-01,68.3
+United Kingdom,Marketing,2025-01-01,68.4
+United Kingdom,Marketing,2025-02-01,66.6
+United Kingdom,Marketing,2025-03-01,64.7
+United Kingdom,Marketing,2025-04-01,62.5
+United Kingdom,Marketing,2025-05-01,60.8
+United Kingdom,Marketing,2025-06-01,61.0
+United Kingdom,Marketing,2025-07-01,58.5
+United Kingdom,Marketing,2025-08-01,57.3
+United Kingdom,Marketing,2025-09-01,54.4
+United Kingdom,Marketing,2025-10-01,55.9
+United Kingdom,Marketing,2025-11-01,58.0
+United Kingdom,Marketing,2025-12-01,58.1
+United Kingdom,Marketing,2026-01-01,58.0
+United Kingdom,Marketing,2026-02-01,59.5
+United Kingdom,Marketing,2026-03-01,58.7
+United Kingdom,Marketing,2026-04-01,54.6
+United Kingdom,Marketing,2026-05-01,56.3
+United Kingdom,Marketing,2026-06-01,55.4
+United Kingdom,Marketing,2026-07-01,52.7
+United Kingdom,Marketing,2026-08-01,52.3
+United Kingdom,Marketing,2026-09-01,51.5
+United Kingdom,Marketing,2026-10-01,51.3
+United Kingdom,Marketing,2026-11-01,51.0
+United Kingdom,Marketing,2026-12-01,49.0
+United Kingdom,Mechanical engineering,2020-02-01,101.0
+United Kingdom,Mechanical engineering,2020-03-01,92.4
+United Kingdom,Mechanical engineering,2020-04-01,47.8
+United Kingdom,Mechanical engineering,2020-05-01,40.6
+United Kingdom,Mechanical engineering,2020-06-01,40.7
+United Kingdom,Mechanical engineering,2020-07-01,38.3
+United Kingdom,Mechanical engineering,2020-08-01,39.6
+United Kingdom,Mechanical engineering,2020-09-01,44.0
+United Kingdom,Mechanical engineering,2020-10-01,49.0
+United Kingdom,Mechanical engineering,2020-11-01,53.9
+United Kingdom,Mechanical engineering,2020-12-01,68.5
+United Kingdom,Mechanical engineering,2021-01-01,72.9
+United Kingdom,Mechanical engineering,2021-02-01,75.9
+United Kingdom,Mechanical engineering,2021-03-01,88.5
+United Kingdom,Mechanical engineering,2021-04-01,100.1
+United Kingdom,Mechanical engineering,2021-05-01,109.3
+United Kingdom,Mechanical engineering,2021-06-01,112.1
+United Kingdom,Mechanical engineering,2021-07-01,110.7
+United Kingdom,Mechanical engineering,2021-08-01,116.7
+United Kingdom,Mechanical engineering,2021-09-01,124.5
+United Kingdom,Mechanical engineering,2021-10-01,130.8
+United Kingdom,Mechanical engineering,2021-11-01,133.9
+United Kingdom,Mechanical engineering,2021-12-01,141.9
+United Kingdom,Mechanical engineering,2022-01-01,145.2
+United Kingdom,Mechanical engineering,2022-02-01,154.4
+United Kingdom,Mechanical engineering,2022-03-01,160.5
+United Kingdom,Mechanical engineering,2022-04-01,161.9
+United Kingdom,Mechanical engineering,2022-05-01,165.0
+United Kingdom,Mechanical engineering,2022-06-01,167.0
+United Kingdom,Mechanical engineering,2022-07-01,164.9
+United Kingdom,Mechanical engineering,2022-08-01,169.4
+United Kingdom,Mechanical engineering,2022-09-01,165.9
+United Kingdom,Mechanical engineering,2022-10-01,161.3
+United Kingdom,Mechanical engineering,2022-11-01,167.8
+United Kingdom,Mechanical engineering,2022-12-01,169.1
+United Kingdom,Mechanical engineering,2023-01-01,176.8
+United Kingdom,Mechanical engineering,2023-02-01,172.8
+United Kingdom,Mechanical engineering,2023-03-01,166.7
+United Kingdom,Mechanical engineering,2023-04-01,162.8
+United Kingdom,Mechanical engineering,2023-05-01,160.3
+United Kingdom,Mechanical engineering,2023-06-01,161.2
+United Kingdom,Mechanical engineering,2023-07-01,158.9
+United Kingdom,Mechanical engineering,2023-08-01,157.2
+United Kingdom,Mechanical engineering,2023-09-01,160.2
+United Kingdom,Mechanical engineering,2023-10-01,157.8
+United Kingdom,Mechanical engineering,2023-11-01,151.2
+United Kingdom,Mechanical engineering,2023-12-01,145.8
+United Kingdom,Mechanical engineering,2024-01-01,143.3
+United Kingdom,Mechanical engineering,2024-02-01,140.6
+United Kingdom,Mechanical engineering,2024-03-01,140.8
+United Kingdom,Mechanical engineering,2024-04-01,141.7
+United Kingdom,Mechanical engineering,2024-05-01,138.0
+United Kingdom,Mechanical engineering,2024-06-01,138.0
+United Kingdom,Mechanical engineering,2024-07-01,138.0
+United Kingdom,Mechanical engineering,2024-08-01,134.6
+United Kingdom,Mechanical engineering,2024-09-01,129.7
+United Kingdom,Mechanical engineering,2024-10-01,133.7
+United Kingdom,Mechanical engineering,2024-11-01,136.0
+United Kingdom,Mechanical engineering,2024-12-01,133.8
+United Kingdom,Mechanical engineering,2025-01-01,134.8
+United Kingdom,Mechanical engineering,2025-02-01,129.2
+United Kingdom,Mechanical engineering,2025-03-01,121.3
+United Kingdom,Mechanical engineering,2025-04-01,116.6
+United Kingdom,Mechanical engineering,2025-05-01,115.9
+United Kingdom,Mechanical engineering,2025-06-01,116.7
+United Kingdom,Mechanical engineering,2025-07-01,120.6
+United Kingdom,Mechanical engineering,2025-08-01,113.8
+United Kingdom,Mechanical engineering,2025-09-01,114.0
+United Kingdom,Mechanical engineering,2025-10-01,121.2
+United Kingdom,Mechanical engineering,2025-11-01,122.3
+United Kingdom,Mechanical engineering,2025-12-01,124.2
+United Kingdom,Mechanical engineering,2026-01-01,121.5
+United Kingdom,Mechanical engineering,2026-02-01,123.3
+United Kingdom,Mechanical engineering,2026-03-01,120.9
+United Kingdom,Mechanical engineering,2026-04-01,115.5
+United Kingdom,Mechanical engineering,2026-05-01,116.4
+United Kingdom,Mechanical engineering,2026-06-01,117.3
+United Kingdom,Mechanical engineering,2026-07-01,118.8
+United Kingdom,Mechanical engineering,2026-08-01,120.7
+United Kingdom,Mechanical engineering,2026-09-01,124.7
+United Kingdom,Mechanical engineering,2026-10-01,127.0
+United Kingdom,Mechanical engineering,2026-11-01,128.1
+United Kingdom,Mechanical engineering,2026-12-01,127.3
+United Kingdom,Nursing,2020-02-01,100.9
+United Kingdom,Nursing,2020-03-01,101.0
+United Kingdom,Nursing,2020-04-01,90.0
+United Kingdom,Nursing,2020-05-01,88.9
+United Kingdom,Nursing,2020-06-01,84.1
+United Kingdom,Nursing,2020-07-01,85.3
+United Kingdom,Nursing,2020-08-01,85.8
+United Kingdom,Nursing,2020-09-01,92.0
+United Kingdom,Nursing,2020-10-01,97.1
+United Kingdom,Nursing,2020-11-01,92.9
+United Kingdom,Nursing,2020-12-01,90.4
+United Kingdom,Nursing,2021-01-01,91.8
+United Kingdom,Nursing,2021-02-01,89.6
+United Kingdom,Nursing,2021-03-01,78.8
+United Kingdom,Nursing,2021-04-01,80.7
+United Kingdom,Nursing,2021-05-01,83.1
+United Kingdom,Nursing,2021-06-01,88.2
+United Kingdom,Nursing,2021-07-01,90.2
+United Kingdom,Nursing,2021-08-01,93.3
+United Kingdom,Nursing,2021-09-01,97.7
+United Kingdom,Nursing,2021-10-01,103.2
+United Kingdom,Nursing,2021-11-01,106.0
+United Kingdom,Nursing,2021-12-01,110.1
+United Kingdom,Nursing,2022-01-01,109.1
+United Kingdom,Nursing,2022-02-01,111.0
+United Kingdom,Nursing,2022-03-01,108.5
+United Kingdom,Nursing,2022-04-01,111.4
+United Kingdom,Nursing,2022-05-01,116.3
+United Kingdom,Nursing,2022-06-01,118.2
+United Kingdom,Nursing,2022-07-01,117.2
+United Kingdom,Nursing,2022-08-01,117.6
+United Kingdom,Nursing,2022-09-01,118.4
+United Kingdom,Nursing,2022-10-01,114.0
+United Kingdom,Nursing,2022-11-01,117.0
+United Kingdom,Nursing,2022-12-01,114.8
+United Kingdom,Nursing,2023-01-01,111.3
+United Kingdom,Nursing,2023-02-01,109.5
+United Kingdom,Nursing,2023-03-01,111.0
+United Kingdom,Nursing,2023-04-01,117.3
+United Kingdom,Nursing,2023-05-01,113.6
+United Kingdom,Nursing,2023-06-01,110.4
+United Kingdom,Nursing,2023-07-01,114.1
+United Kingdom,Nursing,2023-08-01,111.1
+United Kingdom,Nursing,2023-09-01,107.7
+United Kingdom,Nursing,2023-10-01,103.9
+United Kingdom,Nursing,2023-11-01,97.0
+United Kingdom,Nursing,2023-12-01,93.0
+United Kingdom,Nursing,2024-01-01,87.4
+United Kingdom,Nursing,2024-02-01,79.5
+United Kingdom,Nursing,2024-03-01,81.5
+United Kingdom,Nursing,2024-04-01,80.9
+United Kingdom,Nursing,2024-05-01,93.0
+United Kingdom,Nursing,2024-06-01,84.7
+United Kingdom,Nursing,2024-07-01,66.9
+United Kingdom,Nursing,2024-08-01,57.4
+United Kingdom,Nursing,2024-09-01,55.5
+United Kingdom,Nursing,2024-10-01,52.3
+United Kingdom,Nursing,2024-11-01,51.5
+United Kingdom,Nursing,2024-12-01,52.9
+United Kingdom,Nursing,2025-01-01,55.2
+United Kingdom,Nursing,2025-02-01,61.0
+United Kingdom,Nursing,2025-03-01,66.2
+United Kingdom,Nursing,2025-04-01,45.7
+United Kingdom,Nursing,2025-05-01,35.1
+United Kingdom,Nursing,2025-06-01,34.2
+United Kingdom,Nursing,2025-07-01,34.6
+United Kingdom,Nursing,2025-08-01,32.7
+United Kingdom,Nursing,2025-09-01,34.3
+United Kingdom,Nursing,2025-10-01,32.8
+United Kingdom,Nursing,2025-11-01,31.9
+United Kingdom,Nursing,2025-12-01,33.0
+United Kingdom,Nursing,2026-01-01,33.3
+United Kingdom,Nursing,2026-02-01,31.7
+United Kingdom,Nursing,2026-03-01,30.8
+United Kingdom,Nursing,2026-04-01,30.0
+United Kingdom,Nursing,2026-05-01,29.4
+United Kingdom,Nursing,2026-06-01,28.9
+United Kingdom,Nursing,2026-07-01,28.9
+United Kingdom,Nursing,2026-08-01,29.6
+United Kingdom,Nursing,2026-09-01,31.0
+United Kingdom,Nursing,2026-10-01,31.6
+United Kingdom,Nursing,2026-11-01,31.5
+United Kingdom,Nursing,2026-12-01,31.8
+United Kingdom,Project management,2020-02-01,99.3
+United Kingdom,Project management,2020-03-01,93.6
+United Kingdom,Project management,2020-04-01,50.6
+United Kingdom,Project management,2020-05-01,42.7
+United Kingdom,Project management,2020-06-01,40.8
+United Kingdom,Project management,2020-07-01,41.0
+United Kingdom,Project management,2020-08-01,43.0
+United Kingdom,Project management,2020-09-01,46.9
+United Kingdom,Project management,2020-10-01,50.9
+United Kingdom,Project management,2020-11-01,54.7
+United Kingdom,Project management,2020-12-01,63.8
+United Kingdom,Project management,2021-01-01,66.0
+United Kingdom,Project management,2021-02-01,72.9
+United Kingdom,Project management,2021-03-01,86.5
+United Kingdom,Project management,2021-04-01,100.1
+United Kingdom,Project management,2021-05-01,110.8
+United Kingdom,Project management,2021-06-01,120.2
+United Kingdom,Project management,2021-07-01,133.6
+United Kingdom,Project management,2021-08-01,142.2
+United Kingdom,Project management,2021-09-01,143.8
+United Kingdom,Project management,2021-10-01,152.3
+United Kingdom,Project management,2021-11-01,159.0
+United Kingdom,Project management,2021-12-01,165.5
+United Kingdom,Project management,2022-01-01,168.3
+United Kingdom,Project management,2022-02-01,178.6
+United Kingdom,Project management,2022-03-01,185.5
+United Kingdom,Project management,2022-04-01,182.7
+United Kingdom,Project management,2022-05-01,182.3
+United Kingdom,Project management,2022-06-01,181.1
+United Kingdom,Project management,2022-07-01,175.7
+United Kingdom,Project management,2022-08-01,173.8
+United Kingdom,Project management,2022-09-01,170.7
+United Kingdom,Project management,2022-10-01,165.9
+United Kingdom,Project management,2022-11-01,164.2
+United Kingdom,Project management,2022-12-01,156.8
+United Kingdom,Project management,2023-01-01,152.1
+United Kingdom,Project management,2023-02-01,148.0
+United Kingdom,Project management,2023-03-01,142.6
+United Kingdom,Project management,2023-04-01,137.4
+United Kingdom,Project management,2023-05-01,130.3
+United Kingdom,Project management,2023-06-01,126.9
+United Kingdom,Project management,2023-07-01,123.3
+United Kingdom,Project management,2023-08-01,118.9
+United Kingdom,Project management,2023-09-01,115.8
+United Kingdom,Project management,2023-10-01,112.8
+United Kingdom,Project management,2023-11-01,110.2
+United Kingdom,Project management,2023-12-01,106.8
+United Kingdom,Project management,2024-01-01,106.8
+United Kingdom,Project management,2024-02-01,104.3
+United Kingdom,Project management,2024-03-01,103.7
+United Kingdom,Project management,2024-04-01,102.8
+United Kingdom,Project management,2024-05-01,101.8
+United Kingdom,Project management,2024-06-01,96.6
+United Kingdom,Project management,2024-07-01,91.5
+United Kingdom,Project management,2024-08-01,90.1
+United Kingdom,Project management,2024-09-01,92.6
+United Kingdom,Project management,2024-10-01,90.4
+United Kingdom,Project management,2024-11-01,86.5
+United Kingdom,Project management,2024-12-01,85.8
+United Kingdom,Project management,2025-01-01,83.1
+United Kingdom,Project management,2025-02-01,79.7
+United Kingdom,Project management,2025-03-01,78.0
+United Kingdom,Project management,2025-04-01,75.9
+United Kingdom,Project management,2025-05-01,75.3
+United Kingdom,Project management,2025-06-01,75.7
+United Kingdom,Project management,2025-07-01,76.0
+United Kingdom,Project management,2025-08-01,75.1
+United Kingdom,Project management,2025-09-01,77.3
+United Kingdom,Project management,2025-10-01,78.9
+United Kingdom,Project management,2025-11-01,78.9
+United Kingdom,Project management,2025-12-01,80.4
+United Kingdom,Project management,2026-01-01,77.8
+United Kingdom,Project management,2026-02-01,76.7
+United Kingdom,Project management,2026-03-01,78.9
+United Kingdom,Project management,2026-04-01,78.2
+United Kingdom,Project management,2026-05-01,80.8
+United Kingdom,Project management,2026-06-01,76.4
+United Kingdom,Project management,2026-07-01,77.9
+United Kingdom,Project management,2026-08-01,79.4
+United Kingdom,Project management,2026-09-01,78.8
+United Kingdom,Project management,2026-10-01,77.6
+United Kingdom,Project management,2026-11-01,74.9
+United Kingdom,Project management,2026-12-01,75.4
+United Kingdom,Software,2020-02-01,100.8
+United Kingdom,Software,2020-03-01,95.0
+United Kingdom,Software,2020-04-01,63.5
+United Kingdom,Software,2020-05-01,51.5
+United Kingdom,Software,2020-06-01,49.5
+United Kingdom,Software,2020-07-01,51.4
+United Kingdom,Software,2020-08-01,54.4
+United Kingdom,Software,2020-09-01,57.5
+United Kingdom,Software,2020-10-01,62.8
+United Kingdom,Software,2020-11-01,69.1
+United Kingdom,Software,2020-12-01,77.8
+United Kingdom,Software,2021-01-01,81.9
+United Kingdom,Software,2021-02-01,88.9
+United Kingdom,Software,2021-03-01,97.3
+United Kingdom,Software,2021-04-01,107.0
+United Kingdom,Software,2021-05-01,115.3
+United Kingdom,Software,2021-06-01,121.4
+United Kingdom,Software,2021-07-01,129.5
+United Kingdom,Software,2021-08-01,135.4
+United Kingdom,Software,2021-09-01,142.2
+United Kingdom,Software,2021-10-01,149.3
+United Kingdom,Software,2021-11-01,155.4
+United Kingdom,Software,2021-12-01,160.8
+United Kingdom,Software,2022-01-01,164.1
+United Kingdom,Software,2022-02-01,172.1
+United Kingdom,Software,2022-03-01,176.3
+United Kingdom,Software,2022-04-01,178.2
+United Kingdom,Software,2022-05-01,176.8
+United Kingdom,Software,2022-06-01,170.7
+United Kingdom,Software,2022-07-01,166.4
+United Kingdom,Software,2022-08-01,161.8
+United Kingdom,Software,2022-09-01,155.1
+United Kingdom,Software,2022-10-01,146.0
+United Kingdom,Software,2022-11-01,137.3
+United Kingdom,Software,2022-12-01,127.6
+United Kingdom,Software,2023-01-01,121.9
+United Kingdom,Software,2023-02-01,114.5
+United Kingdom,Software,2023-03-01,107.2
+United Kingdom,Software,2023-04-01,103.7
+United Kingdom,Software,2023-05-01,96.3
+United Kingdom,Software,2023-06-01,86.9
+United Kingdom,Software,2023-07-01,82.3
+United Kingdom,Software,2023-08-01,79.3
+United Kingdom,Software,2023-09-01,79.6
+United Kingdom,Software,2023-10-01,77.5
+United Kingdom,Software,2023-11-01,74.1
+United Kingdom,Software,2023-12-01,72.9
+United Kingdom,Software,2024-01-01,71.0
+United Kingdom,Software,2024-02-01,67.7
+United Kingdom,Software,2024-03-01,68.9
+United Kingdom,Software,2024-04-01,66.8
+United Kingdom,Software,2024-05-01,65.2
+United Kingdom,Software,2024-06-01,61.0
+United Kingdom,Software,2024-07-01,60.0
+United Kingdom,Software,2024-08-01,56.7
+United Kingdom,Software,2024-09-01,58.5
+United Kingdom,Software,2024-10-01,56.9
+United Kingdom,Software,2024-11-01,57.3
+United Kingdom,Software,2024-12-01,57.8
+United Kingdom,Software,2025-01-01,57.8
+United Kingdom,Software,2025-02-01,55.6
+United Kingdom,Software,2025-03-01,54.3
+United Kingdom,Software,2025-04-01,54.6
+United Kingdom,Software,2025-05-01,54.7
+United Kingdom,Software,2025-06-01,59.3
+United Kingdom,Software,2025-07-01,59.8
+United Kingdom,Software,2025-08-01,60.3
+United Kingdom,Software,2025-09-01,59.2
+United Kingdom,Software,2025-10-01,59.5
+United Kingdom,Software,2025-11-01,60.5
+United Kingdom,Software,2025-12-01,63.5
+United Kingdom,Software,2026-01-01,63.9
+United Kingdom,Software,2026-02-01,64.9
+United Kingdom,Software,2026-03-01,64.5
+United Kingdom,Software,2026-04-01,63.6
+United Kingdom,Software,2026-05-01,63.5
+United Kingdom,Software,2026-06-01,60.5
+United Kingdom,Software,2026-07-01,60.9
+United Kingdom,Software,2026-08-01,60.5
+United Kingdom,Software,2026-09-01,62.9
+United Kingdom,Software,2026-10-01,61.5
+United Kingdom,Software,2026-11-01,61.2
+United Kingdom,Software,2026-12-01,61.5
+United States,Accounting,2020-02-01,101.1
+United States,Accounting,2020-03-01,94.6
+United States,Accounting,2020-04-01,61.0
+United States,Accounting,2020-05-01,60.1
+United States,Accounting,2020-06-01,64.9
+United States,Accounting,2020-07-01,69.6
+United States,Accounting,2020-08-01,73.2
+United States,Accounting,2020-09-01,79.0
+United States,Accounting,2020-10-01,89.3
+United States,Accounting,2020-11-01,105.1
+United States,Accounting,2020-12-01,116.1
+United States,Accounting,2021-01-01,101.7
+United States,Accounting,2021-02-01,104.3
+United States,Accounting,2021-03-01,113.8
+United States,Accounting,2021-04-01,122.3
+United States,Accounting,2021-05-01,129.5
+United States,Accounting,2021-06-01,137.4
+United States,Accounting,2021-07-01,144.2
+United States,Accounting,2021-08-01,156.7
+United States,Accounting,2021-09-01,167.0
+United States,Accounting,2021-10-01,179.2
+United States,Accounting,2021-11-01,192.7
+United States,Accounting,2021-12-01,197.0
+United States,Accounting,2022-01-01,189.7
+United States,Accounting,2022-02-01,201.2
+United States,Accounting,2022-03-01,209.3
+United States,Accounting,2022-04-01,203.0
+United States,Accounting,2022-05-01,201.8
+United States,Accounting,2022-06-01,201.1
+United States,Accounting,2022-07-01,201.6
+United States,Accounting,2022-08-01,207.7
+United States,Accounting,2022-09-01,199.9
+United States,Accounting,2022-10-01,196.3
+United States,Accounting,2022-11-01,193.0
+United States,Accounting,2022-12-01,188.6
+United States,Accounting,2023-01-01,180.5
+United States,Accounting,2023-02-01,174.2
+United States,Accounting,2023-03-01,159.8
+United States,Accounting,2023-04-01,152.2
+United States,Accounting,2023-05-01,150.2
+United States,Accounting,2023-06-01,146.1
+United States,Accounting,2023-07-01,151.2
+United States,Accounting,2023-08-01,154.6
+United States,Accounting,2023-09-01,149.4
+United States,Accounting,2023-10-01,147.1
+United States,Accounting,2023-11-01,146.2
+United States,Accounting,2023-12-01,143.4
+United States,Accounting,2024-01-01,141.0
+United States,Accounting,2024-02-01,138.0
+United States,Accounting,2024-03-01,130.7
+United States,Accounting,2024-04-01,119.0
+United States,Accounting,2024-05-01,119.0
+United States,Accounting,2024-06-01,118.4
+United States,Accounting,2024-07-01,119.6
+United States,Accounting,2024-08-01,125.2
+United States,Accounting,2024-09-01,132.5
+United States,Accounting,2024-10-01,128.6
+United States,Accounting,2024-11-01,128.8
+United States,Accounting,2024-12-01,128.6
+United States,Accounting,2025-01-01,126.1
+United States,Accounting,2025-02-01,121.7
+United States,Accounting,2025-03-01,121.3
+United States,Accounting,2025-04-01,97.0
+United States,Accounting,2025-05-01,98.8
+United States,Accounting,2025-06-01,101.6
+United States,Accounting,2025-07-01,106.0
+United States,Accounting,2025-08-01,112.9
+United States,Accounting,2025-09-01,110.3
+United States,Accounting,2025-10-01,111.0
+United States,Accounting,2025-11-01,109.8
+United States,Accounting,2025-12-01,111.4
+United States,Accounting,2026-01-01,112.9
+United States,Accounting,2026-02-01,116.5
+United States,Accounting,2026-03-01,118.2
+United States,Accounting,2026-04-01,100.6
+United States,Accounting,2026-05-01,97.7
+United States,Accounting,2026-06-01,93.9
+United States,Accounting,2026-07-01,94.3
+United States,Accounting,2026-08-01,94.0
+United States,Accounting,2026-09-01,104.6
+United States,Accounting,2026-10-01,108.0
+United States,Accounting,2026-11-01,108.0
+United States,Accounting,2026-12-01,107.6
+United States,Data,2020-02-01,99.8
+United States,Data,2020-03-01,96.4
+United States,Data,2020-04-01,69.6
+United States,Data,2020-05-01,57.7
+United States,Data,2020-06-01,56.8
+United States,Data,2020-07-01,60.3
+United States,Data,2020-08-01,61.6
+United States,Data,2020-09-01,65.3
+United States,Data,2020-10-01,70.0
+United States,Data,2020-11-01,76.9
+United States,Data,2020-12-01,82.8
+United States,Data,2021-01-01,85.4
+United States,Data,2021-02-01,93.2
+United States,Data,2021-03-01,102.2
+United States,Data,2021-04-01,110.1
+United States,Data,2021-05-01,117.9
+United States,Data,2021-06-01,124.0
+United States,Data,2021-07-01,132.2
+United States,Data,2021-08-01,140.6
+United States,Data,2021-09-01,152.7
+United States,Data,2021-10-01,160.6
+United States,Data,2021-11-01,174.5
+United States,Data,2021-12-01,188.3
+United States,Data,2022-01-01,188.0
+United States,Data,2022-02-01,195.8
+United States,Data,2022-03-01,200.3
+United States,Data,2022-04-01,199.1
+United States,Data,2022-05-01,197.8
+United States,Data,2022-06-01,189.9
+United States,Data,2022-07-01,181.8
+United States,Data,2022-08-01,170.0
+United States,Data,2022-09-01,160.0
+United States,Data,2022-10-01,150.6
+United States,Data,2022-11-01,141.8
+United States,Data,2022-12-01,132.5
+United States,Data,2023-01-01,125.1
+United States,Data,2023-02-01,117.2
+United States,Data,2023-03-01,106.6
+United States,Data,2023-04-01,100.0
+United States,Data,2023-05-01,94.0
+United States,Data,2023-06-01,87.2
+United States,Data,2023-07-01,83.7
+United States,Data,2023-08-01,80.6
+United States,Data,2023-09-01,79.0
+United States,Data,2023-10-01,76.3
+United States,Data,2023-11-01,74.1
+United States,Data,2023-12-01,73.9
+United States,Data,2024-01-01,74.0
+United States,Data,2024-02-01,71.9
+United States,Data,2024-03-01,70.6
+United States,Data,2024-04-01,70.2
+United States,Data,2024-05-01,70.5
+United States,Data,2024-06-01,70.5
+United States,Data,2024-07-01,69.9
+United States,Data,2024-08-01,68.3
+United States,Data,2024-09-01,69.5
+United States,Data,2024-10-01,69.4
+United States,Data,2024-11-01,68.5
+United States,Data,2024-12-01,67.9
+United States,Data,2025-01-01,67.1
+United States,Data,2025-02-01,65.7
+United States,Data,2025-03-01,63.6
+United States,Data,2025-04-01,63.5
+United States,Data,2025-05-01,61.0
+United States,Data,2025-06-01,62.5
+United States,Data,2025-07-01,61.5
+United States,Data,2025-08-01,61.3
+United States,Data,2025-09-01,59.2
+United States,Data,2025-10-01,59.1
+United States,Data,2025-11-01,59.8
+United States,Data,2025-12-01,59.1
+United States,Data,2026-01-01,59.3
+United States,Data,2026-02-01,61.5
+United States,Data,2026-03-01,62.2
+United States,Data,2026-04-01,62.9
+United States,Data,2026-05-01,62.6
+United States,Data,2026-06-01,61.6
+United States,Data,2026-07-01,62.3
+United States,Data,2026-08-01,60.6
+United States,Data,2026-09-01,61.8
+United States,Data,2026-10-01,63.4
+United States,Data,2026-11-01,62.5
+United States,Data,2026-12-01,62.7
+United States,Electrical engineering,2020-02-01,99.8
+United States,Electrical engineering,2020-03-01,95.6
+United States,Electrical engineering,2020-04-01,73.9
+United States,Electrical engineering,2020-05-01,66.6
+United States,Electrical engineering,2020-06-01,67.7
+United States,Electrical engineering,2020-07-01,70.2
+United States,Electrical engineering,2020-08-01,70.3
+United States,Electrical engineering,2020-09-01,71.5
+United States,Electrical engineering,2020-10-01,74.4
+United States,Electrical engineering,2020-11-01,79.0
+United States,Electrical engineering,2020-12-01,85.1
+United States,Electrical engineering,2021-01-01,89.8
+United States,Electrical engineering,2021-02-01,94.4
+United States,Electrical engineering,2021-03-01,101.7
+United States,Electrical engineering,2021-04-01,108.6
+United States,Electrical engineering,2021-05-01,115.3
+United States,Electrical engineering,2021-06-01,120.8
+United States,Electrical engineering,2021-07-01,124.9
+United States,Electrical engineering,2021-08-01,129.6
+United States,Electrical engineering,2021-09-01,139.2
+United States,Electrical engineering,2021-10-01,145.3
+United States,Electrical engineering,2021-11-01,155.5
+United States,Electrical engineering,2021-12-01,162.4
+United States,Electrical engineering,2022-01-01,160.2
+United States,Electrical engineering,2022-02-01,167.2
+United States,Electrical engineering,2022-03-01,175.3
+United States,Electrical engineering,2022-04-01,178.3
+United States,Electrical engineering,2022-05-01,182.3
+United States,Electrical engineering,2022-06-01,185.0
+United States,Electrical engineering,2022-07-01,184.6
+United States,Electrical engineering,2022-08-01,179.2
+United States,Electrical engineering,2022-09-01,176.8
+United States,Electrical engineering,2022-10-01,176.1
+United States,Electrical engineering,2022-11-01,175.9
+United States,Electrical engineering,2022-12-01,174.5
+United States,Electrical engineering,2023-01-01,169.9
+United States,Electrical engineering,2023-02-01,167.0
+United States,Electrical engineering,2023-03-01,164.1
+United States,Electrical engineering,2023-04-01,162.3
+United States,Electrical engineering,2023-05-01,161.5
+United States,Electrical engineering,2023-06-01,158.3
+United States,Electrical engineering,2023-07-01,156.8
+United States,Electrical engineering,2023-08-01,156.3
+United States,Electrical engineering,2023-09-01,154.8
+United States,Electrical engineering,2023-10-01,154.6
+United States,Electrical engineering,2023-11-01,150.5
+United States,Electrical engineering,2023-12-01,146.7
+United States,Electrical engineering,2024-01-01,144.9
+United States,Electrical engineering,2024-02-01,143.6
+United States,Electrical engineering,2024-03-01,138.9
+United States,Electrical engineering,2024-04-01,137.7
+United States,Electrical engineering,2024-05-01,133.4
+United States,Electrical engineering,2024-06-01,130.0
+United States,Electrical engineering,2024-07-01,127.4
+United States,Electrical engineering,2024-08-01,126.2
+United States,Electrical engineering,2024-09-01,125.9
+United States,Electrical engineering,2024-10-01,122.5
+United States,Electrical engineering,2024-11-01,119.0
+United States,Electrical engineering,2024-12-01,119.4
+United States,Electrical engineering,2025-01-01,119.0
+United States,Electrical engineering,2025-02-01,119.3
+United States,Electrical engineering,2025-03-01,118.9
+United States,Electrical engineering,2025-04-01,117.6
+United States,Electrical engineering,2025-05-01,115.8
+United States,Electrical engineering,2025-06-01,117.9
+United States,Electrical engineering,2025-07-01,119.0
+United States,Electrical engineering,2025-08-01,120.0
+United States,Electrical engineering,2025-09-01,118.7
+United States,Electrical engineering,2025-10-01,115.3
+United States,Electrical engineering,2025-11-01,116.5
+United States,Electrical engineering,2025-12-01,120.2
+United States,Electrical engineering,2026-01-01,122.6
+United States,Electrical engineering,2026-02-01,127.1
+United States,Electrical engineering,2026-03-01,129.6
+United States,Electrical engineering,2026-04-01,127.9
+United States,Electrical engineering,2026-05-01,132.1
+United States,Electrical engineering,2026-06-01,133.3
+United States,Electrical engineering,2026-07-01,139.5
+United States,Electrical engineering,2026-08-01,141.5
+United States,Electrical engineering,2026-09-01,148.3
+United States,Electrical engineering,2026-10-01,155.0
+United States,Electrical engineering,2026-11-01,160.2
+United States,Electrical engineering,2026-12-01,163.3
+United States,IT support and servers,2020-02-01,99.0
+United States,IT support and servers,2020-03-01,95.0
+United States,IT support and servers,2020-04-01,73.2
+United States,IT support and servers,2020-05-01,66.3
+United States,IT support and servers,2020-06-01,67.6
+United States,IT support and servers,2020-07-01,71.0
+United States,IT support and servers,2020-08-01,73.1
+United States,IT support and servers,2020-09-01,75.4
+United States,IT support and servers,2020-10-01,78.1
+United States,IT support and servers,2020-11-01,80.9
+United States,IT support and servers,2020-12-01,83.5
+United States,IT support and servers,2021-01-01,85.2
+United States,IT support and servers,2021-02-01,90.2
+United States,IT support and servers,2021-03-01,96.7
+United States,IT support and servers,2021-04-01,102.8
+United States,IT support and servers,2021-05-01,109.9
+United States,IT support and servers,2021-06-01,115.4
+United States,IT support and servers,2021-07-01,121.7
+United States,IT support and servers,2021-08-01,127.5
+United States,IT support and servers,2021-09-01,134.6
+United States,IT support and servers,2021-10-01,140.2
+United States,IT support and servers,2021-11-01,146.1
+United States,IT support and servers,2021-12-01,152.6
+United States,IT support and servers,2022-01-01,151.0
+United States,IT support and servers,2022-02-01,155.0
+United States,IT support and servers,2022-03-01,156.6
+United States,IT support and servers,2022-04-01,157.4
+United States,IT support and servers,2022-05-01,158.1
+United States,IT support and servers,2022-06-01,158.0
+United States,IT support and servers,2022-07-01,153.7
+United States,IT support and servers,2022-08-01,148.2
+United States,IT support and servers,2022-09-01,143.1
+United States,IT support and servers,2022-10-01,137.6
+United States,IT support and servers,2022-11-01,133.0
+United States,IT support and servers,2022-12-01,128.2
+United States,IT support and servers,2023-01-01,122.2
+United States,IT support and servers,2023-02-01,115.1
+United States,IT support and servers,2023-03-01,111.7
+United States,IT support and servers,2023-04-01,110.8
+United States,IT support and servers,2023-05-01,106.7
+United States,IT support and servers,2023-06-01,100.1
+United States,IT support and servers,2023-07-01,96.3
+United States,IT support and servers,2023-08-01,94.0
+United States,IT support and servers,2023-09-01,91.3
+United States,IT support and servers,2023-10-01,88.1
+United States,IT support and servers,2023-11-01,86.7
+United States,IT support and servers,2023-12-01,85.7
+United States,IT support and servers,2024-01-01,85.1
+United States,IT support and servers,2024-02-01,84.1
+United States,IT support and servers,2024-03-01,84.0
+United States,IT support and servers,2024-04-01,82.3
+United States,IT support and servers,2024-05-01,80.1
+United States,IT support and servers,2024-06-01,79.0
+United States,IT support and servers,2024-07-01,78.4
+United States,IT support and servers,2024-08-01,77.0
+United States,IT support and servers,2024-09-01,76.0
+United States,IT support and servers,2024-10-01,74.3
+United States,IT support and servers,2024-11-01,74.0
+United States,IT support and servers,2024-12-01,74.1
+United States,IT support and servers,2025-01-01,74.9
+United States,IT support and servers,2025-02-01,72.8
+United States,IT support and servers,2025-03-01,71.1
+United States,IT support and servers,2025-04-01,70.2
+United States,IT support and servers,2025-05-01,68.7
+United States,IT support and servers,2025-06-01,68.8
+United States,IT support and servers,2025-07-01,66.9
+United States,IT support and servers,2025-08-01,67.9
+United States,IT support and servers,2025-09-01,65.6
+United States,IT support and servers,2025-10-01,64.8
+United States,IT support and servers,2025-11-01,64.2
+United States,IT support and servers,2025-12-01,64.4
+United States,IT support and servers,2026-01-01,65.0
+United States,IT support and servers,2026-02-01,67.2
+United States,IT support and servers,2026-03-01,70.5
+United States,IT support and servers,2026-04-01,70.3
+United States,IT support and servers,2026-05-01,70.8
+United States,IT support and servers,2026-06-01,70.3
+United States,IT support and servers,2026-07-01,71.5
+United States,IT support and servers,2026-08-01,71.4
+United States,IT support and servers,2026-09-01,70.5
+United States,IT support and servers,2026-10-01,70.2
+United States,IT support and servers,2026-11-01,71.4
+United States,IT support and servers,2026-12-01,72.9
+United States,IT systems,2020-02-01,98.7
+United States,IT systems,2020-03-01,95.1
+United States,IT systems,2020-04-01,70.2
+United States,IT systems,2020-05-01,58.6
+United States,IT systems,2020-06-01,59.0
+United States,IT systems,2020-07-01,62.8
+United States,IT systems,2020-08-01,65.0
+United States,IT systems,2020-09-01,67.9
+United States,IT systems,2020-10-01,70.8
+United States,IT systems,2020-11-01,75.9
+United States,IT systems,2020-12-01,79.9
+United States,IT systems,2021-01-01,82.9
+United States,IT systems,2021-02-01,92.1
+United States,IT systems,2021-03-01,99.7
+United States,IT systems,2021-04-01,105.8
+United States,IT systems,2021-05-01,113.0
+United States,IT systems,2021-06-01,119.5
+United States,IT systems,2021-07-01,127.1
+United States,IT systems,2021-08-01,137.3
+United States,IT systems,2021-09-01,151.7
+United States,IT systems,2021-10-01,158.2
+United States,IT systems,2021-11-01,170.2
+United States,IT systems,2021-12-01,183.0
+United States,IT systems,2022-01-01,177.8
+United States,IT systems,2022-02-01,187.3
+United States,IT systems,2022-03-01,192.8
+United States,IT systems,2022-04-01,195.7
+United States,IT systems,2022-05-01,195.0
+United States,IT systems,2022-06-01,186.8
+United States,IT systems,2022-07-01,174.6
+United States,IT systems,2022-08-01,162.5
+United States,IT systems,2022-09-01,154.9
+United States,IT systems,2022-10-01,145.9
+United States,IT systems,2022-11-01,137.3
+United States,IT systems,2022-12-01,127.7
+United States,IT systems,2023-01-01,120.6
+United States,IT systems,2023-02-01,114.3
+United States,IT systems,2023-03-01,108.4
+United States,IT systems,2023-04-01,104.9
+United States,IT systems,2023-05-01,98.3
+United States,IT systems,2023-06-01,90.9
+United States,IT systems,2023-07-01,88.7
+United States,IT systems,2023-08-01,86.4
+United States,IT systems,2023-09-01,87.6
+United States,IT systems,2023-10-01,86.1
+United States,IT systems,2023-11-01,83.3
+United States,IT systems,2023-12-01,82.0
+United States,IT systems,2024-01-01,81.0
+United States,IT systems,2024-02-01,79.3
+United States,IT systems,2024-03-01,79.0
+United States,IT systems,2024-04-01,79.8
+United States,IT systems,2024-05-01,78.9
+United States,IT systems,2024-06-01,79.9
+United States,IT systems,2024-07-01,78.5
+United States,IT systems,2024-08-01,78.4
+United States,IT systems,2024-09-01,78.2
+United States,IT systems,2024-10-01,76.8
+United States,IT systems,2024-11-01,79.3
+United States,IT systems,2024-12-01,81.6
+United States,IT systems,2025-01-01,80.3
+United States,IT systems,2025-02-01,74.7
+United States,IT systems,2025-03-01,70.8
+United States,IT systems,2025-04-01,70.9
+United States,IT systems,2025-05-01,68.1
+United States,IT systems,2025-06-01,68.8
+United States,IT systems,2025-07-01,70.3
+United States,IT systems,2025-08-01,70.1
+United States,IT systems,2025-09-01,70.3
+United States,IT systems,2025-10-01,69.4
+United States,IT systems,2025-11-01,68.8
+United States,IT systems,2025-12-01,69.7
+United States,IT systems,2026-01-01,68.3
+United States,IT systems,2026-02-01,71.3
+United States,IT systems,2026-03-01,72.3
+United States,IT systems,2026-04-01,72.7
+United States,IT systems,2026-05-01,72.6
+United States,IT systems,2026-06-01,69.9
+United States,IT systems,2026-07-01,72.3
+United States,IT systems,2026-08-01,73.0
+United States,IT systems,2026-09-01,75.6
+United States,IT systems,2026-10-01,77.6
+United States,IT systems,2026-11-01,78.7
+United States,IT systems,2026-12-01,79.3
+United States,Marketing,2020-02-01,100.6
+United States,Marketing,2020-03-01,93.7
+United States,Marketing,2020-04-01,53.3
+United States,Marketing,2020-05-01,44.7
+United States,Marketing,2020-06-01,47.6
+United States,Marketing,2020-07-01,53.1
+United States,Marketing,2020-08-01,58.3
+United States,Marketing,2020-09-01,65.6
+United States,Marketing,2020-10-01,72.2
+United States,Marketing,2020-11-01,79.2
+United States,Marketing,2020-12-01,85.2
+United States,Marketing,2021-01-01,89.5
+United States,Marketing,2021-02-01,97.3
+United States,Marketing,2021-03-01,107.4
+United States,Marketing,2021-04-01,119.6
+United States,Marketing,2021-05-01,130.7
+United States,Marketing,2021-06-01,139.0
+United States,Marketing,2021-07-01,145.0
+United States,Marketing,2021-08-01,150.1
+United States,Marketing,2021-09-01,157.2
+United States,Marketing,2021-10-01,164.9
+United States,Marketing,2021-11-01,172.4
+United States,Marketing,2021-12-01,176.1
+United States,Marketing,2022-01-01,175.8
+United States,Marketing,2022-02-01,183.6
+United States,Marketing,2022-03-01,184.6
+United States,Marketing,2022-04-01,179.7
+United States,Marketing,2022-05-01,175.5
+United States,Marketing,2022-06-01,166.7
+United States,Marketing,2022-07-01,155.9
+United States,Marketing,2022-08-01,146.2
+United States,Marketing,2022-09-01,138.8
+United States,Marketing,2022-10-01,131.4
+United States,Marketing,2022-11-01,125.1
+United States,Marketing,2022-12-01,118.2
+United States,Marketing,2023-01-01,112.7
+United States,Marketing,2023-02-01,105.7
+United States,Marketing,2023-03-01,100.3
+United States,Marketing,2023-04-01,99.7
+United States,Marketing,2023-05-01,96.5
+United States,Marketing,2023-06-01,91.8
+United States,Marketing,2023-07-01,88.7
+United States,Marketing,2023-08-01,88.3
+United States,Marketing,2023-09-01,87.4
+United States,Marketing,2023-10-01,86.2
+United States,Marketing,2023-11-01,85.2
+United States,Marketing,2023-12-01,84.2
+United States,Marketing,2024-01-01,83.1
+United States,Marketing,2024-02-01,81.1
+United States,Marketing,2024-03-01,81.0
+United States,Marketing,2024-04-01,81.2
+United States,Marketing,2024-05-01,80.6
+United States,Marketing,2024-06-01,79.8
+United States,Marketing,2024-07-01,79.7
+United States,Marketing,2024-08-01,79.3
+United States,Marketing,2024-09-01,80.9
+United States,Marketing,2024-10-01,78.4
+United States,Marketing,2024-11-01,77.9
+United States,Marketing,2024-12-01,79.2
+United States,Marketing,2025-01-01,82.1
+United States,Marketing,2025-02-01,79.8
+United States,Marketing,2025-03-01,77.4
+United States,Marketing,2025-04-01,75.7
+United States,Marketing,2025-05-01,74.6
+United States,Marketing,2025-06-01,75.0
+United States,Marketing,2025-07-01,74.8
+United States,Marketing,2025-08-01,77.3
+United States,Marketing,2025-09-01,77.7
+United States,Marketing,2025-10-01,77.9
+United States,Marketing,2025-11-01,78.5
+United States,Marketing,2025-12-01,79.6
+United States,Marketing,2026-01-01,79.4
+United States,Marketing,2026-02-01,76.8
+United States,Marketing,2026-03-01,75.6
+United States,Marketing,2026-04-01,76.1
+United States,Marketing,2026-05-01,77.7
+United States,Marketing,2026-06-01,75.9
+United States,Marketing,2026-07-01,76.6
+United States,Marketing,2026-08-01,78.3
+United States,Marketing,2026-09-01,78.4
+United States,Marketing,2026-10-01,78.3
+United States,Marketing,2026-11-01,79.6
+United States,Marketing,2026-12-01,80.0
+United States,Mechanical engineering,2020-02-01,100.7
+United States,Mechanical engineering,2020-03-01,95.1
+United States,Mechanical engineering,2020-04-01,73.1
+United States,Mechanical engineering,2020-05-01,65.7
+United States,Mechanical engineering,2020-06-01,67.1
+United States,Mechanical engineering,2020-07-01,71.6
+United States,Mechanical engineering,2020-08-01,72.2
+United States,Mechanical engineering,2020-09-01,72.8
+United States,Mechanical engineering,2020-10-01,73.4
+United States,Mechanical engineering,2020-11-01,79.4
+United States,Mechanical engineering,2020-12-01,85.0
+United States,Mechanical engineering,2021-01-01,90.2
+United States,Mechanical engineering,2021-02-01,96.3
+United States,Mechanical engineering,2021-03-01,103.8
+United States,Mechanical engineering,2021-04-01,111.7
+United States,Mechanical engineering,2021-05-01,118.5
+United States,Mechanical engineering,2021-06-01,125.0
+United States,Mechanical engineering,2021-07-01,132.2
+United States,Mechanical engineering,2021-08-01,136.3
+United States,Mechanical engineering,2021-09-01,142.8
+United States,Mechanical engineering,2021-10-01,148.7
+United States,Mechanical engineering,2021-11-01,157.3
+United States,Mechanical engineering,2021-12-01,161.5
+United States,Mechanical engineering,2022-01-01,163.3
+United States,Mechanical engineering,2022-02-01,169.5
+United States,Mechanical engineering,2022-03-01,176.9
+United States,Mechanical engineering,2022-04-01,181.8
+United States,Mechanical engineering,2022-05-01,187.3
+United States,Mechanical engineering,2022-06-01,188.0
+United States,Mechanical engineering,2022-07-01,187.3
+United States,Mechanical engineering,2022-08-01,181.2
+United States,Mechanical engineering,2022-09-01,177.9
+United States,Mechanical engineering,2022-10-01,180.2
+United States,Mechanical engineering,2022-11-01,179.1
+United States,Mechanical engineering,2022-12-01,172.9
+United States,Mechanical engineering,2023-01-01,166.1
+United States,Mechanical engineering,2023-02-01,161.3
+United States,Mechanical engineering,2023-03-01,158.9
+United States,Mechanical engineering,2023-04-01,158.8
+United States,Mechanical engineering,2023-05-01,156.3
+United States,Mechanical engineering,2023-06-01,153.3
+United States,Mechanical engineering,2023-07-01,151.2
+United States,Mechanical engineering,2023-08-01,153.5
+United States,Mechanical engineering,2023-09-01,152.5
+United States,Mechanical engineering,2023-10-01,150.6
+United States,Mechanical engineering,2023-11-01,147.2
+United States,Mechanical engineering,2023-12-01,145.9
+United States,Mechanical engineering,2024-01-01,147.7
+United States,Mechanical engineering,2024-02-01,145.2
+United States,Mechanical engineering,2024-03-01,141.9
+United States,Mechanical engineering,2024-04-01,138.7
+United States,Mechanical engineering,2024-05-01,134.7
+United States,Mechanical engineering,2024-06-01,131.6
+United States,Mechanical engineering,2024-07-01,127.8
+United States,Mechanical engineering,2024-08-01,125.2
+United States,Mechanical engineering,2024-09-01,126.2
+United States,Mechanical engineering,2024-10-01,124.7
+United States,Mechanical engineering,2024-11-01,122.6
+United States,Mechanical engineering,2024-12-01,120.8
+United States,Mechanical engineering,2025-01-01,120.5
+United States,Mechanical engineering,2025-02-01,118.6
+United States,Mechanical engineering,2025-03-01,115.1
+United States,Mechanical engineering,2025-04-01,115.0
+United States,Mechanical engineering,2025-05-01,113.6
+United States,Mechanical engineering,2025-06-01,115.2
+United States,Mechanical engineering,2025-07-01,117.0
+United States,Mechanical engineering,2025-08-01,119.6
+United States,Mechanical engineering,2025-09-01,118.9
+United States,Mechanical engineering,2025-10-01,118.1
+United States,Mechanical engineering,2025-11-01,119.9
+United States,Mechanical engineering,2025-12-01,122.8
+United States,Mechanical engineering,2026-01-01,124.7
+United States,Mechanical engineering,2026-02-01,129.0
+United States,Mechanical engineering,2026-03-01,133.7
+United States,Mechanical engineering,2026-04-01,139.4
+United States,Mechanical engineering,2026-05-01,146.0
+United States,Mechanical engineering,2026-06-01,147.2
+United States,Mechanical engineering,2026-07-01,152.9
+United States,Mechanical engineering,2026-08-01,156.9
+United States,Mechanical engineering,2026-09-01,165.0
+United States,Mechanical engineering,2026-10-01,171.7
+United States,Mechanical engineering,2026-11-01,175.7
+United States,Mechanical engineering,2026-12-01,178.2
+United States,Nursing,2020-02-01,99.8
+United States,Nursing,2020-03-01,98.7
+United States,Nursing,2020-04-01,83.3
+United States,Nursing,2020-05-01,75.9
+United States,Nursing,2020-06-01,77.4
+United States,Nursing,2020-07-01,85.6
+United States,Nursing,2020-08-01,94.1
+United States,Nursing,2020-09-01,99.3
+United States,Nursing,2020-10-01,106.9
+United States,Nursing,2020-11-01,111.5
+United States,Nursing,2020-12-01,115.4
+United States,Nursing,2021-01-01,119.7
+United States,Nursing,2021-02-01,122.5
+United States,Nursing,2021-03-01,123.3
+United States,Nursing,2021-04-01,128.1
+United States,Nursing,2021-05-01,133.7
+United States,Nursing,2021-06-01,137.3
+United States,Nursing,2021-07-01,140.7
+United States,Nursing,2021-08-01,144.6
+United States,Nursing,2021-09-01,153.2
+United States,Nursing,2021-10-01,161.1
+United States,Nursing,2021-11-01,165.1
+United States,Nursing,2021-12-01,171.2
+United States,Nursing,2022-01-01,175.7
+United States,Nursing,2022-02-01,174.7
+United States,Nursing,2022-03-01,173.9
+United States,Nursing,2022-04-01,170.5
+United States,Nursing,2022-05-01,168.8
+United States,Nursing,2022-06-01,169.6
+United States,Nursing,2022-07-01,168.8
+United States,Nursing,2022-08-01,169.0
+United States,Nursing,2022-09-01,168.0
+United States,Nursing,2022-10-01,167.6
+United States,Nursing,2022-11-01,168.5
+United States,Nursing,2022-12-01,170.0
+United States,Nursing,2023-01-01,169.0
+United States,Nursing,2023-02-01,165.8
+United States,Nursing,2023-03-01,163.2
+United States,Nursing,2023-04-01,161.4
+United States,Nursing,2023-05-01,158.3
+United States,Nursing,2023-06-01,157.5
+United States,Nursing,2023-07-01,156.4
+United States,Nursing,2023-08-01,154.4
+United States,Nursing,2023-09-01,153.1
+United States,Nursing,2023-10-01,151.6
+United States,Nursing,2023-11-01,148.3
+United States,Nursing,2023-12-01,142.3
+United States,Nursing,2024-01-01,137.3
+United States,Nursing,2024-02-01,134.9
+United States,Nursing,2024-03-01,134.5
+United States,Nursing,2024-04-01,131.6
+United States,Nursing,2024-05-01,129.9
+United States,Nursing,2024-06-01,129.4
+United States,Nursing,2024-07-01,127.6
+United States,Nursing,2024-08-01,124.8
+United States,Nursing,2024-09-01,123.5
+United States,Nursing,2024-10-01,121.8
+United States,Nursing,2024-11-01,119.2
+United States,Nursing,2024-12-01,120.0
+United States,Nursing,2025-01-01,119.6
+United States,Nursing,2025-02-01,118.6
+United States,Nursing,2025-03-01,117.2
+United States,Nursing,2025-04-01,116.6
+United States,Nursing,2025-05-01,116.7
+United States,Nursing,2025-06-01,115.6
+United States,Nursing,2025-07-01,115.3
+United States,Nursing,2025-08-01,115.4
+United States,Nursing,2025-09-01,114.3
+United States,Nursing,2025-10-01,112.6
+United States,Nursing,2025-11-01,110.9
+United States,Nursing,2025-12-01,110.2
+United States,Nursing,2026-01-01,109.1
+United States,Nursing,2026-02-01,109.1
+United States,Nursing,2026-03-01,106.3
+United States,Nursing,2026-04-01,105.4
+United States,Nursing,2026-05-01,103.0
+United States,Nursing,2026-06-01,102.8
+United States,Nursing,2026-07-01,103.8
+United States,Nursing,2026-08-01,105.4
+United States,Nursing,2026-09-01,109.2
+United States,Nursing,2026-10-01,112.6
+United States,Nursing,2026-11-01,112.6
+United States,Nursing,2026-12-01,112.7
+United States,Project management,2020-02-01,100.0
+United States,Project management,2020-03-01,97.5
+United States,Project management,2020-04-01,71.4
+United States,Project management,2020-05-01,61.3
+United States,Project management,2020-06-01,61.6
+United States,Project management,2020-07-01,65.0
+United States,Project management,2020-08-01,66.7
+United States,Project management,2020-09-01,69.1
+United States,Project management,2020-10-01,72.0
+United States,Project management,2020-11-01,76.3
+United States,Project management,2020-12-01,81.4
+United States,Project management,2021-01-01,85.8
+United States,Project management,2021-02-01,93.1
+United States,Project management,2021-03-01,101.5
+United States,Project management,2021-04-01,110.2
+United States,Project management,2021-05-01,119.6
+United States,Project management,2021-06-01,126.8
+United States,Project management,2021-07-01,134.1
+United States,Project management,2021-08-01,140.4
+United States,Project management,2021-09-01,149.1
+United States,Project management,2021-10-01,155.8
+United States,Project management,2021-11-01,164.3
+United States,Project management,2021-12-01,173.3
+United States,Project management,2022-01-01,172.9
+United States,Project management,2022-02-01,181.1
+United States,Project management,2022-03-01,186.1
+United States,Project management,2022-04-01,188.3
+United States,Project management,2022-05-01,188.2
+United States,Project management,2022-06-01,183.2
+United States,Project management,2022-07-01,178.8
+United States,Project management,2022-08-01,171.9
+United States,Project management,2022-09-01,166.2
+United States,Project management,2022-10-01,162.5
+United States,Project management,2022-11-01,158.0
+United States,Project management,2022-12-01,152.3
+United States,Project management,2023-01-01,147.4
+United States,Project management,2023-02-01,142.4
+United States,Project management,2023-03-01,136.8
+United States,Project management,2023-04-01,135.5
+United States,Project management,2023-05-01,133.5
+United States,Project management,2023-06-01,129.1
+United States,Project management,2023-07-01,127.8
+United States,Project management,2023-08-01,127.3
+United States,Project management,2023-09-01,126.2
+United States,Project management,2023-10-01,123.1
+United States,Project management,2023-11-01,119.7
+United States,Project management,2023-12-01,119.4
+United States,Project management,2024-01-01,118.2
+United States,Project management,2024-02-01,118.1
+United States,Project management,2024-03-01,118.0
+United States,Project management,2024-04-01,117.0
+United States,Project management,2024-05-01,115.7
+United States,Project management,2024-06-01,115.5
+United States,Project management,2024-07-01,113.9
+United States,Project management,2024-08-01,112.9
+United States,Project management,2024-09-01,111.9
+United States,Project management,2024-10-01,110.6
+United States,Project management,2024-11-01,110.4
+United States,Project management,2024-12-01,110.0
+United States,Project management,2025-01-01,109.5
+United States,Project management,2025-02-01,107.2
+United States,Project management,2025-03-01,104.4
+United States,Project management,2025-04-01,102.9
+United States,Project management,2025-05-01,99.3
+United States,Project management,2025-06-01,99.5
+United States,Project management,2025-07-01,99.3
+United States,Project management,2025-08-01,100.2
+United States,Project management,2025-09-01,99.5
+United States,Project management,2025-10-01,100.6
+United States,Project management,2025-11-01,101.6
+United States,Project management,2025-12-01,104.0
+United States,Project management,2026-01-01,105.6
+United States,Project management,2026-02-01,106.7
+United States,Project management,2026-03-01,107.4
+United States,Project management,2026-04-01,108.3
+United States,Project management,2026-05-01,108.6
+United States,Project management,2026-06-01,109.6
+United States,Project management,2026-07-01,112.3
+United States,Project management,2026-08-01,114.1
+United States,Project management,2026-09-01,118.6
+United States,Project management,2026-10-01,119.6
+United States,Project management,2026-11-01,120.9
+United States,Project management,2026-12-01,122.1
+United States,Software,2020-02-01,99.6
+United States,Software,2020-03-01,98.2
+United States,Software,2020-04-01,77.4
+United States,Software,2020-05-01,66.6
+United States,Software,2020-06-01,65.2
+United States,Software,2020-07-01,67.3
+United States,Software,2020-08-01,70.1
+United States,Software,2020-09-01,72.9
+United States,Software,2020-10-01,77.8
+United States,Software,2020-11-01,83.6
+United States,Software,2020-12-01,90.0
+United States,Software,2021-01-01,93.4
+United States,Software,2021-02-01,102.6
+United States,Software,2021-03-01,112.2
+United States,Software,2021-04-01,120.4
+United States,Software,2021-05-01,131.3
+United States,Software,2021-06-01,137.5
+United States,Software,2021-07-01,145.7
+United States,Software,2021-08-01,158.2
+United States,Software,2021-09-01,173.6
+United States,Software,2021-10-01,186.3
+United States,Software,2021-11-01,202.5
+United States,Software,2021-12-01,213.8
+United States,Software,2022-01-01,216.1
+United States,Software,2022-02-01,229.2
+United States,Software,2022-03-01,228.7
+United States,Software,2022-04-01,224.8
+United States,Software,2022-05-01,226.7
+United States,Software,2022-06-01,217.9
+United States,Software,2022-07-01,202.0
+United States,Software,2022-08-01,187.4
+United States,Software,2022-09-01,173.9
+United States,Software,2022-10-01,160.7
+United States,Software,2022-11-01,147.1
+United States,Software,2022-12-01,135.3
+United States,Software,2023-01-01,126.3
+United States,Software,2023-02-01,114.1
+United States,Software,2023-03-01,102.5
+United States,Software,2023-04-01,98.2
+United States,Software,2023-05-01,97.3
+United States,Software,2023-06-01,86.9
+United States,Software,2023-07-01,83.5
+United States,Software,2023-08-01,79.4
+United States,Software,2023-09-01,77.3
+United States,Software,2023-10-01,75.1
+United States,Software,2023-11-01,73.0
+United States,Software,2023-12-01,72.5
+United States,Software,2024-01-01,71.8
+United States,Software,2024-02-01,71.1
+United States,Software,2024-03-01,70.8
+United States,Software,2024-04-01,70.4
+United States,Software,2024-05-01,69.1
+United States,Software,2024-06-01,69.9
+United States,Software,2024-07-01,70.1
+United States,Software,2024-08-01,68.4
+United States,Software,2024-09-01,69.4
+United States,Software,2024-10-01,68.6
+United States,Software,2024-11-01,67.3
+United States,Software,2024-12-01,67.4
+United States,Software,2025-01-01,67.5
+United States,Software,2025-02-01,64.9
+United States,Software,2025-03-01,62.3
+United States,Software,2025-04-01,63.5
+United States,Software,2025-05-01,62.7
+United States,Software,2025-06-01,65.4
+United States,Software,2025-07-01,65.4
+United States,Software,2025-08-01,66.1
+United States,Software,2025-09-01,64.7
+United States,Software,2025-10-01,64.9
+United States,Software,2025-11-01,66.2
+United States,Software,2025-12-01,66.9
+United States,Software,2026-01-01,68.2
+United States,Software,2026-02-01,70.3
+United States,Software,2026-03-01,71.7
+United States,Software,2026-04-01,73.2
+United States,Software,2026-05-01,74.5
+United States,Software,2026-06-01,73.4
+United States,Software,2026-07-01,75.3
+United States,Software,2026-08-01,74.7
+United States,Software,2026-09-01,77.5
+United States,Software,2026-10-01,79.8
+United States,Software,2026-11-01,82.0
+United States,Software,2026-12-01,82.2

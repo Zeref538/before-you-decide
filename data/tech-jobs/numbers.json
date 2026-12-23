@@ -1,0 +1,528 @@
+{
+ "GB_accounting_1y": {
+  "unit": "%",
+  "value": -17.1
+ },
+ "GB_accounting_3y": {
+  "unit": "%",
+  "value": -52.2
+ },
+ "GB_accounting_now": {
+  "value": 64.0
+ },
+ "GB_data_1y": {
+  "unit": "%",
+  "value": -12.9
+ },
+ "GB_data_3y": {
+  "unit": "%",
+  "value": -32.4
+ },
+ "GB_data_now": {
+  "value": 48.3
+ },
+ "GB_electrical_engineering_1y": {
+  "unit": "%",
+  "value": 4.7
+ },
+ "GB_electrical_engineering_3y": {
+  "unit": "%",
+  "value": -32.4
+ },
+ "GB_electrical_engineering_now": {
+  "value": 121.8
+ },
+ "GB_it_support_and_servers_1y": {
+  "unit": "%",
+  "value": -14.4
+ },
+ "GB_it_support_and_servers_3y": {
+  "unit": "%",
+  "value": -45.1
+ },
+ "GB_it_support_and_servers_now": {
+  "value": 48.6
+ },
+ "GB_it_systems_1y": {
+  "unit": "%",
+  "value": -9.1
+ },
+ "GB_it_systems_3y": {
+  "unit": "%",
+  "value": -28.1
+ },
+ "GB_it_systems_now": {
+  "value": 60.6
+ },
+ "GB_marketing_1y": {
+  "unit": "%",
+  "value": -17.4
+ },
+ "GB_marketing_3y": {
+  "unit": "%",
+  "value": -45.3
+ },
+ "GB_marketing_now": {
+  "value": 49.0
+ },
+ "GB_mechanical_engineering_1y": {
+  "unit": "%",
+  "value": 0.9
+ },
+ "GB_mechanical_engineering_3y": {
+  "unit": "%",
+  "value": -14.2
+ },
+ "GB_mechanical_engineering_now": {
+  "value": 127.3
+ },
+ "GB_nursing_1y": {
+  "unit": "%",
+  "value": -1.2
+ },
+ "GB_nursing_3y": {
+  "unit": "%",
+  "value": -65.9
+ },
+ "GB_nursing_now": {
+  "value": 31.9
+ },
+ "GB_project_management_1y": {
+  "unit": "%",
+  "value": -5.6
+ },
+ "GB_project_management_3y": {
+  "unit": "%",
+  "value": -28.3
+ },
+ "GB_project_management_now": {
+  "value": 76.0
+ },
+ "GB_software_1y": {
+  "unit": "%",
+  "value": -2.9
+ },
+ "GB_software_3y": {
+  "unit": "%",
+  "value": -15.4
+ },
+ "GB_software_now": {
+  "value": 61.4
+ },
+ "US_accounting_1y": {
+  "unit": "%",
+  "value": -2.1
+ },
+ "US_accounting_3y": {
+  "unit": "%",
+  "value": -25.4
+ },
+ "US_accounting_now": {
+  "value": 107.5
+ },
+ "US_data_1y": {
+  "unit": "%",
+  "value": 3.0
+ },
+ "US_data_3y": {
+  "unit": "%",
+  "value": -15.4
+ },
+ "US_data_now": {
+  "value": 62.3
+ },
+ "US_electrical_engineering_1y": {
+  "unit": "%",
+  "value": 37.4
+ },
+ "US_electrical_engineering_3y": {
+  "unit": "%",
+  "value": 10.4
+ },
+ "US_electrical_engineering_now": {
+  "value": 163.2
+ },
+ "US_it_support_and_servers_1y": {
+  "unit": "%",
+  "value": 13.3
+ },
+ "US_it_support_and_servers_3y": {
+  "unit": "%",
+  "value": -15.4
+ },
+ "US_it_support_and_servers_now": {
+  "value": 72.7
+ },
+ "US_it_systems_1y": {
+  "unit": "%",
+  "value": 15.0
+ },
+ "US_it_systems_3y": {
+  "unit": "%",
+  "value": -3.7
+ },
+ "US_it_systems_now": {
+  "value": 79.0
+ },
+ "US_marketing_1y": {
+  "unit": "%",
+  "value": 0.0
+ },
+ "US_marketing_3y": {
+  "unit": "%",
+  "value": -5.4
+ },
+ "US_marketing_now": {
+  "value": 79.8
+ },
+ "US_mechanical_engineering_1y": {
+  "unit": "%",
+  "value": 45.5
+ },
+ "US_mechanical_engineering_3y": {
+  "unit": "%",
+  "value": 22.4
+ },
+ "US_mechanical_engineering_now": {
+  "value": 178.2
+ },
+ "US_nursing_1y": {
+  "unit": "%",
+  "value": 1.7
+ },
+ "US_nursing_3y": {
+  "unit": "%",
+  "value": -23.0
+ },
+ "US_nursing_now": {
+  "value": 112.4
+ },
+ "US_project_management_1y": {
+  "unit": "%",
+  "value": 18.5
+ },
+ "US_project_management_3y": {
+  "unit": "%",
+  "value": 2.4
+ },
+ "US_project_management_now": {
+  "value": 121.8
+ },
+ "US_software_1y": {
+  "unit": "%",
+  "value": 23.2
+ },
+ "US_software_3y": {
+  "unit": "%",
+  "value": 13.4
+ },
+ "US_software_now": {
+  "value": 82.0
+ },
+ "last_day": {
+  "value": "2026-12-04"
+ },
+ "post_ai_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 18.4
+ },
+ "post_ai_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 31.0
+ },
+ "post_ai_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 47.2
+ },
+ "post_ai_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 58.6
+ },
+ "post_aws_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 14.1
+ },
+ "post_aws_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 13.5
+ },
+ "post_aws_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 15.1
+ },
+ "post_aws_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 15.5
+ },
+ "post_go_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 7.0
+ },
+ "post_go_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 6.3
+ },
+ "post_go_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 7.2
+ },
+ "post_go_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 6.7
+ },
+ "post_java_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 5.5
+ },
+ "post_java_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 4.5
+ },
+ "post_java_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 3.4
+ },
+ "post_java_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 3.4
+ },
+ "post_junior_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 5.3
+ },
+ "post_junior_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 4.2
+ },
+ "post_junior_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 4.8
+ },
+ "post_junior_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 5.3
+ },
+ "post_kubernetes_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 9.2
+ },
+ "post_kubernetes_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 8.2
+ },
+ "post_kubernetes_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 9.3
+ },
+ "post_kubernetes_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 9.4
+ },
+ "post_on_site_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 25.8
+ },
+ "post_on_site_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 28.7
+ },
+ "post_on_site_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 30.0
+ },
+ "post_on_site_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 31.5
+ },
+ "post_python_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 22.1
+ },
+ "post_python_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 21.3
+ },
+ "post_python_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 24.5
+ },
+ "post_python_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 25.3
+ },
+ "post_react_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 23.1
+ },
+ "post_react_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 22.1
+ },
+ "post_react_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 23.7
+ },
+ "post_react_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 23.5
+ },
+ "post_remote_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 69.3
+ },
+ "post_remote_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 60.3
+ },
+ "post_remote_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 56.8
+ },
+ "post_remote_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 54.6
+ },
+ "post_rust_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 5.5
+ },
+ "post_rust_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 6.3
+ },
+ "post_rust_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 7.7
+ },
+ "post_rust_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 8.7
+ },
+ "post_senior_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 46.7
+ },
+ "post_senior_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 50.2
+ },
+ "post_senior_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 51.6
+ },
+ "post_senior_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 53.5
+ },
+ "post_sql_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 16.7
+ },
+ "post_sql_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 15.2
+ },
+ "post_sql_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 17.8
+ },
+ "post_sql_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 21.2
+ },
+ "post_typescript_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 18.0
+ },
+ "post_typescript_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 19.0
+ },
+ "post_typescript_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 23.0
+ },
+ "post_typescript_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 23.6
+ },
+ "post_visa_2023": {
+  "n": 4137,
+  "unit": "%",
+  "value": 6.5
+ },
+ "post_visa_2024": {
+  "n": 3879,
+  "unit": "%",
+  "value": 6.0
+ },
+ "post_visa_2025": {
+  "n": 3991,
+  "unit": "%",
+  "value": 3.6
+ },
+ "post_visa_2026": {
+  "n": 3306,
+  "unit": "%",
+  "value": 5.8
+ },
+ "posts": {
+  "value": 15313
+ }
+}
