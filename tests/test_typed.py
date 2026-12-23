@@ -16,6 +16,7 @@ def words(path):
     if path.suffix == ".js":  # quoted text with a space in it; code and ${values} are left out
         text = "\n".join(s for s in re.findall(r'"(?:\\.|[^"\\\n])*"|`[^`]*`', re.sub(r"\$\{[^{}]*\}", "", text)) if " " in s and re.search("[A-Za-z]{2}", s))
     text = re.sub(r"<!--.*?-->|<(script|style|svg)\b.*?</\1>", "", text, flags=re.S)
+    text = re.sub(r"^live: https://\S+$", "", text, flags=re.M)  # a link address, not a result
     text = re.sub(r"\{\{.*?\}\}", "", text)
     text = re.sub(r"<[^>]*>|&#?\w+;", " ", text)
     text = re.sub(r"^\s*(spec|step)\d(?=:)|\[c-[\w-]+\]", "", text, flags=re.M)

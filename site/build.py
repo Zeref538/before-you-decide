@@ -206,6 +206,7 @@ def dashboard(slug, metas):
     tool = (SITE / slug / "tool.html").read_text("utf-8")
     app, picture = meta["app"], DOCS / slug / "dashboard.png"
     file_link = f"{REPO}/raw/main/tableau/workbooks/{slug}.twbx" if app == "Tableau" else f"{slug}-powerbi.zip"
+    live = f'<a href="{meta["live"]}">Open it live on Tableau Public</a>' if "live" in meta else ""
     shot = (f'<a class="file" href="dashboard.png"><img src="dashboard.png" loading="lazy" width="1200" height="1000" alt="The same findings as a {app} dashboard"></a>'
             if picture.exists() else "")
     others = "".join(f'<li><a href="../{s}/"><span>{m["question"]}</span><small>{m["topic"]}</small></a></li>' for s, m in metas.items() if s != slug)
@@ -220,7 +221,7 @@ def dashboard(slug, metas):
 {part["charts"]}
 </div>
 <div class="under"><h2>How sure is this?</h2><ul>{part["sure"]}</ul></div>
-<div class="under"><h2>The same thing in {app}</h2><div>{shot}<p>{part["file"]}</p><p class="links"><a href="{file_link}">Download the {app} file</a><a href="case-study.html">Read how it was made</a></p></div></div>
+<div class="under"><h2>The same thing in {app}</h2><div>{shot}<p>{part["file"]}</p><p class="links">{live}<a href="{file_link}">Download the {app} file</a><a href="case-study.html">Read how it was made</a></p></div></div>
 <div class="under"><h2>Seven more questions</h2><ul class="more">{others}</ul></div>
 <div class="under"><h2>Where the data is from</h2><p>{part["credit"]}</p></div>
 </main>"""
