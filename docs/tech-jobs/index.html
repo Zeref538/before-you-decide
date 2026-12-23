@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What gets people hired in tech? | Before you decide</title>
+<meta name="description" content="Show that you can build with AI, stay open to office days, and check your own country before you panic.">
+<meta property="og:title" content="What gets people hired in tech? | Before you decide">
+<meta property="og:description" content="Show that you can build with AI, stay open to office days, and check your own country before you panic.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/tech-jobs/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="../">Before you decide</a></div>
+
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<main id="main" class="board">
+<header class="console ask">
+<div class="ask-text"><h1>What gets people hired in tech?</h1><p class="answer">Show that you can build with AI, stay open to office days, and check your own country before you panic.</p><p class="cases">Counted from Indeed's daily job adverts up to 4 December 2026, and 15,313 startup job posts on Hacker News since 2023.</p></div>
+<div class="play" id="tool">
+<label>What kind of work do you want?<select name="field"></select></label>
+<fieldset class="opts"><legend>Where are you looking?</legend><label><input type="radio" name="land" value="United States" checked><span>United States</span></label><label><input type="radio" name="land" value="United Kingdom"><span>United Kingdom</span></label></fieldset>
+<div class="out" aria-live="polite"></div>
+</div>
+
+</header>
+<div class="tiles">
+<section class="tile do w7"><h2>Do this</h2><ul><li><b>Put one AI project you can explain on your CV.</b> In 2023, 18% of the startup job posts named AI. In 2026 it was 59%.</li>
+<li><b>Keep Python and SQL strong.</b> 25% of the 2026 posts named Python and 21% named SQL. Both went up since 2023.</li>
+<li><b>Stay open to office days.</b> Posts that named remote work fell from 69% to 55%. Posts that named on site work rose from 26% to 32%.</li></ul></section>
+<section class="tile avoid w5"><h2>Avoid this</h2><ul><li><b>Do not judge your chances by another country's news.</b> In one year, software adverts went +23% in the United States and −3% in the United Kingdom.</li>
+<li><b>Do not wait for adverts that say "junior".</b> Only 5% of the 2026 posts used that word, and 54% said "senior". Apply with proof of work instead.</li>
+<li><b>Do not learn a tool because people talk about it.</b> Rust was named in 9% of posts. Python was named in 25%.</li></ul></section>
+<article class="tile w7"><h2>The same job can grow in one country and shrink in another</h2><p class="sub">Number of job adverts on Indeed. 100 is the level in February 2020, before Covid.</p><div class="pick"><label>Kind of work<select name="field"></select></label></div><div id="c-months" class="chart"></div></article>
+<article class="tile w5"><h2>Where adverts grew in the past year</h2><p class="sub">Change in job adverts from one year earlier, up to 4 December 2026</p><div class="pick"><fieldset class="opts"><legend>Country</legend><label><input type="radio" name="country" value="United States" checked><span>United States</span></label><label><input type="radio" name="country" value="United Kingdom"><span>United Kingdom</span></label></fieldset></div><div id="c-change" class="chart"></div></article>
+<article class="tile w5"><h2>AI went from rare to normal</h2><p class="sub">Share of startup job posts that name AI</p><div id="c-ai" class="chart"></div></article>
+<article class="tile w7"><h2>Python is the tool named most</h2><p class="sub">Share of 2026 startup job posts that name each tool. Coloured bars went up by 1 point or more since 2023.</p><div id="c-tools" class="chart"></div></article>
+<article class="tile w6"><h2>Remote work is named less every year</h2><p class="sub">Share of startup job posts that name each way of working</p><div id="c-where" class="chart"></div></article>
+<article class="tile w6"><h2>More than half say senior</h2><p class="sub">Share of 2026 startup job posts that use each word. Coloured bars went up by 1 point or more since 2023.</p><div id="c-level" class="chart"></div></article>
+</div>
+<div class="under"><h2>How sure is this?</h2><ul><li><b>An advert is not a hire.</b> Companies leave old adverts up, and some fill jobs without any advert.</li>
+<li><b>The Indeed numbers show direction, not size.</b> Each kind of work starts at its own 100, so 120 in one field can still mean fewer jobs than 80 in another.</li>
+<li><b>Hacker News posts are mostly from startups.</b> Banks, hospitals and government offices are hardly there.</li>
+<li><b>A word in a post is not always a must.</b> I counted the posts that name it, not how strongly they ask for it. Only two countries are covered.</li></ul></div>
+<div class="under"><h2>The same thing in Power BI</h2><div><p>The same charts are in a Power BI report you can open, change and take apart. Power BI Desktop is free on Windows.</p><p class="links"><a href="tech-jobs-powerbi.zip">Download the Power BI file</a><a href="case-study.html">Read how it was made</a></p></div></div>
+<div class="under"><h2>Seven more questions</h2><ul class="more"><li><a href="../chess/"><span>How do I lose fewer games?</span><small>Chess</small></a></li><li><a href="../scam-emails/"><span>Is this email a scam?</span><small>Scam emails</small></a></li><li><a href="../ai-prices/"><span>Which AI is worth paying for?</span><small>AI prices</small></a></li><li><a href="../music/"><span>What makes a song last on Spotify?</span><small>Music</small></a></li><li><a href="../earthquakes/"><span>What happens after a strong quake?</span><small>Earthquakes</small></a></li><li><a href="../tech-pay/"><span>What pay should I ask for?</span><small>Tech pay</small></a></li><li><a href="../wet-market/"><span>Which vegetables should I skip this month?</span><small>Wet market prices</small></a></li></ul></div>
+<div class="under"><h2>Where the data is from</h2><p>Job adverts come from <a href="https://github.com/hiring-lab/job_postings_tracker">Indeed Hiring Lab</a>, shared under CC BY 4.0. I changed them into monthly averages. The words are totals I counted from the monthly "Who is hiring?" posts on <a href="https://news.ycombinator.com/">Hacker News</a>. No post text is kept here.</p></div>
+</main><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="../img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Studies computer science and builds small data projects.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="case-study.html">Case study</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data/tech-jobs">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Tech jobs</span><span>Made with Power BI</span><span>Advice first, charts second</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="../charts.js"></script><script src="page.js"></script><script src="../site.js"></script>
+</body>
+</html>
