@@ -3,10 +3,11 @@
 The data sits inside the model itself, so the report opens on any computer with no file path to fix.
 """
 import csv, json, pathlib, re, shutil, uuid
+from decimal import ROUND_HALF_UP, Decimal
 
 SCHEMA = "https://developer.microsoft.com/json-schemas/fabric/item/"
 INK, SOFT, GRID = "#1c1917", "#6b645f", "#e7e5e4"
-COLOR, LIGHT, GREY = "#0f766e", "#7fbdb6", "#a8a29e"
+COLOR, LIGHT, GREY = "#b906d4", "#dd8bea", "#808080"
 FONT = "Segoe UI"
 
 
@@ -26,6 +27,11 @@ def color(v):
     return {"solid": {"color": text(v)}}
 
 
+def whole(v):
+    """26.5 becomes 27, the same rounding as the website."""
+    return int(Decimal(str(v)).quantize(Decimal(1), ROUND_HALF_UP))
+
+
 def props(**p):
     return [{"properties": p}]
 
@@ -35,9 +41,12 @@ def col(table, name, source=None):
 
 
 class Table:
-    def __init__(self, path, formats=None, sort_by=None, keep=None):
+    def __init__(self, path, name=None, formats=None, sort_by=None, keep=None, paint=None):
         rows = list(csv.reader(open(path, encoding="utf-8")))
-        self.name, self.head = pathlib.Path(path).stem, rows[0]
+        if paint:  # (column, {value: colour}) adds a colour column that bars can take their colour from
+            i = rows[0].index(paint[0])
+            rows = [rows[0] + ["color"]] + [r + [paint[1][r[i]]] for r in rows[1:]]
+        self.name, self.head = name or pathlib.Path(path).stem, rows[0]
         self.rows = [r for r in rows[1:] if not keep or keep(dict(zip(self.head, r)))]
         self.formats, self.sort_by, self.types = formats or {}, sort_by or {}, {}
         for i, n in enumerate(self.head):
@@ -85,7 +94,7 @@ class Report:
     def picker(self, name, column, values, facts):
         """A one-column table for the drop-down, linked to every fact table so one choice filters them all."""
         t = Table.__new__(Table)
-        t.name, t.head, t.rows, t.formats, t.sort_by, t.types = name, [column, "position"], [[v, str(i)] for i, v in enumerate(values)], {}, {column: "position"}, {column: "text", "position": "int"}
+        t.name, t.head, t.rows, t.formats, t.sort_by, t.types = name, [column, "position"], [[str(v), str(i)] for i, v in enumerate(values)], {}, {column: "position"}, {column: "int" if isinstance(values[0], int) else "text", "position": "int"}
         self.tables[name] = t
         self.links += [(f, column, name, column) for f in facts]
 
@@ -112,15 +121,15 @@ class Report:
 
     def dropdown(self, x, y, w, h, spec, chosen, title):
         table, name = spec.split(".")
-        cond = {"In": {"Expressions": [col(table, name, "t")], "Values": [[{"Literal": {"Value": f"'{chosen}'"}}]]}}
+        cond = {"In": {"Expressions": [col(table, name, "t")], "Values": [[{"Literal": {"Value": f"{chosen}L" if isinstance(chosen, int) else f"'{chosen}'"}}]]}}
         self.add(x, y, w, h, {"visualType": "slicer", "query": {"queryState": {"Values": {"projections": [{**self.field(spec), "active": True}]}}},
                               "objects": {"data": props(mode=text("Dropdown")), "selection": props(singleSelect=lit("true")), "header": props(show=lit("true"), text=text(title), fontColor=color(INK)),
                                           "general": [{"properties": {"filter": {"filter": {"Version": 2, "From": [{"Name": "t", "Entity": table, "Type": 0}], "Where": [{"Condition": cond}]}}}}]},
                               "drillFilterOtherVisuals": True})
 
-    def chart(self, x, y, w, h, kind, title, cat, val, series=None, colors=None, sort=None, label=None, solid=COLOR, y_title=None, x_title=None, low=None, high=None, labels=True, tips=(), units=None):
-        """kind: bar (sideways), column, line, stack or area. units=1000 writes 90K for 90,000 on the axis."""
-        types = {"bar": "clusteredBarChart", "column": "clusteredColumnChart", "line": "lineChart", "stack": "stackedColumnChart", "area": "stackedAreaChart"}
+    def chart(self, x, y, w, h, kind, title, cat, val, series=None, colors=None, sort=None, label=None, solid=COLOR, y_title=None, x_title=None, low=None, high=None, labels=True, tips=(), units=None, paint=None):
+        """kind: bar (sideways), column or line. paint: a colour column, one colour per bar. units=1000 writes 90K for 90,000 on the axis."""
+        types = {"bar": "clusteredBarChart", "column": "clusteredColumnChart", "line": "lineChart"}
         vals = val if isinstance(val, list) else [(val, label)]
         q = {"Category": {"projections": [{**self.field(cat), "active": True}]}, "Y": {"projections": [self.field(v, l) for v, l in vals]}}
         if series:
@@ -136,6 +145,8 @@ class Report:
             points = [{"properties": {"fill": color(c)}, "selector": {"data": [{"scopeId": {"Comparison": {"ComparisonKind": 0, "Left": col(t, n), "Right": {"Literal": {"Value": f"'{v}'"}}}}}]}} for v, c in colors.items()]
         elif colors:
             points = [{"properties": {"fill": color(c)}, "selector": {"metadata": self.field(v)["queryRef"]}} for v, c in colors.items()]
+        if paint:
+            points.append({"properties": {"fill": {"solid": {"color": {"expr": {"Aggregation": {"Expression": col(*paint.split(".")), "Function": 3}}}}}}, "selector": {"data": [{"dataViewWildcard": {"matchingOption": 1}}]}})
         axis = dict(show=lit("true"), labelColor=color(SOFT), gridlineColor=color(GRID), showAxisTitle=lit("true" if y_title else "false"))
         if y_title:
             axis.update(axisTitle=text(y_title), titleText=text(y_title), titleColor=color(SOFT))
@@ -148,7 +159,7 @@ class Report:
         cataxis = dict(show=lit("true"), labelColor=color(SOFT), showAxisTitle=lit("true" if x_title else "false"), concatenateLabels=lit("false"), preferredCategoryWidth=lit("14D"))
         if x_title:
             cataxis.update(titleText=text(x_title), titleColor=color(SOFT))
-        obj = {"dataPoint": points, "valueAxis": props(**axis), "categoryAxis": props(**cataxis), "labels": props(show=lit("true" if labels else "false"), color=color(INK), **({"labelDisplayUnits": lit("1D")})),
+        obj = {"dataPoint": points, "valueAxis": props(**axis), "categoryAxis": props(**cataxis), "labels": props(show=lit("true" if labels else "false"), color=color(INK), labelDisplayUnits=lit("1D"), **({"labelPosition": text("OutsideEnd")} if kind in ("bar", "column") else {})),
                "legend": props(show=lit("true" if series or len(vals) > 1 else "false"), position=text("Bottom"), showTitle=lit("false"), labelColor=color(INK))}
         if kind == "line":
             obj["lineStyles"] = props(strokeWidth=lit("3D"), showMarker=lit("false"))
@@ -172,7 +183,7 @@ class Report:
         self.words(8, 4, 860 if picker else 1184, 56, [[(title, 22, True, INK)]])
         if picker:
             self.dropdown(888, 4, 296, 74, *picker)
-        self.words(16, 84, 576, 100, [[("Do this", 12, True, "#0b5a53")], [(do, 11, False, INK)]], "#e3f1ef")
+        self.words(16, 84, 576, 100, [[("Do this", 12, True, "#7d0490")], [(do, 11, False, INK)]], "#f7e1fb")
         self.words(608, 84, 576, 100, [[("Avoid this", 12, True, "#9a3412")], [(avoid, 11, False, INK)]], "#fbeae3")
         self.words(8, self.h - 56, 1184, 52, [[(note, 9, False, SOFT)]])
 
@@ -190,7 +201,7 @@ class Report:
         put(rep / "definition.pbir", {"$schema": SCHEMA + "report/definitionProperties/2.0.0/schema.json", "version": "4.0", "datasetReference": {"byPath": {"path": f"../{n}.SemanticModel"}}})
         d = rep / "definition"
         put(d / "version.json", {"$schema": SCHEMA + "report/definition/versionMetadata/1.0.0/schema.json", "version": "2.0.0"})
-        theme = {"name": "Before you decide", "dataColors": [COLOR, GREY, LIGHT, "#b45309", "#57534e", "#115e59", "#d6d3d1", "#92400e"], "background": "#ffffff", "foreground": INK, "tableAccent": COLOR}
+        theme = {"name": "Before you decide", "dataColors": [COLOR, GREY, LIGHT, "#b45309", "#57534e", "#7d0490", "#d6d3d1", "#92400e"], "background": "#ffffff", "foreground": INK, "tableAccent": COLOR}
         put(rep / "StaticResources" / "RegisteredResources" / "theme.json", theme)
         ver = {"visual": "2.13.0", "report": "3.3.0", "page": "2.1.0"}
         put(d / "report.json", {"$schema": SCHEMA + "report/definition/report/3.3.0/schema.json", "themeCollection": {"customTheme": {"name": "theme.json", "reportVersionAtImport": ver, "type": "RegisteredResources"}},

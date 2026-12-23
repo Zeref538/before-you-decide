@@ -15,7 +15,7 @@ r.picker("pick", "country", ["United States", "Germany", "United Kingdom"], [yea
 r.head("What pay to ask for in tech",
        f"Compare with people who have your years of work. In the US the middle pay is ${v('united_states_band1'):,} at 0 to 2 years ({n('united_states_band1')} people) and ${v('united_states_band3'):,} at 6 to 10 ({n('united_states_band3')}).",
        f"Leaning only on WordPress or PHP. At the same years of work, US WordPress users earned {-v('us_wordpress')}% less ({n('us_wordpress')} people) and PHP users {-v('us_php')}% less ({n('us_php')}).",
-       f"Stack Overflow Developer Survey 2026, {v('gave_pay'):,} people who typed their own pay. They chose to answer, so they may not match everyone. A skill can go along with higher pay without causing it. Yearly pay in each country's own money.",
+       f"Stack Overflow Developer Survey 2026, ODbL 1.0, {v('gave_pay'):,} people who typed their own pay. They chose to answer, so they may not match everyone. A skill can go along with higher pay without causing it. Yearly pay in each country's own money.",
        ("pick.country", "United States", "Which country?"))
 r.chart(16, 194, 576, 360, "column", "Yearly pay by years of work", "pay_by_years.years_of_work", [("sum:pay_by_years.low_quarter", "1 in 4 earn less than this"), ("sum:pay_by_years.middle", "Middle"), ("sum:pay_by_years.high_quarter", "1 in 4 earn more than this")],
         colors={"sum:pay_by_years.low_quarter": GREY, "sum:pay_by_years.middle": COLOR, "sum:pay_by_years.high_quarter": LIGHT}, labels=False, units=1000, tips=[("sum:pay_by_years.people", "People")])

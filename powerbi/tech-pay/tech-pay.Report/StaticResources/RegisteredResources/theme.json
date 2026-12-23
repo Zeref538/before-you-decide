@@ -1,16 +1,16 @@
 {
   "name": "Before you decide",
   "dataColors": [
-    "#0f766e",
-    "#a8a29e",
-    "#7fbdb6",
+    "#b906d4",
+    "#808080",
+    "#dd8bea",
     "#b45309",
     "#57534e",
-    "#115e59",
+    "#7d0490",
     "#d6d3d1",
     "#92400e"
   ],
   "background": "#ffffff",
   "foreground": "#1c1917",
-  "tableAccent": "#0f766e"
+  "tableAccent": "#b906d4"
 }
