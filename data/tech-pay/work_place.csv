@@ -1,0 +1,10 @@
+country,work_place,people,vs_same_years_pct,vs_same_years_and_job_pct
+Germany,Remote,235,0,2
+Germany,Mix of both,748,0,0
+Germany,Fully in the office,105,-10,-4
+United Kingdom,Remote,255,1,0
+United Kingdom,Mix of both,442,0,0
+United Kingdom,Fully in the office,66,-10,-4
+United States,Remote,1220,3,0
+United States,Mix of both,990,-2,-1
+United States,Fully in the office,410,-10,-3

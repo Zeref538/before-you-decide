@@ -1,0 +1,584 @@
+{
+ "answers": {
+  "value": 30903
+ },
+ "australia_band2": {
+  "n": 22,
+  "unit": "AUD",
+  "value": 100000
+ },
+ "australia_band3": {
+  "n": 53,
+  "unit": "AUD",
+  "value": 140000
+ },
+ "australia_band4": {
+  "n": 91,
+  "unit": "AUD",
+  "value": 155000
+ },
+ "australia_band5": {
+  "n": 91,
+  "unit": "AUD",
+  "value": 170000
+ },
+ "canada_band1": {
+  "n": 23,
+  "unit": "CAD",
+  "value": 67000
+ },
+ "canada_band2": {
+  "n": 52,
+  "unit": "CAD",
+  "value": 98000
+ },
+ "canada_band3": {
+  "n": 80,
+  "unit": "CAD",
+  "value": 121500
+ },
+ "canada_band4": {
+  "n": 185,
+  "unit": "CAD",
+  "value": 150000
+ },
+ "canada_band5": {
+  "n": 123,
+  "unit": "CAD",
+  "value": 150000
+ },
+ "de_aws": {
+  "n": 204,
+  "unit": "%",
+  "value": 9
+ },
+ "de_csharp": {
+  "n": 200,
+  "unit": "%",
+  "value": -8
+ },
+ "de_fastapi": {
+  "n": 116,
+  "unit": "%",
+  "value": 1
+ },
+ "de_go": {
+  "n": 132,
+  "unit": "%",
+  "value": 3
+ },
+ "de_java": {
+  "n": 223,
+  "unit": "%",
+  "value": 0
+ },
+ "de_jquery": {
+  "n": 84,
+  "unit": "%",
+  "value": -11
+ },
+ "de_kubernetes": {
+  "n": 229,
+  "unit": "%",
+  "value": 3
+ },
+ "de_mix": {
+  "n": 748,
+  "unit": "%",
+  "value": 0
+ },
+ "de_nextjs": {
+  "n": 91,
+  "unit": "%",
+  "value": 0
+ },
+ "de_office": {
+  "n": 105,
+  "unit": "%",
+  "value": -10
+ },
+ "de_php": {
+  "n": 146,
+  "unit": "%",
+  "value": -12
+ },
+ "de_python": {
+  "n": 464,
+  "unit": "%",
+  "value": 1
+ },
+ "de_redis": {
+  "n": 195,
+  "unit": "%",
+  "value": 0
+ },
+ "de_remote": {
+  "n": 235,
+  "unit": "%",
+  "value": 0
+ },
+ "de_rust": {
+  "n": 146,
+  "unit": "%",
+  "value": 2
+ },
+ "de_sql_server": {
+  "n": 154,
+  "unit": "%",
+  "value": -7
+ },
+ "de_terraform": {
+  "n": 133,
+  "unit": "%",
+  "value": 9
+ },
+ "de_typescript": {
+  "n": 358,
+  "unit": "%",
+  "value": 0
+ },
+ "de_wordpress": {
+  "n": 59,
+  "unit": "%",
+  "value": -12
+ },
+ "france_band1": {
+  "n": 28,
+  "unit": "EUR",
+  "value": 31600
+ },
+ "france_band2": {
+  "n": 69,
+  "unit": "EUR",
+  "value": 40000
+ },
+ "france_band3": {
+  "n": 118,
+  "unit": "EUR",
+  "value": 52000
+ },
+ "france_band4": {
+  "n": 158,
+  "unit": "EUR",
+  "value": 62000
+ },
+ "france_band5": {
+  "n": 87,
+  "unit": "EUR",
+  "value": 75000
+ },
+ "gave_pay": {
+  "value": 14447
+ },
+ "germany_band1": {
+  "n": 59,
+  "unit": "EUR",
+  "value": 53000
+ },
+ "germany_band2": {
+  "n": 146,
+  "unit": "EUR",
+  "value": 60000
+ },
+ "germany_band3": {
+  "n": 280,
+  "unit": "EUR",
+  "value": 70000
+ },
+ "germany_band4": {
+  "n": 396,
+  "unit": "EUR",
+  "value": 84771
+ },
+ "germany_band5": {
+  "n": 207,
+  "unit": "EUR",
+  "value": 85000
+ },
+ "india_band1": {
+  "n": 63,
+  "unit": "INR",
+  "value": 700000
+ },
+ "india_band2": {
+  "n": 101,
+  "unit": "INR",
+  "value": 1242000
+ },
+ "india_band3": {
+  "n": 93,
+  "unit": "INR",
+  "value": 2500000
+ },
+ "india_band4": {
+  "n": 104,
+  "unit": "INR",
+  "value": 3500000
+ },
+ "india_band5": {
+  "n": 15,
+  "unit": "INR",
+  "value": 4000000
+ },
+ "italy_band2": {
+  "n": 39,
+  "unit": "EUR",
+  "value": 31200
+ },
+ "italy_band3": {
+  "n": 58,
+  "unit": "EUR",
+  "value": 39500
+ },
+ "italy_band4": {
+  "n": 83,
+  "unit": "EUR",
+  "value": 48000
+ },
+ "italy_band5": {
+  "n": 48,
+  "unit": "EUR",
+  "value": 53000
+ },
+ "netherlands_band1": {
+  "n": 19,
+  "unit": "EUR",
+  "value": 44800
+ },
+ "netherlands_band2": {
+  "n": 38,
+  "unit": "EUR",
+  "value": 50704
+ },
+ "netherlands_band3": {
+  "n": 86,
+  "unit": "EUR",
+  "value": 65000
+ },
+ "netherlands_band4": {
+  "n": 103,
+  "unit": "EUR",
+  "value": 85000
+ },
+ "netherlands_band5": {
+  "n": 71,
+  "unit": "EUR",
+  "value": 80325
+ },
+ "ph_gave_pay": {
+  "value": 40
+ },
+ "spain_band2": {
+  "n": 26,
+  "unit": "EUR",
+  "value": 37500
+ },
+ "spain_band3": {
+  "n": 59,
+  "unit": "EUR",
+  "value": 54000
+ },
+ "spain_band4": {
+  "n": 98,
+  "unit": "EUR",
+  "value": 65400
+ },
+ "spain_band5": {
+  "n": 75,
+  "unit": "EUR",
+  "value": 60000
+ },
+ "uk_aws": {
+  "n": 229,
+  "unit": "%",
+  "value": 14
+ },
+ "uk_csharp": {
+  "n": 191,
+  "unit": "%",
+  "value": -6
+ },
+ "uk_fastapi": {
+  "n": 57,
+  "unit": "%",
+  "value": 20
+ },
+ "uk_go": {
+  "n": 82,
+  "unit": "%",
+  "value": 21
+ },
+ "uk_java": {
+  "n": 115,
+  "unit": "%",
+  "value": 6
+ },
+ "uk_jquery": {
+  "n": 84,
+  "unit": "%",
+  "value": -11
+ },
+ "uk_kubernetes": {
+  "n": 117,
+  "unit": "%",
+  "value": 16
+ },
+ "uk_mix": {
+  "n": 442,
+  "unit": "%",
+  "value": 0
+ },
+ "uk_nextjs": {
+  "n": 70,
+  "unit": "%",
+  "value": 5
+ },
+ "uk_office": {
+  "n": 66,
+  "unit": "%",
+  "value": -10
+ },
+ "uk_php": {
+  "n": 88,
+  "unit": "%",
+  "value": -13
+ },
+ "uk_python": {
+  "n": 294,
+  "unit": "%",
+  "value": 0
+ },
+ "uk_redis": {
+  "n": 143,
+  "unit": "%",
+  "value": 16
+ },
+ "uk_remote": {
+  "n": 255,
+  "unit": "%",
+  "value": 1
+ },
+ "uk_rust": {
+  "n": 84,
+  "unit": "%",
+  "value": 7
+ },
+ "uk_sql_server": {
+  "n": 172,
+  "unit": "%",
+  "value": -11
+ },
+ "uk_terraform": {
+  "n": 132,
+  "unit": "%",
+  "value": 17
+ },
+ "uk_typescript": {
+  "n": 251,
+  "unit": "%",
+  "value": 6
+ },
+ "uk_wordpress": {
+  "n": 39,
+  "unit": "%",
+  "value": -19
+ },
+ "united_kingdom_band1": {
+  "n": 40,
+  "unit": "GBP",
+  "value": 33628
+ },
+ "united_kingdom_band2": {
+  "n": 76,
+  "unit": "GBP",
+  "value": 47000
+ },
+ "united_kingdom_band3": {
+  "n": 134,
+  "unit": "GBP",
+  "value": 70000
+ },
+ "united_kingdom_band4": {
+  "n": 275,
+  "unit": "GBP",
+  "value": 80000
+ },
+ "united_kingdom_band5": {
+  "n": 238,
+  "unit": "GBP",
+  "value": 75000
+ },
+ "united_states_band1": {
+  "n": 145,
+  "unit": "USD",
+  "value": 90000
+ },
+ "united_states_band1_high": {
+  "n": 145,
+  "unit": "USD",
+  "value": 125000
+ },
+ "united_states_band1_low": {
+  "n": 145,
+  "unit": "USD",
+  "value": 65000
+ },
+ "united_states_band2": {
+  "n": 238,
+  "unit": "USD",
+  "value": 100000
+ },
+ "united_states_band2_high": {
+  "n": 238,
+  "unit": "USD",
+  "value": 136750
+ },
+ "united_states_band2_low": {
+  "n": 238,
+  "unit": "USD",
+  "value": 80000
+ },
+ "united_states_band3": {
+  "n": 502,
+  "unit": "USD",
+  "value": 145000
+ },
+ "united_states_band3_high": {
+  "n": 502,
+  "unit": "USD",
+  "value": 190000
+ },
+ "united_states_band3_low": {
+  "n": 502,
+  "unit": "USD",
+  "value": 110000
+ },
+ "united_states_band4": {
+  "n": 915,
+  "unit": "USD",
+  "value": 180000
+ },
+ "united_states_band4_high": {
+  "n": 915,
+  "unit": "USD",
+  "value": 225500
+ },
+ "united_states_band4_low": {
+  "n": 915,
+  "unit": "USD",
+  "value": 133462
+ },
+ "united_states_band5": {
+  "n": 821,
+  "unit": "USD",
+  "value": 175000
+ },
+ "united_states_band5_high": {
+  "n": 821,
+  "unit": "USD",
+  "value": 215000
+ },
+ "united_states_band5_low": {
+  "n": 821,
+  "unit": "USD",
+  "value": 135000
+ },
+ "us_aws": {
+  "n": 940,
+  "unit": "%",
+  "value": 8
+ },
+ "us_csharp": {
+  "n": 650,
+  "unit": "%",
+  "value": -11
+ },
+ "us_fastapi": {
+  "n": 239,
+  "unit": "%",
+  "value": 11
+ },
+ "us_go": {
+  "n": 367,
+  "unit": "%",
+  "value": 14
+ },
+ "us_java": {
+  "n": 471,
+  "unit": "%",
+  "value": 3
+ },
+ "us_jquery": {
+  "n": 342,
+  "unit": "%",
+  "value": -17
+ },
+ "us_kubernetes": {
+  "n": 475,
+  "unit": "%",
+  "value": 11
+ },
+ "us_mix": {
+  "n": 990,
+  "unit": "%",
+  "value": -2
+ },
+ "us_nextjs": {
+  "n": 257,
+  "unit": "%",
+  "value": 9
+ },
+ "us_office": {
+  "n": 410,
+  "unit": "%",
+  "value": -10
+ },
+ "us_php": {
+  "n": 208,
+  "unit": "%",
+  "value": -22
+ },
+ "us_python": {
+  "n": 1215,
+  "unit": "%",
+  "value": 3
+ },
+ "us_redis": {
+  "n": 501,
+  "unit": "%",
+  "value": 11
+ },
+ "us_remote": {
+  "n": 1220,
+  "unit": "%",
+  "value": 3
+ },
+ "us_rust": {
+  "n": 339,
+  "unit": "%",
+  "value": 9
+ },
+ "us_sql_server": {
+  "n": 662,
+  "unit": "%",
+  "value": -14
+ },
+ "us_terraform": {
+  "n": 416,
+  "unit": "%",
+  "value": 14
+ },
+ "us_typescript": {
+  "n": 956,
+  "unit": "%",
+  "value": 3
+ },
+ "us_wordpress": {
+  "n": 164,
+  "unit": "%",
+  "value": -21
+ },
+ "used": {
+  "value": 6864
+ }
+}

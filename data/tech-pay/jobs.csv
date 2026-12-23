@@ -1,0 +1,38 @@
+country,job,people,middle,vs_same_years_pct
+Germany,Engineering manager,32,115500,42
+Germany,"Architect, software or solutions",104,93500,15
+Germany,"Developer, embedded applications or devices",56,76382,6
+Germany,"Developer, back-end",174,77700,1
+Germany,DevOps engineer or professional,35,75000,0
+Germany,Academic researcher,47,63700,-2
+Germany,"Developer, front-end",35,73000,-8
+Germany,"Developer, full-stack",312,68500,-8
+Germany,"Developer, desktop or enterprise applications",63,68000,-11
+United Kingdom,Engineering manager,47,103000,33
+United Kingdom,"Developer, back-end",117,80000,13
+United Kingdom,"Architect, software or solutions",54,87500,13
+United Kingdom,"Developer, desktop or enterprise applications",39,72000,-4
+United Kingdom,"Developer, full-stack",244,63250,-10
+United Kingdom,"Developer, embedded applications or devices",26,60000,-13
+United States,"Senior executive (C-suite, VP, etc.)",40,251000,43
+United States,AI/ML engineer,35,200000,31
+United States,Engineering manager,116,212500,23
+United States,Software engineer,30,172500,14
+United States,Cybersecurity or InfoSec professional,30,174000,12
+United States,Site reliability engineer,27,200000,11
+United States,"Developer, back-end",344,180000,11
+United States,"Developer, mobile",59,180000,11
+United States,"Architect, software or solutions",191,187000,9
+United States,Data engineer,69,168000,6
+United States,"Developer, front-end",84,152500,3
+United States,Cloud infrastructure engineer,26,180124,3
+United States,DevOps engineer or professional,51,170000,3
+United States,Data scientist,37,150000,0
+United States,Applied scientist,25,160000,0
+United States,"Developer, embedded applications or devices",101,150000,-2
+United States,Hardware engineer,25,130000,-3
+United States,"Solutions engineer, implementation engineer, or forward-deployed engineer",37,150000,-3
+United States,"Developer, desktop or enterprise applications",119,135000,-8
+United States,"Developer, full-stack",889,140000,-10
+United States,Academic researcher,42,105357,-27
+United States,Data or business analyst,30,87500,-38

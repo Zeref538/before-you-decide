@@ -1,0 +1,17 @@
+skill,verdict,lowest_pct,highest_pct,holds_with_same_job
+Terraform,Paid more in all three,9,17,yes
+AWS,Paid more in all three,8,14,yes
+Go,Paid more in all three,3,21,yes
+Kubernetes,Paid more in all three,3,16,yes
+Rust,Mixed,2,9,yes
+FastAPI,Mixed,1,20,yes
+Python,Mixed,0,3,no
+Next.js,Mixed,0,9,no
+TypeScript,Mixed,0,6,no
+Java,Mixed,0,6,no
+Redis,Mixed,0,16,yes
+C#,Paid less in all three,-11,-6,yes
+SQL Server,Paid less in all three,-14,-7,yes
+jQuery,Paid less in all three,-17,-11,yes
+WordPress,Paid less in all three,-21,-12,yes
+PHP,Paid less in all three,-22,-12,yes

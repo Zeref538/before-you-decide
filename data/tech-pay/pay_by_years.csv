@@ -1,0 +1,48 @@
+country,currency,years_order,years_of_work,people,low_quarter,middle,high_quarter
+Australia,AUD,2,3 to 5 years,22,87000,100000,113000
+Australia,AUD,3,6 to 10 years,53,120000,140000,165000
+Australia,AUD,4,11 to 20 years,91,125000,155000,200000
+Australia,AUD,5,21 years or more,91,140000,170000,195500
+Canada,CAD,1,0 to 2 years,23,48425,67000,82500
+Canada,CAD,2,3 to 5 years,52,80000,98000,120000
+Canada,CAD,3,6 to 10 years,80,96500,121500,160500
+Canada,CAD,4,11 to 20 years,185,120000,150000,200000
+Canada,CAD,5,21 years or more,123,117000,150000,197500
+France,EUR,1,0 to 2 years,28,21900,31600,40000
+France,EUR,2,3 to 5 years,69,36000,40000,50000
+France,EUR,3,6 to 10 years,118,43000,52000,60000
+France,EUR,4,11 to 20 years,158,49000,62000,80750
+France,EUR,5,21 years or more,87,51000,75000,92850
+Germany,EUR,1,0 to 2 years,59,32500,53000,60000
+Germany,EUR,2,3 to 5 years,146,50000,60000,70000
+Germany,EUR,3,6 to 10 years,280,58000,70000,85000
+Germany,EUR,4,11 to 20 years,396,70000,84771,100000
+Germany,EUR,5,21 years or more,207,70000,85000,100000
+India,INR,1,0 to 2 years,63,361000,700000,1200000
+India,INR,2,3 to 5 years,101,710000,1242000,2000000
+India,INR,3,6 to 10 years,93,1540000,2500000,3500000
+India,INR,4,11 to 20 years,104,2237500,3500000,4850000
+India,INR,5,21 years or more,15,2150000,4000000,6450000
+Italy,EUR,2,3 to 5 years,39,25000,31200,38000
+Italy,EUR,3,6 to 10 years,58,32000,39500,50000
+Italy,EUR,4,11 to 20 years,83,39300,48000,60000
+Italy,EUR,5,21 years or more,48,40000,53000,70000
+Netherlands,EUR,1,0 to 2 years,19,33400,44800,50250
+Netherlands,EUR,2,3 to 5 years,38,42500,50704,58125
+Netherlands,EUR,3,6 to 10 years,86,55000,65000,86750
+Netherlands,EUR,4,11 to 20 years,103,67750,85000,100000
+Netherlands,EUR,5,21 years or more,71,65000,80325,100000
+Spain,EUR,2,3 to 5 years,26,30250,37500,46375
+Spain,EUR,3,6 to 10 years,59,38750,54000,70000
+Spain,EUR,4,11 to 20 years,98,52500,65400,88271
+Spain,EUR,5,21 years or more,75,45000,60000,80000
+United Kingdom,GBP,1,0 to 2 years,40,30000,33628,42440
+United Kingdom,GBP,2,3 to 5 years,76,41500,47000,60000
+United Kingdom,GBP,3,6 to 10 years,134,52310,70000,90000
+United Kingdom,GBP,4,11 to 20 years,275,60000,80000,102500
+United Kingdom,GBP,5,21 years or more,238,60000,75000,100000
+United States,USD,1,0 to 2 years,145,65000,90000,125000
+United States,USD,2,3 to 5 years,238,80000,100000,136750
+United States,USD,3,6 to 10 years,502,110000,145000,190000
+United States,USD,4,11 to 20 years,915,133462,180000,225500
+United States,USD,5,21 years or more,821,135000,175000,215000
