@@ -1,0 +1,9 @@
+raw/
+.venv/
+__pycache__/
+*.duckdb
+.env
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+.pytest_cache/
+~*.twbr
