@@ -1,0 +1,57 @@
+{
+  "all": {
+    "Years are the period each table covers": ["2000", "2020", "2021", "2023", "2024", "2025", "2026"],
+    "A share read out as people, not a result": ["of 100", "of every 100", "per 100", "in 100"],
+    "Licence names in DATA-LICENCES.md": ["CC BY 4.0", "CC BY-SA 4.0", "CC BY-NC 4.0", "CC BY 3.0", "CC0"]
+  },
+  "site": {
+    "home.html: limits explained on each dashboard": ["6 or more", "past 12 months", "30 days or more"]
+  },
+  "ai-prices": {
+    "Model names from data/ai-prices": ["GLM-5.3-Flash", "GLM-5.3 (Max)", "glm-5.3", "Gemini 4 Carbon"],
+    "The cleaner in pipeline/ai.py": ["4-5 into 4.5"],
+    "Limits set in pipeline/ai.py": ["500 votes", "3 to 1", "(3 x input + output) / 4", "60 of 100", "at least 40", "Under $1", "Under $0.25"],
+    "The Elo formula": ["100 / (1 + 10^(gap / 400))"],
+    "An even match": ["would win 50", "gives 50", "50 means equal", "50 would be a tie"],
+    "Anthropic and OpenAI both say about 0.75 words a token": ["750,000 words"],
+    "Says the 60 of 100 limit the other way round": ["40 times"]
+  },
+  "chess": {
+    "Limits set in pipeline/chess.py": ["move 20", "move 30", "within 50 points", "15 minutes", "5 to 9 points", "3 to 5 points", "100 fast", "100 slower"],
+    "Rating groups in data/chess": ["under 1200", "Under 1200", "1200 to 1599", "2000 and up", "Above 2000", "At 2000"],
+    "Clock settings in data/chess": ["3 minutes", "3-minute", "3+0", "3 min", "5 min", "10 min", "2 seconds", "5 seconds", "+$1 sec", "2 extra seconds", "3 and 5 minutes", "10 minutes", "at 10."],
+    "Shard count on the Hugging Face page, checked 2026-12": ["one shard of 62"],
+    "An even match": ["would be 50", "50 is an even match"],
+    "The usual piece values": ["worth 1 point", "bishop 3", "rook 5", "queen 9"]
+  },
+  "earthquakes": {
+    "Limits set in pipeline/quakes.py": ["5.5 or more", "4.5 or more", "4.5 and up", "5 or more", "6 or more", "7 or more", "7 and up", "magnitude 7", "after 5.5", "100 km", "200 km", "70 km", "30 days", "30-day", "5 random dates", "1 day", "3 days", "7 days", "24 hours"],
+    "Size groups in data/earthquakes": ["5.5 to 5.9", "6.0 to 6.4", "6.5 to 6.9", "7.0 or more"],
+    "2000 to 2025 counted out": ["26 years", "out of 26"]
+  },
+  "music": {
+    "Limits set in pipeline/music.py": ["30 days", "day 30", "first 2 days", "After 2 days", "First 2 days", "90 days", "next 90", "same 90", "90-day", "18 months", "6 or more", "Day 1 or 2", "Week 1 or 2", "month 1", "Month 2 or 3", "14 days", "1 November", "Nov"],
+    "The chart is always this long": ["top 200", "200 most played"],
+    "Row in data/music/christmas.csv": ["24 December", "24 and 25 December"],
+    "Kaggle file page, and the first download compared with the second": ["11 GB", "103 days"]
+  },
+  "scam-emails": {
+    "Company list in pipeline/emails.py": ["13 known companies"]
+  },
+  "tech-jobs": {
+    "Indeed's index: February 2020 is 100": ["1 February", "set to 100", "100 is the level", "own 100", "Feb 2020 = 100"],
+    "An example, not a result": ["so 120", "than 80"],
+    "Limit set in site/tech-jobs/page.js": ["1 point or more"]
+  },
+  "tech-pay": {
+    "Year groups in data/tech-pay": ["0 to 2", "3 to 5", "6 to 10", "11 to 20", "21 or more", "first 2 years", "after 20 years"],
+    "Limits set in pipeline/pay.py": ["8 times", "15 people", "20 people", "25 to 30"],
+    "Setting in powerbi/pbip.py": ["PerRefresh to 1"]
+  },
+  "wet-market": {
+    "The usual price": ["12 months", "100 is the usual price"],
+    "README.md in ph-data-analysis": ["18 versions", "best of 18", "1% a month", "8% for onions"],
+    "Counted in the World Food Programme file": ["About 1%"],
+    "The rule itself": ["the 2 priciest", "all 8 the same"]
+  }
+}
