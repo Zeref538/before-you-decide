@@ -3,7 +3,7 @@ import json, pathlib
 from twb import Workbook, run, INK, SOFT
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-COLOR, LIGHT, GREY = "#0f766e", "#7fbdb6", "#a8a29e"
+COLOR, LIGHT, GREY = "#b906d4", "#dd8bea", "#808080"
 PCT, PCT0, INT, USD = '*0.0"%"', '*0"%"', "n#,##0", "c$#,##0"
 
 
@@ -22,9 +22,9 @@ def page(wb, name, title, param, do, avoid, sheets, note, legends=(), w=1200, h=
     z = [(16, 10, 860 if param else 1160, 50, "text", run(title, 22, True, INK))]
     if param:
         z.append((900, 10, 284, 54, "param", param))
-    z += [(16, 70, 576, 96, "text", (run("Do this\n", 11, True, "#0b5a53") + run(do, 11, False, INK), "#e3f1ef")),
-          (608, 70, 576, 96, "text", (run("Avoid this\n", 11, True, "#9a3412") + run(avoid, 11, False, INK), "#fbeae3"))]
-    y0, ch = 176, 350
+    z += [(16, 70, 576, 112, "text", (run("Do this\n", 11, True, "#7d0490") + run(do, 11, False, INK), "#f7e1fb")),
+          (608, 70, 576, 112, "text", (run("Avoid this\n", 11, True, "#9a3412") + run(avoid, 11, False, INK), "#fbeae3"))]
+    y0, ch = 192, 342
     for i, s in enumerate(sheets):
         x, y = 16 + (i % 2) * 592, y0 + (i // 2) * (ch + 34)
         z.append((x, y, 576, ch, "sheet", s))

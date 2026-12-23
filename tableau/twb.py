@@ -146,7 +146,7 @@ class Workbook:
         return out + "</datasource>"
 
     def sheet(self, name, src, mark, rows=(), cols=(), color=None, label=None, size=None, detail=(), title=None, follow=None, solid="#1f5fa8",
-              axis=None, sort=None, tooltip=None, fixed=None, mark_size=None, hide_axis=False, keep=None):
+              axis=None, sort=None, tooltip=None, fixed=None, mark_size=None, hide_axis=False, keep=None, log=(), ramp=None):
         f = lambda s: Field(src, s)
         R, C = [f(x) for x in rows], [f(x) for x in cols]
         enc, used = "", [*R, *C]
@@ -163,7 +163,7 @@ class Workbook:
             kf = f(keep[0])
             used.append(kf)
             filters += (f"<filter class='categorical' column='{kf.full}'><groupfilter function='union'>"
-                        + "".join(f"<groupfilter function='member' level='{kf.inst}' member={q(chr(34) + v + chr(34))} />" for v in keep[1]) + "</groupfilter></filter>")
+                        + "".join(f"<groupfilter function='member' level='{kf.inst}' member={q(chr(34) + v + chr(34) if isinstance(v, str) else str(v))} />" for v in keep[1]) + "</groupfilter></filter>")
         slices = "".join(f"<column>{x.full}</column>" for x in used if follow and x.col.startswith("follow_") or keep and x.col == keep[0])
         sort_x = ""
         if sort:
@@ -193,6 +193,12 @@ class Workbook:
         enc_ax = ""
         for spec, (lo, hi) in (fixed or {}).items():
             enc_ax += f"<encoding attr='space' class='0' field='{f(spec).full}' field-type='quantitative' max='{hi}' min='{lo}' range-type='fixed' scope='{'cols' if spec in cols else 'rows'}' type='space' />"
+        for spec in log:
+            enc_ax += f"<encoding attr='space' class='0' field='{f(spec).full}' field-type='quantitative' scale='log' scope='{'cols' if spec in cols else 'rows'}' type='space' />"
+        if ramp:  # light to dark, for a colour that shows an amount
+            map_ramp = "".join(f"<color>{c}</color>" for c in ramp)
+            map_ramp = (f"<style-rule element='mark'><encoding attr='color' field='{f(color).full}' type='custom-interpolated'>"
+                        f"<color-palette custom='true' name='' type='ordered-sequential'>{map_ramp}</color-palette></encoding></style-rule>")
         tip = ""
         if tooltip:
             parts = re.split(r"(<[^>]+>)", tooltip)
@@ -203,7 +209,7 @@ class Workbook:
         shelf = lambda fs: ("(" + " / ".join(x.full for x in fs) + ")") if len(fs) > 1 else (fs[0].full if fs else "")
         lbl = "<format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' />" if label else "<format attr='mark-labels-show' value='false' />"
         title_x = f"<layout-options><title><formatted-text>{run(title or name, 12, True, INK)}</formatted-text></title></layout-options>"
-        self.sheets.append((name, src, f"""<worksheet name={q(name)}>{title_x}<table><view><datasources><datasource caption={q(src.key.replace('_', ' '))} name='{src.name}' />{"<datasource caption='Parameters' name='Parameters' />" if follow else ''}</datasources>{maps}{pdep}<datasource-dependencies datasource='{src.name}'>{colx}{''.join(inst)}</datasource-dependencies>{filters}{sort_x}{f'<slices>{slices}</slices>' if slices else ''}<aggregation value='true' /></view><style><style-rule element='axis'>{enc_ax}{ax}</style-rule><style-rule element='gridline'><format attr='stroke-color' value='{GRID}' /></style-rule><style-rule element='zeroline'><format attr='stroke-color' value='{GRID}' /></style-rule><style-rule element='table-div'><format attr='line-visibility' scope='rows' value='off' /><format attr='line-visibility' scope='cols' value='off' /></style-rule><style-rule element='worksheet'><format attr='display-field-labels' scope='rows' value='false' /><format attr='display-field-labels' scope='cols' value='false' /><format attr='font-family' value='{FONT}' /><format attr='color' value='{INK}' /></style-rule>{map_style}</style><panes><pane selection-relaxation-option='selection-relaxation-allow'><view><breakdown value='auto' /></view><mark class='{MARK[mark]}' />{f'<encodings>{enc}</encodings>' if enc else ''}{tip}<style><style-rule element='mark'>{'' if color else f"<format attr='mark-color' value='{solid}' />"}{f"<format attr='size' value='{mark_size}' />" if mark_size else ''}{lbl}</style-rule></style></pane></panes><rows>{shelf(R)}</rows><cols>{shelf(C)}</cols></table><simple-id uuid='{uid(name, 'w')}' /></worksheet>"""))
+        self.sheets.append((name, src, f"""<worksheet name={q(name)}>{title_x}<table><view><datasources><datasource caption={q(src.key.replace('_', ' '))} name='{src.name}' />{"<datasource caption='Parameters' name='Parameters' />" if follow else ''}</datasources>{maps}{pdep}<datasource-dependencies datasource='{src.name}'>{colx}{''.join(inst)}</datasource-dependencies>{filters}{sort_x}{f'<slices>{slices}</slices>' if slices else ''}<aggregation value='true' /></view><style><style-rule element='axis'>{enc_ax}{ax}</style-rule><style-rule element='gridline'><format attr='stroke-color' value='{GRID}' /></style-rule><style-rule element='zeroline'><format attr='stroke-color' value='{GRID}' /></style-rule><style-rule element='table-div'><format attr='line-visibility' scope='rows' value='off' /><format attr='line-visibility' scope='cols' value='off' /></style-rule><style-rule element='worksheet'><format attr='display-field-labels' scope='rows' value='false' /><format attr='display-field-labels' scope='cols' value='false' /><format attr='font-family' value='{FONT}' /><format attr='color' value='{INK}' /></style-rule>{map_style}{map_ramp if ramp else ''}</style><panes><pane selection-relaxation-option='selection-relaxation-allow'><view><breakdown value='auto' /></view><mark class='{MARK[mark]}' />{f'<encodings>{enc}</encodings>' if enc else ''}{tip}<style><style-rule element='mark'>{'' if color else f"<format attr='mark-color' value='{solid}' />"}{f"<format attr='size' value='{mark_size}' />" if mark_size else ''}{lbl}</style-rule></style></pane></panes><rows>{shelf(R)}</rows><cols>{shelf(C)}</cols></table><simple-id uuid='{uid(name, 'w')}' /></worksheet>"""))
 
     def dashboard(self, name, w, h, zones):
         """zones: (x, y, w, h, kind, value) in pixels. kind: sheet, text, param, legend."""

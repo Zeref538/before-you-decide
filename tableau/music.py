@@ -3,7 +3,7 @@ from book import *
 wb, N, DATA = open_book("music")
 CHART = "Which chart?"
 wb.param(CHART, ["Whole world", "United States", "Philippines"], "Whole world")
-WHEN = {"group_name": "First charted"}
+WHEN = {"group_name": "Charted"}
 two = {"After 2 days": COLOR, "First 2 days": GREY}
 late = wb.source(DATA / "late_vs_early.csv", captions=WHEN, formats={"stayed_30_days_pct": PCT, "songs": INT}, colors={"group_name": two})
 life = wb.source(DATA / "survival.csv", captions=WHEN, formats={"still_charting_pct": PCT0}, colors={"group_name": two})
