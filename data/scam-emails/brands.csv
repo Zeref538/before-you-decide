@@ -1,0 +1,14 @@
+brand,emails,fake_address,fake_address_pct,real_addresses
+Bradesco,245,164,66.9,"bradesco.com.br, bradesco.com, bradescocartoes.com.br"
+Microsoft,216,214,99.1,"microsoft.com, microsoftonline.com, office.com"
+McAfee,93,93,100.0,mcafee.com
+Amazon,68,68,100.0,"amazon.com, amazon.de, amazon.co.uk"
+Netflix,53,51,96.2,netflix.com
+PayPal,52,50,96.2,paypal.com
+Costco,51,49,96.1,costco.com
+DHL,49,49,100.0,"dhl.com, dhl.de"
+MetaMask,46,46,100.0,"metamask.io, consensys.net"
+Lowe's,43,43,100.0,lowes.com
+Facebook,42,42,100.0,"facebook.com, facebookmail.com, meta.com"
+FedEx,24,24,100.0,fedex.com
+Norton,22,22,100.0,"norton.com, nortonlifelock.com"

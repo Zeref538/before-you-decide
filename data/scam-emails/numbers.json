@@ -1,0 +1,157 @@
+{
+ "all_pass_2023": {
+  "n": 2200,
+  "unit": "%",
+  "value": 23.0
+ },
+ "all_pass_2024": {
+  "n": 2168,
+  "unit": "%",
+  "value": 15.9
+ },
+ "all_pass_2025": {
+  "n": 2009,
+  "unit": "%",
+  "value": 22.6
+ },
+ "all_pass_2026": {
+  "n": 5988,
+  "unit": "%",
+  "value": 14.5
+ },
+ "brand_fake": {
+  "n": 1004,
+  "unit": "%",
+  "value": 91.1
+ },
+ "brand_real": {
+  "n": 1004,
+  "unit": "%",
+  "value": 8.9
+ },
+ "brand_real_all_pass": {
+  "n": 89,
+  "unit": "%",
+  "value": 2.2
+ },
+ "emails": {
+  "value": 12864
+ },
+ "emails_2026": {
+  "value": 6233
+ },
+ "file_2026": {
+  "n": 6233,
+  "unit": "%",
+  "value": 1.6
+ },
+ "free_2023": {
+  "n": 2197,
+  "unit": "%",
+  "value": 12.7
+ },
+ "free_2024": {
+  "n": 2157,
+  "unit": "%",
+  "value": 4.4
+ },
+ "free_2025": {
+  "n": 1986,
+  "unit": "%",
+  "value": 3.0
+ },
+ "free_2026": {
+  "n": 6227,
+  "unit": "%",
+  "value": 0.9
+ },
+ "link_2026": {
+  "n": 6233,
+  "unit": "%",
+  "value": 99.0
+ },
+ "links_middle_2026": {
+  "n": 6233,
+  "value": 2
+ },
+ "one_pass_2023": {
+  "n": 2200,
+  "unit": "%",
+  "value": 48.5
+ },
+ "one_pass_2024": {
+  "n": 2168,
+  "unit": "%",
+  "value": 49.4
+ },
+ "one_pass_2025": {
+  "n": 2009,
+  "unit": "%",
+  "value": 66.3
+ },
+ "one_pass_2026": {
+  "n": 5988,
+  "unit": "%",
+  "value": 66.9
+ },
+ "reply_elsewhere_2026": {
+  "n": 2161,
+  "unit": "%",
+  "value": 92.2
+ },
+ "starter_2023": {
+  "n": 2197,
+  "unit": "%",
+  "value": 1.9
+ },
+ "starter_2024": {
+  "n": 2157,
+  "unit": "%",
+  "value": 0.2
+ },
+ "starter_2025": {
+  "n": 1986,
+  "unit": "%",
+  "value": 3.5
+ },
+ "starter_2026": {
+  "n": 6227,
+  "unit": "%",
+  "value": 40.3
+ },
+ "theme_account_2026": {
+  "n": 6233,
+  "unit": "%",
+  "value": 15.7
+ },
+ "theme_crypto_2026": {
+  "n": 6233,
+  "unit": "%",
+  "value": 3.2
+ },
+ "theme_delivery_2026": {
+  "n": 6233,
+  "unit": "%",
+  "value": 8.7
+ },
+ "theme_payment_2026": {
+  "n": 6233,
+  "unit": "%",
+  "value": 7.9
+ },
+ "theme_prize_2026": {
+  "n": 6233,
+  "unit": "%",
+  "value": 32.1
+ },
+ "theme_storage_2026": {
+  "n": 6233,
+  "unit": "%",
+  "value": 4.5
+ },
+ "theme_urgent_2026": {
+  "n": 6233,
+  "unit": "%",
+  "value": 26.5
+ }
+}
