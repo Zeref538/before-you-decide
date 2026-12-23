@@ -16,6 +16,7 @@ import html
 import json
 import re
 import sys
+import zipfile
 from datetime import date
 from decimal import ROUND_HALF_UP, Decimal
 from functools import cache
@@ -118,6 +119,15 @@ def write(path, text):
     path.write_text(text, encoding="utf-8", newline="\n")
 
 
+def report_zip(slug):
+    """The Power BI report as one download. One fixed date, so the same report gives the same bytes."""
+    root = SITE.parent
+    files = [p for p in (root / "powerbi" / slug).rglob("*") if p.is_file() and ".pbi" not in p.parts]
+    with zipfile.ZipFile(DOCS / slug / f"{slug}-powerbi.zip", "w") as z:
+        for name, p in sorted([("DATA-LICENCES.md", root / "DATA-LICENCES.md")] + [(p.relative_to(root / "powerbi").as_posix(), p) for p in files]):
+            z.writestr(zipfile.ZipInfo(name, (2026, 12, 23, 0, 0, 0)), p.read_bytes(), zipfile.ZIP_DEFLATED)
+
+
 def data_js(slug, tables, extra=()):
     out = {}
     for spec in tables:
@@ -196,7 +206,7 @@ def dashboard(slug, metas):
     tool = (SITE / slug / "tool.html").read_text("utf-8")
     app, picture = meta["app"], DOCS / slug / "dashboard.png"
     file_link = f"{REPO}/raw/main/tableau/workbooks/{slug}.twbx" if app == "Tableau" else f"{slug}-powerbi.zip"
-    shot = (f'<a class="file" href="dashboard.png"><img src="dashboard.png" loading="lazy" width="1744" height="1472" alt="The same findings as a {app} dashboard"></a>'
+    shot = (f'<a class="file" href="dashboard.png"><img src="dashboard.png" loading="lazy" width="1200" height="1000" alt="The same findings as a {app} dashboard"></a>'
             if picture.exists() else "")
     others = "".join(f'<li><a href="../{s}/"><span>{m["question"]}</span><small>{m["topic"]}</small></a></li>' for s, m in metas.items() if s != slug)
     body = f"""<main id="main" class="board">
@@ -316,6 +326,8 @@ def main():
     metas = {s: read(SITE / s / "page.html")[0] for s in ready}
     for s in ready:
         dashboard(s, metas)
+        if metas[s]["app"] == "Power BI":
+            report_zip(s)
         if (SITE / s / "case.html").exists():
             case(s, metas[s])
     if (SITE / "home.html").exists():
