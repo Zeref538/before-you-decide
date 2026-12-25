@@ -153,6 +153,21 @@ def one_group(html, where):
         sys.exit(f"{where}: two groups of buttons share the name {sorted(twice)}")
 
 
+def share(title, about, here):
+    """What a search engine or a chat app needs to show a page: its one address, a picture and who made it."""
+    own = DOCS / here.split("/")[0] / "dashboard.png"
+    picture = LIVE + (own if here and own.exists() else DOCS / "img" / "home.png").relative_to(DOCS).as_posix()
+    facts = {"@context": "https://schema.org", "@type": "Article" if here else "WebSite", "headline" if here else "name": title,
+             "description": about, "url": LIVE + here, "image": picture, "inLanguage": "en",
+             "author": {"@type": "Person", "name": "John Andrei Martinez", "url": "https://johnandrei.vercel.app/"}}
+    return f"""<link rel="canonical" href="{LIVE}{here}">
+<meta property="og:type" content="{"article" if here else "website"}">
+<meta property="og:site_name" content="Before you decide">
+<meta property="og:image" content="{picture}">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{json.dumps(facts, ensure_ascii=False).replace("<", chr(92) + "u003c")}</script>"""
+
+
 def page(title, about, body, up, scripts, here, brand, switch=False, cls=""):
     one_group(body, title)
     seg = ('<div class="seg" role="group" aria-label="Reading level"><button id="m-plain" aria-pressed="true">Simple</button>'
@@ -167,6 +182,7 @@ def page(title, about, body, up, scripts, here, brand, switch=False, cls=""):
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(about)}">
 <meta property="og:url" content="{LIVE}{here}">
+{share(title, about, here)}
 {ICON}
 <link rel="stylesheet" href="{up}base.css">
 <link rel="stylesheet" href="{up}dash.css">
@@ -316,7 +332,7 @@ def home():
     foot = footer("", "Studies computer science and builds small data projects.",
                   [(REPO, "Source code"), (f"{REPO}/tree/main/data", "Data as CSV"), (f"{REPO}/blob/main/DATA-LICENCES.md", "Data licences")],
                   ["Eight questions", "Tableau and Power BI", "Advice first, charts second"])
-    write(DOCS / "index.html", fill(page("Before you decide", meta["about"], body + foot, "",
+    write(DOCS / "index.html", fill(page("Before you decide: 8 everyday questions, answered with data", meta["about"], body + foot, "",
           ["data.js", "land.js", "charts.js", "page.js", "site.js"], "", "Before you decide", cls="home"), ""))
     write(DOCS / "data.js", data_js("", meta["tables"].split(" | ")))
     write(DOCS / "page.js", fill((SITE / "home.js").read_text("utf-8"), ""))
