@@ -162,7 +162,7 @@ def share(title, about, here):
              "author": {"@type": "Person", "name": "John Andrei Martinez", "url": "https://johnandrei.vercel.app/"}}
     return f"""<link rel="canonical" href="{LIVE}{here}">
 <meta property="og:type" content="{"article" if here else "website"}">
-<meta property="og:site_name" content="Before you decide">
+<meta property="og:site_name" content="ADVISE">
 <meta property="og:image" content="{picture}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(facts, ensure_ascii=False).replace("<", chr(92) + "u003c")}</script>"""
@@ -244,9 +244,9 @@ def dashboard(slug, metas):
     foot = footer("../", "Studies computer science and builds small data projects.",
                   [("case-study.html", "Case study"), (REPO, "Source code"), (f"{REPO}/tree/main/data/{slug}", "Data as CSV")],
                   [meta["topic"], f"Made with {app}", "Advice first, charts second"])
-    text = page(meta["question"] + " | Before you decide", re.sub("<[^>]+>", "", meta["answer"]), body + foot, "../",
+    text = page(meta["question"] + " | ADVISE", re.sub("<[^>]+>", "", meta["answer"]), body + foot, "../",
                 ["data.js"] + (["../land.js"] if "land" in meta else []) + ["../charts.js", "page.js", "../site.js"],
-                slug + "/", '<a href="../">Before you decide</a>')
+                slug + "/", '<a href="../">ADVISE</a>')
     write(DOCS / slug / "index.html", fill(text, slug))
     write(DOCS / slug / "data.js", data_js(slug, meta["tables"].split(" | ")))
     write(DOCS / slug / "page.js", (SITE / slug / "page.js").read_text("utf-8"))
@@ -317,7 +317,7 @@ def case(slug, meta):
                   [meta["topic"], f"Made with {meta['app']}", "Code is MIT"])
     text = page(f"{re.sub('<[^>]+>', '', c['title'])} | Case study", c["about"], body + foot, "../",
                 ["data.js"] + (["../land.js"] if "land" in meta else []) + ["../charts.js", "page.js", "../site.js"],
-                slug + "/case-study.html", '<a href="../">Before you decide</a>', switch=True)
+                slug + "/case-study.html", '<a href="../">ADVISE</a>', switch=True)
     write(DOCS / slug / "case-study.html", fill(text, slug))
 
 
@@ -370,7 +370,7 @@ def story():
                   ["Eight questions", "Tableau and Power BI", "Code is MIT"])
     text = page(f"{c['title']} | Case study", c["about"], page_body + foot, "",
                 ["data.js", "land.js", "charts.js", "page.js", "site.js"],
-                "case-study.html", '<a href="./">Before you decide</a>', switch=True)
+                "case-study.html", '<a href="./">ADVISE</a>', switch=True)
     write(DOCS / "case-study.html", fill(text, ""))
 
 
@@ -385,8 +385,8 @@ def home():
     foot = footer("", "Studies computer science and builds small data projects.",
                   [(REPO, "Source code"), (f"{REPO}/tree/main/data", "Data as CSV"), (f"{REPO}/blob/main/DATA-LICENCES.md", "Data licences")],
                   ["Eight questions", "Tableau and Power BI", "Advice first, charts second"])
-    write(DOCS / "index.html", fill(page("Before you decide: 8 everyday questions, answered with data", meta["about"], body + foot, "",
-          ["data.js", "land.js", "charts.js", "page.js", "site.js"], "", "Before you decide", cls="home"), ""))
+    write(DOCS / "index.html", fill(page("ADVISE: 8 everyday questions, answered with data", meta["about"], body + foot, "",
+          ["data.js", "land.js", "charts.js", "page.js", "site.js"], "", "ADVISE", cls="home"), ""))
     write(DOCS / "data.js", data_js("", meta["tables"].split(" | ")))
     write(DOCS / "page.js", fill((SITE / "home.js").read_text("utf-8"), ""))
 
