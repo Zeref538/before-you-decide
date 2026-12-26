@@ -1,0 +1,56 @@
+title: Eight questions, eight dashboards, one answer each
+about: How eight public datasets were turned into eight dashboards that tell you what to do, in plain English, with Tableau and Power BI.
+spec: Eight dashboards · four Tableau, four Power BI · one piece of advice each
+simple: Most dashboards show you numbers and leave you to work out what they mean. These eight start with the advice, then show the numbers that back it up.
+technical: Eight public datasets, each cleaned by a Python pipeline into typed CSV, published as a Tableau or Power BI workbook, and rebuilt as a static page with its own small chart library so the advice leads and the chart supports it.
+spec1: Dashboards | 8, each on its own question
+spec2: Tools | 4 in Tableau, 4 in Power BI
+spec3: Pages | static HTML, no server, no account
+spec4: Data | public sources, CSV in the repo
+statement: A chart that leaves you asking "so what should I do?" has not finished its job.
+step1: Ask one question | Each dashboard answers a single question a person actually asks, in their words.
+step2: Give the advice first | The headline is the thing to do. The chart underneath is the reason to trust it.
+step3: Let people check it | Every page carries the numbers, the sample size and a link to the raw data.
+closing: Eight questions, answered the way a friend would answer them: tell me what to do, then show me why.
+
+== why | The problem | Why most dashboards do not help | Advice as the headline, charts as evidence
+Open a public dashboard and you usually get a wall of filters and a chart that assumes you already know what you are looking for. The person who most needs the answer is the one least able to read it.
+
+S: These eight pages flip that round. The first thing you read is what to do. The chart is there so you can check that the advice is honest, not so you can work the answer out yourself.
+
+T: Each page states a decision rule derived from the data, then renders the evidence for it. The rule is written into the page source next to the figure it rests on, so a change in the data that would break the rule is visible in the same file.
+
+== eight | The eight | What each one answers | The question set
+Each dashboard takes one question and one dataset.
+
+<ul>
+<li><b>Chess.</b> How do I lose fewer games? Keep time on your clock and do not resign early.</li>
+<li><b>Scam emails.</b> Is this email a scam? Read the part after the @. {{scam-emails/brand_fake:0r}} of 100 scams using a famous company's name came from an address that is not the company's.</li>
+<li><b>AI prices.</b> Which AI is worth paying for? Start cheap; for most jobs it does nearly as well.</li>
+<li><b>Tech jobs.</b> What gets people hired in tech? Show you can build with AI, from {{tech-jobs/posts}} posts.</li>
+<li><b>Tech pay.</b> What pay should I ask for? Look up your country and years, then ask above the middle.</li>
+<li><b>Music.</b> What makes a song last? A slow climb beats a big first day.</li>
+<li><b>Earthquakes.</b> What happens after a strong quake? Expect another, and stay ready for a month. {{earthquakes/strong_quakes}} quakes of 6 or more since 2000.</li>
+<li><b>Wet market prices.</b> Which vegetables should I skip? The two furthest above their own usual price, as of {{wet-market/newest_month}}.</li>
+</ul>
+
+== build | How it is built | From raw file to finished page | The pipeline
+S: Every dataset goes through the same three stages: download, clean, publish. Nothing is typed in by hand, so a fresh download rebuilds every page.
+
+T: A Python pipeline pulls each source, normalises it into typed CSV under <code>data/</code>, and writes one small JSON of named numbers per dashboard. The site generator reads those numbers and fills the placeholders in each page's source, exiting on any placeholder it cannot resolve, so a page can never ship with a stale or missing figure.
+
+Four of the eight are authored in Tableau and four in Power BI, and both the workbook and an exported image ship in the repo. The web pages do not embed either tool: they redraw the same figures with a small chart library, so they load on a phone and work without an account.
+
+== read | Making it readable | Written for someone in a hurry | Plain English as a constraint
+S: Every page has a Simple and a Technical mode. Simple avoids jargon entirely. Technical says how the number was worked out, for anyone who wants to argue with it.
+
+T: The split is a data attribute on each paragraph, toggled by one control in the header and remembered between visits. Both versions ship in the HTML, so the page is complete to a search engine and to a reader with scripting off.
+
+Colour is never the only signal: every series is named, status is labelled, and the whole site passes a 4.5:1 contrast floor in both light and dark.
+
+== honest | Staying honest | What the numbers do not say | Limits, stated on the page
+A sample size sits next to every figure. Where a dataset covers one country, one city or one platform, the page says so rather than implying the world.
+
+S: Advice is only as good as the data behind it. Where the data is thin, the page says the advice is a rough guide.
+
+T: Rules are checked against the current extract on every build, and the test suite asserts the shape of each cleaned table. A figure that no longer supports its rule fails the build rather than quietly drifting.

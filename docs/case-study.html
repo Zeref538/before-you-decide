@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eight questions, eight dashboards, one answer each | Case study</title>
+<meta name="description" content="How eight public datasets were turned into eight dashboards that tell you what to do, in plain English, with Tableau and Power BI.">
+<meta property="og:title" content="Eight questions, eight dashboards, one answer each | Case study">
+<meta property="og:description" content="How eight public datasets were turned into eight dashboards that tell you what to do, in plain English, with Tableau and Power BI.">
+<meta property="og:url" content="https://zeref538.github.io/before-you-decide/case-study.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="dash.css">
+<script>try { const t = localStorage.getItem("byd-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the answer</a>
+<canvas class="dot-field" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap">
+<a class="mark" href="https://johnandrei.vercel.app" aria-label="zeref. portfolio home">zeref<span>.</span></a>
+<div class="brand"><span class="sep">/</span><a href="./">Before you decide</a></div>
+<div class="seg" role="group" aria-label="Reading level"><button id="m-plain" aria-pressed="true">Simple</button><button id="m-expert" aria-pressed="false">Technical</button></div>
+<button class="iconbtn" id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
+</div></div>
+<header class="hero"><div class="console"><div class="console-body"><div class="console-side">
+<div class="hero-kick"><p class="caps lined">Case study: the whole project</p></div>
+<h1>Eight questions, eight dashboards, one answer each</h1>
+<p class="spec it">Eight dashboards · four Tableau, four Power BI · one piece of advice each</p>
+<p class="lede side-lede" data-mode="plain">Most dashboards show you numbers and leave you to work out what they mean. These eight start with the advice, then show the numbers that back it up.</p>
+<p class="lede side-lede" data-mode="expert">Eight public datasets, each cleaned by a Python pipeline into typed CSV, published as a Tableau or Power BI workbook, and rebuilt as a static page with its own small chart library so the advice leads and the chart supports it.</p>
+<dl class="specs"><div><dt>Dashboards</dt><dd>8, each on its own question</dd></div><div><dt>Tools</dt><dd>4 in Tableau, 4 in Power BI</dd></div><div><dt>Pages</dt><dd>static HTML, no server, no account</dd></div><div><dt>Data</dt><dd>public sources, CSV in the repo</dd></div></dl>
+<div class="side-cta"><a class="pill" href="./">Open the dashboards</a><p class="small muted">Free, no account, works on a phone.</p></div>
+</div><div class="console-main">
+<p class="display">A chart that leaves you asking "so what should I do?" has not finished its job.</p>
+<ol class="steps"><li><span class="it">1</span><b>Ask one question</b> Each dashboard answers a single question a person actually asks, in their words.</li><li><span class="it">2</span><b>Give the advice first</b> The headline is the thing to do. The chart underneath is the reason to trust it.</li><li><span class="it">3</span><b>Let people check it</b> Every page carries the numbers, the sample size and a link to the raw data.</li></ol>
+<p class="caps try">The eight questions</p>
+<ul class="asked"><li><a href="earthquakes/"><b>What happens after a strong quake?</b><span>Expect another one, and stay ready for a month.</span></a></li><li><a href="ai-prices/"><b>Which AI is worth paying for?</b><span>Start with a cheap one. For most jobs it does nearly as well as the best.</span></a></li><li><a href="scam-emails/"><b>Is this email a scam?</b><span>Read the part after the @. That is where scams give themselves away.</span></a></li><li><a href="tech-pay/"><b>What pay should I ask for?</b><span>Look up your own country and years of work, then ask above the middle.</span></a></li><li><a href="wet-market/"><b>Which vegetables should I skip this month?</b><span>Skip the two that are furthest above their own usual price.</span></a></li><li><a href="music/"><b>What makes a song last on Spotify?</b><span>A slow climb beats a big first day.</span></a></li><li><a href="chess/"><b>How do I lose fewer games?</b><span>Keep more time on your clock, and do not resign early.</span></a></li><li><a href="tech-jobs/"><b>What gets people hired in tech?</b><span>Show that you can build with AI, and stay open to office days.</span></a></li></ul>
+</div></div></div></header>
+<div class="page-grid"><nav class="rail" aria-label="Chapters"><p class="caps rail-h">Contents</p></nav>
+<main id="main">
+<section class="panel-sec" id="why"><div class="console">
+<div class="console-head"><span class="step-no">01</span><span class="caps">The problem</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Why most dashboards do not help</h2><h2 data-mode="expert">Advice as the headline, charts as evidence</h2></div></div>
+<div class="console-main">
+<p>Open a public dashboard and you usually get a wall of filters and a chart that assumes you already know what you are looking for. The person who most needs the answer is the one least able to read it.</p>
+<p data-mode="plain">These eight pages flip that round. The first thing you read is what to do. The chart is there so you can check that the advice is honest, not so you can work the answer out yourself.</p>
+<p data-mode="expert">Each page states a decision rule derived from the data, then renders the evidence for it. The rule is written into the page source next to the figure it rests on, so a change in the data that would break the rule is visible in the same file.</p>
+</div></div></div></section><section class="panel-sec" id="eight"><div class="console">
+<div class="console-head"><span class="step-no">02</span><span class="caps">The eight</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">What each one answers</h2><h2 data-mode="expert">The question set</h2></div></div>
+<div class="console-main">
+<p>Each dashboard takes one question and one dataset.</p>
+<ul>
+<li><b>Chess.</b> How do I lose fewer games? Keep time on your clock and do not resign early.</li>
+<li><b>Scam emails.</b> Is this email a scam? Read the part after the @. 91 of 100 scams using a famous company's name came from an address that is not the company's.</li>
+<li><b>AI prices.</b> Which AI is worth paying for? Start cheap; for most jobs it does nearly as well.</li>
+<li><b>Tech jobs.</b> What gets people hired in tech? Show you can build with AI, from 15,313 posts.</li>
+<li><b>Tech pay.</b> What pay should I ask for? Look up your country and years, then ask above the middle.</li>
+<li><b>Music.</b> What makes a song last? A slow climb beats a big first day.</li>
+<li><b>Earthquakes.</b> What happens after a strong quake? Expect another, and stay ready for a month. 3,065 quakes of 6 or more since 2000.</li>
+<li><b>Wet market prices.</b> Which vegetables should I skip? The two furthest above their own usual price, as of November 2026.</li>
+</ul><div class="tiles"><a class="tile map w7" href="earthquakes/"><h2>What happens after a strong quake?</h2><p class="sub">Expect another one, and stay ready for a month.</p><div class="chart" id="h-quakes"></div><p class="after">Every quake of 6 or more since 2000: 3,065 of them.</p><span class="go">See your city <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile do w5" href="ai-prices/"><h2>Which AI is worth paying for?</h2><p class="sub">Start with a cheap one. For most jobs it does nearly as well as the best.</p><div class="chart" id="h-ai"></div><p class="after">Price for a million tokens, the word pieces an AI reads and writes. People pick the dearest one over the cheapest here only 61 times in 100.</p><span class="go">Pick one for your job <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w5" href="scam-emails/"><h2>Is this email a scam?</h2><p class="sub">Read the part after the @. That is where scams give themselves away.</p><div class="chart" id="h-scam"></div><p class="after">91 of 100 scams that used a famous company's name came from an address that is not the company's.</p><span class="go">Check an address <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w7" href="tech-pay/"><h2>What pay should I ask for?</h2><p class="sub">Look up your own country and years of work, then ask above the middle.</p><div class="chart" id="h-pay"></div><p class="after">Yearly pay in the United States. The bar holds the middle half of people and the line marks the middle person.</p><span class="go">Find your range <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w7" href="wet-market/"><h2>Which vegetables should I skip this month?</h2><p class="sub">Skip the two that are furthest above their own usual price.</p><div class="chart" id="h-veg"></div><p class="after">Cebu, November 2026, against the usual price of the past 12 months.</p><span class="go">See your province <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w5" href="music/"><h2>What makes a song last on Spotify?</h2><p class="sub">A slow climb beats a big first day.</p><div class="chart" id="h-music"></div><p class="after">Songs that spent 30 days or more on the world chart, by how long after release they first got there.</p><span class="go">See your country's chart <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w5" href="chess/"><h2>How do I lose fewer games?</h2><p class="sub">Keep more time on your clock, and do not resign early.</p><div class="chart" id="h-chess"></div><p class="after">Games that ended because a clock ran out, by minutes each player starts with.</p><span class="go">See your time setting <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="tile w7" href="tech-jobs/"><h2>What gets people hired in tech?</h2><p class="sub">Show that you can build with AI, and stay open to office days.</p><div class="chart" id="h-jobs"></div><p class="after">Job posts that mention AI, from 15,313 posts in a monthly hiring thread for tech workers.</p><span class="go">Check your field <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+</div></div></div></section><section class="panel-sec" id="build"><div class="console">
+<div class="console-head"><span class="step-no">03</span><span class="caps">How it is built</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">From raw file to finished page</h2><h2 data-mode="expert">The pipeline</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Every dataset goes through the same three stages: download, clean, publish. Nothing is typed in by hand, so a fresh download rebuilds every page.</p>
+<p data-mode="expert">A Python pipeline pulls each source, normalises it into typed CSV under <code>data/</code>, and writes one small JSON of named numbers per dashboard. The site generator reads those numbers and fills the placeholders in each page's source, exiting on any placeholder it cannot resolve, so a page can never ship with a stale or missing figure.</p>
+<p>Four of the eight are authored in Tableau and four in Power BI, and both the workbook and an exported image ship in the repo. The web pages do not embed either tool: they redraw the same figures with a small chart library, so they load on a phone and work without an account.</p>
+</div></div></div></section><section class="panel-sec" id="read"><div class="console">
+<div class="console-head"><span class="step-no">04</span><span class="caps">Making it readable</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">Written for someone in a hurry</h2><h2 data-mode="expert">Plain English as a constraint</h2></div></div>
+<div class="console-main">
+<p data-mode="plain">Every page has a Simple and a Technical mode. Simple avoids jargon entirely. Technical says how the number was worked out, for anyone who wants to argue with it.</p>
+<p data-mode="expert">The split is a data attribute on each paragraph, toggled by one control in the header and remembered between visits. Both versions ship in the HTML, so the page is complete to a search engine and to a reader with scripting off.</p>
+<p>Colour is never the only signal: every series is named, status is labelled, and the whole site passes a 4.5:1 contrast floor in both light and dark.</p>
+</div></div></div></section><section class="panel-sec" id="honest"><div class="console">
+<div class="console-head"><span class="step-no">05</span><span class="caps">Staying honest</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">What the numbers do not say</h2><h2 data-mode="expert">Limits, stated on the page</h2></div></div>
+<div class="console-main">
+<p>A sample size sits next to every figure. Where a dataset covers one country, one city or one platform, the page says so rather than implying the world.</p>
+<p data-mode="plain">Advice is only as good as the data behind it. Where the data is thin, the page says the advice is a rough guide.</p>
+<p data-mode="expert">Rules are checked against the current extract on every build, and the test suite asserts the shape of each cleaned table. A figure that no longer supports its rule fails the build rather than quietly drifting.</p>
+</div></div></div></section>
+</main></div>
+<section class="closing"><p class="display closing-line">Eight questions, answered the way a friend would answer them: tell me what to do, then show me why.</p></section><footer class="site-foot">
+<div class="wrap foot-grid">
+<div><div class="author"><img src="img/john.jpg" alt="" width="56" height="56"><div><p class="author-name">John Andrei Martinez</p><p class="author-role">Builds and measures small software projects. This page is the case study for all eight dashboards.</p><a class="author-link" href="https://johnandrei.vercel.app">Visit my portfolio</a></div></div></div>
+<nav aria-label="More"><p class="foot-h">This project</p><a href="./">Live dashboards</a><a href="https://github.com/Zeref538/before-you-decide">Source code</a><a href="https://github.com/Zeref538/before-you-decide/tree/main/data">Data as CSV</a></nav>
+<nav aria-label="Elsewhere"><p class="foot-h">More work</p><a href="https://johnandrei.vercel.app">Portfolio</a><a href="https://github.com/Zeref538">GitHub</a></nav>
+</div>
+<div class="foot-strip caps"><span>Eight questions</span><span>Tableau and Power BI</span><span>Code is MIT</span></div>
+<div class="wrap foot-base small">Fonts: Schibsted Grotesk, Newsreader and Sora, SIL OFL.</div>
+</footer>
+<script src="data.js"></script><script src="land.js"></script><script src="charts.js"></script><script src="page.js"></script><script src="site.js"></script>
+</body>
+</html>

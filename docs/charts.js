@@ -104,6 +104,23 @@ const nice = (lo, hi, n = 4) => {
   return out;
 };
 
+/* A run of points as one smooth curve. Each control point is clamped between its
+   two ends, so the curve never rises above or dips below the real numbers. */
+function curve(p) {
+  const f = q => q[0].toFixed(1) + " " + q[1].toFixed(1);
+  if (!p.length) return "";
+  if (p.length < 3) return p.map((q, i) => (i ? "L" : "M") + f(q)).join("");
+  const hold = (y, a, b) => Math.max(Math.min(a, b), Math.min(Math.max(a, b), y));
+  let d = "M" + f(p[0]);
+  for (let i = 0; i < p.length - 1; i++) {
+    const p0 = p[i - 1] || p[i], p1 = p[i], p2 = p[i + 1], p3 = p[i + 2] || p2;
+    const c1 = [p1[0] + (p2[0] - p0[0]) / 6, hold(p1[1] + (p2[1] - p0[1]) / 6, p1[1], p2[1])];
+    const c2 = [p2[0] - (p3[0] - p1[0]) / 6, hold(p2[1] - (p3[1] - p1[1]) / 6, p1[1], p2[1])];
+    d += "C" + f(c1) + " " + f(c2) + " " + f(p2);
+  }
+  return d;
+}
+
 /* lines over time, with a hair line that follows the pointer or the arrow keys */
 function lines(box, o) {
   const all = o.series.flatMap(s => s.y).filter(v => v !== null);
@@ -112,7 +129,13 @@ function lines(box, o) {
   fit(box, o.height || 260, (holder, W, H) => {
     const L = o.bare ? 2 : 44, R = 10, T = 12, B = o.bare ? 4 : 26;
     const X = i => L + (W - L - R) * i / (n - 1), Y = v => T + (H - T - B) * (1 - (v - lo) / (hi - lo));
-    const path = s => { let d = "", up = true; s.y.forEach((v, i) => { if (v === null) { up = true; return; } d += (up ? "M" : "L") + X(i).toFixed(1) + " " + Y(v).toFixed(1); up = false; }); return d; };
+    const path = s => {
+      let d = "", run = [];
+      const flush = () => { d += curve(run); run = []; };
+      s.y.forEach((v, i) => { if (v === null) { flush(); return; } run.push([X(i), Y(v)]); });
+      flush();
+      return d;
+    };
     const marks = o.bare ? [] : o.ticks.filter((t, k) => W > 520 || k % 2 === 0 || o.ticks.length < 5);
     holder.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.label)}" ${o.bare ? "" : 'tabindex="0"'}>` +
       (o.bare ? "" : ticks.map(t => `<line class="grid" x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}"/><text class="tick" x="${L - 8}" y="${Y(t) + 4}" text-anchor="end">${esc(o.fmt(t))}</text>`).join("")) +

@@ -321,6 +321,59 @@ def case(slug, meta):
     write(DOCS / slug / "case-study.html", fill(text, slug))
 
 
+def story():
+    """The one case study for the whole project, at the root of the site."""
+    c, parts = read(SITE / "case.html")
+    tiles = read(SITE / "home.html")[1]
+    specs = "".join("<div><dt>{}</dt><dd>{}</dd></div>".format(*c[f"spec{i}"].split(" | ")) for i in range(1, 5))
+    steps = "".join("<li><span class=\"it\">{}</span><b>{}</b> {}</li>".format(i, *c[f"step{i}"].split(" | ")) for i in range(1, 4))
+    board = f'<div class="tiles">{dict(tiles)["tiles"].replace("%ARROW%", ARROW)}</div>'
+    asked = re.findall(r'href="([\w-]+)/"[^>]*>\s*<h2>(.*?)</h2>\s*<p class="sub">(.*?)</p>', dict(tiles)["tiles"], re.S)
+    if len(asked) != 8:
+        sys.exit(f"case study: found {len(asked)} home tiles, wanted 8")
+    asked_list = '<ul class="asked">' + "".join(
+        f'<li><a href="{s}/"><b>{q.strip()}</b><span>{a.strip()}</span></a></li>' for s, q, a in asked) + "</ul>"
+    hero = f"""<header class="hero"><div class="console"><div class="console-body"><div class="console-side">
+<div class="hero-kick"><p class="caps lined">Case study: the whole project</p></div>
+<h1>{c["title"]}</h1>
+<p class="spec it">{c["spec"]}</p>
+<p class="lede side-lede" data-mode="plain">{c["simple"]}</p>
+<p class="lede side-lede" data-mode="expert">{c["technical"]}</p>
+<dl class="specs">{specs}</dl>
+<div class="side-cta"><a class="pill" href="./">Open the dashboards</a><p class="small muted">Free, no account, works on a phone.</p></div>
+</div><div class="console-main">
+<p class="display">{c["statement"]}</p>
+<ol class="steps">{steps}</ol>
+<p class="caps try">The eight questions</p>
+{asked_list}
+</div></div></div></header>"""
+    chapters = []
+    for i, (name, text) in enumerate(parts, 1):
+        sid, label, plain, expert = [x.strip() for x in name.split("|")]
+        body = both("", text)
+        if sid == "eight":
+            body += board
+        chapters.append(f"""<section class="panel-sec" id="{sid}"><div class="console">
+<div class="console-head"><span class="step-no">{i:02}</span><span class="caps">{label}</span></div>
+<div class="console-body"><div class="console-side"><div class="side-stick"><h2 data-mode="plain">{plain}</h2><h2 data-mode="expert">{expert}</h2></div></div>
+<div class="console-main">
+{body}
+</div></div></div></section>""")
+    page_body = f"""{hero}
+<div class="page-grid"><nav class="rail" aria-label="Chapters"><p class="caps rail-h">Contents</p></nav>
+<main id="main">
+{"".join(chapters)}
+</main></div>
+<section class="closing"><p class="display closing-line">{c["closing"]}</p></section>"""
+    foot = footer("", "Builds and measures small software projects. This page is the case study for all eight dashboards.",
+                  [("./", "Live dashboards"), (REPO, "Source code"), (f"{REPO}/tree/main/data", "Data as CSV")],
+                  ["Eight questions", "Tableau and Power BI", "Code is MIT"])
+    text = page(f"{c['title']} | Case study", c["about"], page_body + foot, "",
+                ["data.js", "land.js", "charts.js", "page.js", "site.js"],
+                "case-study.html", '<a href="./">Before you decide</a>', switch=True)
+    write(DOCS / "case-study.html", fill(text, ""))
+
+
 def home():
     meta, parts = read(SITE / "home.html")
     part = dict(parts)
@@ -349,6 +402,8 @@ def main():
             case(s, metas[s])
     if (SITE / "home.html").exists():
         home()
+    if (SITE / "case.html").exists():
+        story()
     print("built", len(ready), "of", len(SLUGS), "dashboards,", len(list(DOCS.glob("*/case-study.html"))), "case studies")
 
 
