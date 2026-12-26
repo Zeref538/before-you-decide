@@ -9,7 +9,7 @@
 - [x] Screenshots at 1440 px and 375 px, both themes
 - [x] Push before-you-decide on a branch, ff-only merge
 - [x] Point the ADVISE card's `demo` at the new whole-project case study, rebuild portfolio, push
-- [ ] Replace the three capstone card images (TRIAGE, PAIR, TALLY)
+- [x] Replace the three capstone card images (TRIAGE, PAIR, TALLY)
 - [ ] Full redesign of Zeref538/yoda
 - [ ] Full redesign of Zeref538/alfred, keeping its audio speaking effect and animation
 
