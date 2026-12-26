@@ -2,13 +2,13 @@
 
 ## Agent Tasks
 
-- [ ] Glass bento look for the dashboards site (docs/dash.css + base.css tokens), dark and light
-- [ ] Smoother charts: softer lines, rounded mark ends, calmer grid
-- [ ] One whole-project case study at docs/case-study.html (all 8 dashboards)
-- [ ] Rebuild with `python site/build.py`, run `python -m pytest -q`
-- [ ] Screenshots at 1440 px and 375 px, both themes
-- [ ] Push before-you-decide on a branch, ff-only merge
-- [ ] Point the ADVISE card's `demo` at the new whole-project case study, rebuild portfolio, push
+- [x] Glass bento look for the dashboards site (docs/dash.css + base.css tokens), dark and light
+- [x] Smoother charts: softer lines, rounded mark ends, calmer grid
+- [x] One whole-project case study at docs/case-study.html (all 8 dashboards)
+- [x] Rebuild with `python site/build.py`, run `python -m pytest -q`
+- [x] Screenshots at 1440 px and 375 px, both themes
+- [x] Push before-you-decide on a branch, ff-only merge
+- [x] Point the ADVISE card's `demo` at the new whole-project case study, rebuild portfolio, push
 - [ ] Replace the three capstone card images (TRIAGE, PAIR, TALLY)
 - [ ] Full redesign of Zeref538/yoda
 - [ ] Full redesign of Zeref538/alfred, keeping its audio speaking effect and animation
