@@ -10,8 +10,8 @@
 - [x] Push before-you-decide on a branch, ff-only merge
 - [x] Point the ADVISE card's `demo` at the new whole-project case study, rebuild portfolio, push
 - [x] Replace the three capstone card images (TRIAGE, PAIR, TALLY)
-- [ ] Full redesign of Zeref538/yoda
-- [ ] Full redesign of Zeref538/alfred, keeping its audio speaking effect and animation
+- [x] Full redesign of Zeref538/yoda
+- [x] Full redesign of Zeref538/alfred, keeping its audio speaking effect and animation
 
 ## Zeref Tasks
 
